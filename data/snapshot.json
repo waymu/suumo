@@ -1,5 +1,5 @@
 {
- "asset": "data-20261219T1634-50456855888-1.tar.zst",
+ "asset": "data-20261220T0843-50550733791-1.tar.zst",
  "groups": {
   "aichi/areas.json": {
    "files": 1,
@@ -7,32 +7,32 @@
   },
   "aichi/land": {
    "files": 59,
-   "records": 7325,
-   "sha256": "848195953c2229f8f38023043d734ade5ea8ad3792abc9b9bc59c94a2d79b13c"
+   "records": 7335,
+   "sha256": "d0d7c9a356c01a1ec0b326f926a295e34720e12c716349cb9b885da260f4be87"
   },
   "aichi/new_condo": {
    "files": 27,
-   "records": 163,
-   "sha256": "fdfbaa3c6ee958bad71f257395a6e094c19c633744cc5a4be8a68b8ca9ad9152"
+   "records": 162,
+   "sha256": "fa2e36baea25a21e5e9c61327bd40ca4e8003e7bb00c6ba59b83a4ba4d15a0cc"
   },
   "aichi/new_house": {
    "files": 59,
-   "records": 14158,
-   "sha256": "92a203e472513542920839d4878b19c44549ebe79647a7f7569f19d2cb8b0bad"
+   "records": 14026,
+   "sha256": "2e404497fd5ccd96e7a84cb3ca40c9f7eb4d4163b55f68693b001b149eeed497"
   },
   "aichi/pages": {
    "files": 261,
-   "sha256": "2275e8a4c145dcf55896e044be17c410e82cab16e577cc718fbe372fff71207e"
+   "sha256": "5793436605dcb1a969fe1ca70247888a6915ce006327cb3717746c3e1eb9a5c0"
   },
   "aichi/used_condo": {
    "files": 56,
-   "records": 7324,
-   "sha256": "4cc34ed6c8e0dc8b97b9d1363e2731bba6a5ef8dbb6127425f2e4a72090cf2df"
+   "records": 7321,
+   "sha256": "500624bca1680aa9c8102f0a68e9a58475ec0b0aaa039c8caa66458dc4262db6"
   },
   "aichi/used_house": {
    "files": 60,
-   "records": 6346,
-   "sha256": "78a1ac57be667b56fceffe040c68bb4fe0d0b55d5ea396d8be370c954fdb54f4"
+   "records": 6326,
+   "sha256": "2b20fb895b30085f9edbb45db58c0da7c39ae8c19fbf633c36b309c808cdf861"
   },
   "akita/areas.json": {
    "files": 1,
@@ -40,17 +40,17 @@
   },
   "akita/land": {
    "files": 16,
-   "records": 605,
-   "sha256": "cb519f5ecb2598cddfd19c5bae20692903f9d2dd0945f6f9100dcc7b70f5d0c0"
+   "records": 603,
+   "sha256": "03e5b794038ff5ac7722b3dfd3b6951e89a548251141db7ce85e4274e25056af"
   },
   "akita/new_house": {
    "files": 14,
-   "records": 452,
-   "sha256": "661d4c2fdd2af936231b3aef6f7733ddf656f11bf244e6b1b5ddd8b835d1183b"
+   "records": 453,
+   "sha256": "a999b2628b2e95ac892e544bf982f89caae8732aa1135ac3107eac48874377c6"
   },
   "akita/pages": {
    "files": 49,
-   "sha256": "72c52da6c72df7fef47cb44c6ceea1cc3e763467d4661736f3992f22ff6ebe7a"
+   "sha256": "dfdb974f83cf3ab71dc1a54f3facba0929522d77f5c047b1aa86adec3fe66c48"
   },
   "akita/used_condo": {
    "files": 1,
@@ -60,7 +60,7 @@
   "akita/used_house": {
    "files": 18,
    "records": 476,
-   "sha256": "a86953407a11438177761d557b698eac6ceb2d105b496519650975643f7b8b25"
+   "sha256": "97ee4ac18aed9b438c537047d04f0ed4277d81fc5cbb7340c8c6d549fbcaee09"
   },
   "aomori/areas.json": {
    "files": 1,
@@ -68,8 +68,8 @@
   },
   "aomori/land": {
    "files": 16,
-   "records": 1279,
-   "sha256": "5f6c7b148e5d2dd0089467572682252d16572115be0c7f76d10aaa477c29e14d"
+   "records": 1271,
+   "sha256": "86a93005f35e115fa533b8428d7dcfe124bb2e8284c1deca80929b1ceace1d5f"
   },
   "aomori/new_condo": {
    "files": 2,
@@ -78,22 +78,22 @@
   },
   "aomori/new_house": {
    "files": 13,
-   "records": 611,
-   "sha256": "5dbec12a37121de838187ea8e218229670d8442063569b079c5bb020eb584630"
+   "records": 604,
+   "sha256": "1c47d8627e66c73e70f178f3e69e3d9c5de74a604d588e251ce03549dbf3eff4"
   },
   "aomori/pages": {
    "files": 51,
-   "sha256": "b1e1e9350eb3450bfcaadf9d99007eeb2ea1eeb9dc791b36ae6b98aa5592fb75"
+   "sha256": "db59269b33191cd5baa6cdef92698f99613104bbd6b7a6d7ab2497016e0ef21e"
   },
   "aomori/used_condo": {
    "files": 3,
-   "records": 51,
-   "sha256": "c28ebeaf1555866eb01460582e9e6c49837785420e0d581de43ea63da42c7765"
+   "records": 50,
+   "sha256": "e93fa03a532ab3b4ac9ddeeda4c6128bb3fcdf73e7ed50304530d77d2543767a"
   },
   "aomori/used_house": {
    "files": 17,
-   "records": 884,
-   "sha256": "d5a11d4526cbdb0a4cc0fff9833a173b4bce8a9298b81e8966e1e3a411149b1b"
+   "records": 878,
+   "sha256": "c02066183ddda57be2aff7180d88304739b4c97d59b685140008eb33519c72cc"
   },
   "chiba/areas.json": {
    "files": 1,
@@ -101,32 +101,32 @@
   },
   "chiba/land": {
    "files": 48,
-   "records": 3795,
-   "sha256": "8470846c259b9f17f5d640aa9061e605def26f34a372d7e3f55422e4c349a1bd"
+   "records": 3754,
+   "sha256": "4e7adff59a90682b78d3409e9df4530a5f442dd8713256228ef4bfe4899e8a31"
   },
   "chiba/new_condo": {
    "files": 14,
-   "records": 66,
-   "sha256": "297b8736664d2fae5089701481e50d89c7321bf1eed3df3277cecde42765d727"
+   "records": 64,
+   "sha256": "51d4ce85f8e9d53927b8c7bf778e5068fa57cfd57959bd2f88aba86aee39c429"
   },
   "chiba/new_house": {
    "files": 46,
-   "records": 9124,
-   "sha256": "e44457e6c36da8287c820ca5ecb4899f51506d317deabcf63b876d09dce51742"
+   "records": 8984,
+   "sha256": "745acd13043f86f13536a4195ad2d80a04c8825b603141396d00d13ce3662efa"
   },
   "chiba/pages": {
    "files": 195,
-   "sha256": "79fd00556994fd83666552f5ff92f7b8c13d19127d2a640e8aa0ae62444f85f6"
+   "sha256": "dd061220fa75ed9eafcbf5f3db05988fa9e80f534b5662ce792465489c95afc4"
   },
   "chiba/used_condo": {
    "files": 39,
-   "records": 6080,
-   "sha256": "c00ee64ac6f02e034e5ebba47a6039f422d51314cc2861f0ac9a83f94931bc56"
+   "records": 6029,
+   "sha256": "200fb46b78e961a3424884ce73432352f7622a88baade66854986e06b192533c"
   },
   "chiba/used_house": {
    "files": 48,
-   "records": 5773,
-   "sha256": "3d608f12ae68b1fc04b726b161814c4da093fc002d14fcc2bf17f6ce7367bfa1"
+   "records": 5744,
+   "sha256": "7812f8bc38020f4725b998ec49334462d7e65ec161710c75b65cb8b92e034fd6"
   },
   "ehime/areas.json": {
    "files": 1,
@@ -134,8 +134,8 @@
   },
   "ehime/land": {
    "files": 13,
-   "records": 3283,
-   "sha256": "f813eb32521fe2d54848017bcc4167b2c2d0c1d0a9fd3d98b9f3186df8c087f4"
+   "records": 3282,
+   "sha256": "f057dac8937c19b85309576d7b1a10454b2fdc96640e1ede42c2a0a14763ec37"
   },
   "ehime/new_condo": {
    "files": 2,
@@ -144,22 +144,22 @@
   },
   "ehime/new_house": {
    "files": 10,
-   "records": 978,
-   "sha256": "099ea625169de822d431ae620f4e8e7eb78ceaee2c38e0513262687b353b3e0e"
+   "records": 996,
+   "sha256": "e33f517644d26f0a21f5441f0ee6d86fce4c0d3f25f814add35bf92540cdbcf2"
   },
   "ehime/pages": {
    "files": 49,
-   "sha256": "9a9139b043ff06fe4542055348b5ece08a7e575340f1affd6f2a30ed7154f3ca"
+   "sha256": "282323109401a57503ea32b6a10ecf9f7148bcbc1c311d26a9c412ef3596a7d3"
   },
   "ehime/used_condo": {
    "files": 8,
-   "records": 415,
-   "sha256": "dc80e52cd3fefbc277231dbef1df1c009d3f21b0b57e59e536bfd70c3b1ccf06"
+   "records": 416,
+   "sha256": "287b1738529ab6f08b4376fac849ab6ed7a050c9bbc8a9b8e344daee8d84ece8"
   },
   "ehime/used_house": {
    "files": 16,
-   "records": 1740,
-   "sha256": "4f3a75f57b2fa5a0dededa02833d513dee245c456ce492da401626c5e3aa5506"
+   "records": 1747,
+   "sha256": "13eb6df2f1760fa5301cf84c31a6a6f5ab871e2a745ef00868077d8fc604bb94"
   },
   "fukui/areas.json": {
    "files": 1,
@@ -167,8 +167,8 @@
   },
   "fukui/land": {
    "files": 14,
-   "records": 445,
-   "sha256": "6a1e2f9c277d359014a822b528db3ff9f0c3638342085684f004868b3d61e3cc"
+   "records": 446,
+   "sha256": "c5a64b9b8fb0dec81e3b8e3f4e759bdd5006d402762667f3af5a519735ced8ad"
   },
   "fukui/new_condo": {
    "files": 1,
@@ -178,21 +178,21 @@
   "fukui/new_house": {
    "files": 9,
    "records": 289,
-   "sha256": "794d19348c72d9d51c7973eecc6d7cf0daeffbc31d482a6255e3ae94f841d4b3"
+   "sha256": "300a93e86c231ef1a43ac4ca1e92d7d5978cddc0ee4f4da180d15c17e41b24f6"
   },
   "fukui/pages": {
    "files": 43,
-   "sha256": "7d542172dd8b3171d30a83ab0f4ef7b8a9dbc3da51360019cb2101f06501c55e"
+   "sha256": "dcb4f4dd0a1b5fc5c2c9534810d28882af1eb099772f34bbc8d1568810715351"
   },
   "fukui/used_condo": {
    "files": 3,
    "records": 63,
-   "sha256": "1db4dc6209560947df664d5a85ec04116147ee8bfa7eec5bda836b842aa66506"
+   "sha256": "4dd3ecef5f849fcbf1c359912c5df5a8929f96a80b5d7a510485e1e74cac6e43"
   },
   "fukui/used_house": {
    "files": 16,
-   "records": 318,
-   "sha256": "b4ecff7c352949ce700d342508326b92bc0b307a19238cdbc85c3d1b9bb57061"
+   "records": 316,
+   "sha256": "1c28e2faad87ff6be4024fe63b047fefafe3d077b70b02ac43d29e0c1bcc8dc5"
   },
   "fukuoka/areas.json": {
    "files": 1,
@@ -200,32 +200,32 @@
   },
   "fukuoka/land": {
    "files": 61,
-   "records": 3513,
-   "sha256": "fdb856d6e06b43c110365817968fda47329f83c7888cea71fd4d5c29b71cdb09"
+   "records": 3466,
+   "sha256": "566efe464cab630102b23a6ea6e856a8956e5d79f5892b031beac1375539597f"
   },
   "fukuoka/new_condo": {
    "files": 23,
    "records": 136,
-   "sha256": "e477f74fdc9410391f1c537872f36b4c89105af714aec13e2a2f5f25f4dc4e0f"
+   "sha256": "5f70d63be75b8a1047cc564e73077335e0bd29838f76b525601d353517bb2447"
   },
   "fukuoka/new_house": {
    "files": 61,
-   "records": 9389,
-   "sha256": "e81091a4716e68cdc7240fad2c84ca36e4721ce2c027614c792fdbb400b55fad"
+   "records": 9319,
+   "sha256": "a6097cff130252a545824324557f8c345b1ced09fd3dd31a865c32054c436274"
   },
   "fukuoka/pages": {
    "files": 248,
-   "sha256": "0b7b232154b81de1571ba5fa3ea6388787ec041c8421db79f63782bad93cabb8"
+   "sha256": "c65fdfae05719f5d2d471ff60fcd46c00d25e30b04e872142dc3ba33cf1d6b90"
   },
   "fukuoka/used_condo": {
    "files": 42,
-   "records": 6865,
-   "sha256": "fc55a8cc971c144cbc5e200c48582598e37add4542b1fcad1f795dce4feb97cb"
+   "records": 6839,
+   "sha256": "d61c601d642c4e3292d6a21891a71e456faa002cca918e9904af0da4ab60bfd6"
   },
   "fukuoka/used_house": {
    "files": 61,
-   "records": 4559,
-   "sha256": "06a68d0daf28e689398a8eada58ae74b00a448960585c261bfc7ca2570fa26a7"
+   "records": 4531,
+   "sha256": "e16ea9ed669306e1c774a458306a69b006136f07b63892801cb8f75572693001"
   },
   "fukushima/areas.json": {
    "files": 1,
@@ -233,8 +233,8 @@
   },
   "fukushima/land": {
    "files": 25,
-   "records": 1249,
-   "sha256": "0a8b6028d465f42becfe3121d9678106b4e0be84f6d0bb65946ee6802d12d575"
+   "records": 1245,
+   "sha256": "d2b968db471869bdc378434435e96d43c6ce40eed584831b1a1ba3669cdb57a8"
   },
   "fukushima/new_condo": {
    "files": 2,
@@ -243,22 +243,22 @@
   },
   "fukushima/new_house": {
    "files": 22,
-   "records": 2339,
-   "sha256": "328c72b4783395c1a9c1db6dd8a03f38e5c08d7d475bae5335ec170bda5feaba"
+   "records": 2201,
+   "sha256": "4eb46bec42620490d559ad0f0da8a87923cba3ab1b4190c14bc83625de226e4e"
   },
   "fukushima/pages": {
    "files": 81,
-   "sha256": "6bd71025a945375ff70253e11329aecafc03e3f885e513e2d1bdfe387ef66cf1"
+   "sha256": "64f4d68ad1b506b161937178f987d90db00374957247dd9a31eaa52fa9e43582"
   },
   "fukushima/used_condo": {
    "files": 6,
-   "records": 218,
-   "sha256": "b49ad0d4e14013ef79138252efc6a181d5490cef2dea1cfbd85dbc814b9594c9"
+   "records": 210,
+   "sha256": "c985818fd410fc15b4db81eab2676d0fad6ea1f007f943004ffebed2931f596d"
   },
   "fukushima/used_house": {
    "files": 26,
-   "records": 1300,
-   "sha256": "f2492b798f46f4ffeb7217e402a5fd02077ec7057b4c2ced388cc750fc3f93e0"
+   "records": 1279,
+   "sha256": "18b2c077b2a839dc32c7662f2bb1305b93d4279d70733c3f6da602db6cefe158"
   },
   "gifu/areas.json": {
    "files": 1,
@@ -266,8 +266,8 @@
   },
   "gifu/land": {
    "files": 29,
-   "records": 1281,
-   "sha256": "03647f83dbb04c9f9e81930298be37d43499b85f6a8cb58975641f65a85270ab"
+   "records": 1265,
+   "sha256": "ee434fdd89adc73f0b6c6b35051a295a7fbb8683efaa723fc76bd105c9bc23eb"
   },
   "gifu/new_condo": {
    "files": 2,
@@ -276,22 +276,22 @@
   },
   "gifu/new_house": {
    "files": 25,
-   "records": 1234,
-   "sha256": "d6ce68d9d16af0c732158836233e93401b22aa3b3430b4288abef2ddfe499324"
+   "records": 1210,
+   "sha256": "320a2cd4133c42755890151195ee7268812906ea30c8d0b45bcf802146d1d094"
   },
   "gifu/pages": {
    "files": 92,
-   "sha256": "df3c855e383d9ff30bd05c9d6055ec85d6f06861305e8dd1daf5257cb73e971d"
+   "sha256": "e64368c72bf3008af42b8aeca827298ea666af48f3f40195838cf5d682186755"
   },
   "gifu/used_condo": {
    "files": 9,
-   "records": 207,
-   "sha256": "b118544ac17e98a862ac7f4de6c49eabb64f5f8003c0e19a63e578f8b9d8f6c6"
+   "records": 210,
+   "sha256": "d98f09fae02007bf69b3460b3b1249590a62f21ab8a79917654d95fffe53dac7"
   },
   "gifu/used_house": {
    "files": 27,
-   "records": 912,
-   "sha256": "d6079dbbe7b7431df10c88c226f65731154217c3cca1640c2c26a7ca9e7b3233"
+   "records": 908,
+   "sha256": "add27337dbd2c9ecb99f9fd0f32b1473f7e20c4615a12c0969105e370aef7605"
   },
   "gumma/areas.json": {
    "files": 1,
@@ -299,8 +299,8 @@
   },
   "gumma/land": {
    "files": 18,
-   "records": 1504,
-   "sha256": "e5992b5d3e88826f82ce20fb705af26e7fb09f5d4b6705255015d79a0fe68c05"
+   "records": 1497,
+   "sha256": "794c865d51a4db87703a54f3d045894d216890c65f638cc4493c2b6e48d6e561"
   },
   "gumma/new_condo": {
    "files": 2,
@@ -309,22 +309,22 @@
   },
   "gumma/new_house": {
    "files": 16,
-   "records": 3402,
-   "sha256": "5b656ab4a2f1494fb3366b07f2e9fa6b4be84562ec8ad5477914398099e06915"
+   "records": 3360,
+   "sha256": "3c67612ec6bc06a3d6d7bf119b0bd7c4429e1cf9ac2d35da06d440316c303e40"
   },
   "gumma/pages": {
    "files": 63,
-   "sha256": "3f581458cec470cb599890d7c01f73b23fdd0b54c6106c1ac6cd2230436031f6"
+   "sha256": "70739f67955bacf25270464f620666b47c6539d3454b7d0fe2be7ab3ef0751e1"
   },
   "gumma/used_condo": {
    "files": 9,
-   "records": 353,
-   "sha256": "0cab3732e8aee165f04c15ce3b7bc2998c52ba376b635558bc83f9cb2eacecf4"
+   "records": 351,
+   "sha256": "2019bb1b1c6f4001b59721782c7d5a5ca9a2e67f4bf026cd8a50bc7efc239cab"
   },
   "gumma/used_house": {
    "files": 18,
-   "records": 2397,
-   "sha256": "44e732624a38bc03c1e8d9fc3889c139c829ff63db8207e209252da0f42eac54"
+   "records": 2383,
+   "sha256": "d5db8c5ebbc71c483be78ec5f5382dfd27aab7dffe27ea027c599f75da220bbd"
   },
   "hiroshima/areas.json": {
    "files": 1,
@@ -332,8 +332,8 @@
   },
   "hiroshima/land": {
    "files": 26,
-   "records": 3688,
-   "sha256": "7bba6b3c9f0c799e16fa542f3bd0316a991eed5b62fbc250262653e316408103"
+   "records": 3680,
+   "sha256": "9e56a0fad040dc9158f9e4bc536679c2485de85cb62aedb5daed4bb1220b5864"
   },
   "hiroshima/new_condo": {
    "files": 13,
@@ -342,22 +342,22 @@
   },
   "hiroshima/new_house": {
    "files": 22,
-   "records": 4382,
-   "sha256": "74c1e4d05883f82de9f597a921cc5495d75ab63587f5e88ef7cdb731cfcc0ae9"
+   "records": 4349,
+   "sha256": "307f14b802d7a04533dab0e597b66780d79bc2451371ea3d3746ec2effb5fcf9"
   },
   "hiroshima/pages": {
    "files": 104,
-   "sha256": "9bc1e097d5bd2aacbba804b6b3c806ef753699f40d32fe585f884fd8f22342bf"
+   "sha256": "cfa28e3889c1cc758b3e927c686b4e634c1b67ed7d40767b052c39f46320ecfb"
   },
   "hiroshima/used_condo": {
    "files": 18,
-   "records": 3011,
-   "sha256": "afe54df1fa9a92e39f700cfb26ad20cbf8e5a5ee26a963f9d8f0b1fd85e25e2b"
+   "records": 3006,
+   "sha256": "99895e282f00347d7f93615f78dd001d4e324f126c8f90858437f3ea8f3b42fc"
   },
   "hiroshima/used_house": {
    "files": 25,
-   "records": 3543,
-   "sha256": "7e36683e805faf70c573cb28b9e24070dba8574936fe388d8fe83152531e5931"
+   "records": 3533,
+   "sha256": "40b9345e1c00ebb37ccceab898d9aaf5e07c9b4e4e8383f439d22308c10d2704"
   },
   "hokkaido_/areas.json": {
    "files": 1,
@@ -365,8 +365,8 @@
   },
   "hokkaido_/land": {
    "files": 81,
-   "records": 4743,
-   "sha256": "fc12d020247c535a8b36c7cff9827b703d6cbabef895ecba1796775f8f5dc6c7"
+   "records": 4720,
+   "sha256": "7fe99fc5bf665eab47ffa3740c474f14495eb74fdcfad2a011817e82ec886d2c"
   },
   "hokkaido_/new_condo": {
    "files": 10,
@@ -375,22 +375,22 @@
   },
   "hokkaido_/new_house": {
    "files": 56,
-   "records": 1685,
-   "sha256": "3a5d8c5e7011c456f031fa84c386cfdbc35fd9d7ecee6e646c2b62ed40a2f612"
+   "records": 1678,
+   "sha256": "4a3202dd153c9acc2d5e8bfebe62d948d131b0fa77d6f83af6b27aace133d5da"
   },
   "hokkaido_/pages": {
    "files": 264,
-   "sha256": "35e15f27eafef75fe72a5329221df96a1a91a19bf531d9318a689cc647c2ff79"
+   "sha256": "491ae58e115e2cfe124433f47801b4af731fbd313354cb01c9c7da74aa672f1c"
   },
   "hokkaido_/used_condo": {
    "files": 25,
-   "records": 3949,
-   "sha256": "d93f39b7ac83734281be18115c0de760651a796833a76a82980a8c3f892aac93"
+   "records": 3864,
+   "sha256": "b36725ee0257c64c468853cd5e4a9f2c1ade94d98b73d45d056ce7d02e311172"
   },
   "hokkaido_/used_house": {
    "files": 92,
-   "records": 5259,
-   "sha256": "6c62086cb966b1c017d528d3442696345aa3ad593483cd9d8e38c62668d274f7"
+   "records": 5244,
+   "sha256": "343cf63b1333a3f73a1e11aead9516b6fd32aabd3cf02f5448fa5c3c0f96fa9e"
   },
   "hyogo/areas.json": {
    "files": 1,
@@ -398,32 +398,32 @@
   },
   "hyogo/land": {
    "files": 44,
-   "records": 4942,
-   "sha256": "19288a059b1ab1c58e05ecec8445e910d5ef3d6046555969a47a8fed39ab387d"
+   "records": 4897,
+   "sha256": "2c7ab6744b811fc08f3c27dbf66b26e5a7e4130115c4cfb7ebd6295606400dda"
   },
   "hyogo/new_condo": {
    "files": 19,
-   "records": 96,
-   "sha256": "ec89a75fcca938d4d01fe1ba0ca91c0902b931c103360953ca0dc6aedcb62d2c"
+   "records": 95,
+   "sha256": "b489badd9b2d191ded4d619fe853da756feb14e0a1febfb024fa6575740edc6b"
   },
   "hyogo/new_house": {
    "files": 40,
-   "records": 6466,
-   "sha256": "b2db29fa91c2449a51ca673b22765435089b2adc5d22f392bfbf518184961bd6"
+   "records": 6388,
+   "sha256": "b47e2b6017990b0ae1d325f1c22d36fdcaaec163823a81aca73b59f5220da1bf"
   },
   "hyogo/pages": {
    "files": 181,
-   "sha256": "2a581b66bfa915717aec032cd285aff5f2622b54a4d77e6d7f7c51c02ec98538"
+   "sha256": "e9c963abb05474f6858a1b41eb5052d9dabca198252e7eebe00ed62c5d40cac9"
   },
   "hyogo/used_condo": {
    "files": 33,
-   "records": 8688,
-   "sha256": "a1e436435015ac98bd9c35a8c2df64b3bac91f000e4d85a3e10a0bf872e6d869"
+   "records": 8608,
+   "sha256": "5dcbcf06ef4447e4d29d9286e7b5c861d0df6b4037bcb6b053dd65f079f34bdb"
   },
   "hyogo/used_house": {
    "files": 45,
-   "records": 6899,
-   "sha256": "e8ee239e05094d1d304ee1fec0e06728920853ce2339eb4e70a0c1caea2726fb"
+   "records": 6865,
+   "sha256": "def77e08b71b7ff2fefcab046e4d2bf1ff87a763fa40e1e621bb00be380d21b1"
   },
   "ibaraki/areas.json": {
    "files": 1,
@@ -431,8 +431,8 @@
   },
   "ibaraki/land": {
    "files": 39,
-   "records": 3055,
-   "sha256": "78e90703ed9b546aa4dca901181a884cbb4f7ba184719710d0aa6e19e2a7bf68"
+   "records": 3047,
+   "sha256": "1c54bf6c7a2c492e8f65a09a87dca9a25d8d7b450c12d21f641f7b4caac8e27c"
   },
   "ibaraki/new_condo": {
    "files": 4,
@@ -441,22 +441,22 @@
   },
   "ibaraki/new_house": {
    "files": 36,
-   "records": 3909,
-   "sha256": "a6ce237cb981ccbcaa203a7c07feccf33f91de80dddd96a7bedda7f4b9c9a171"
+   "records": 3908,
+   "sha256": "48bb7d02ddbd744b7a358b12777c7ad37ab6541442ec8190a9c699c0c32a9860"
   },
   "ibaraki/pages": {
    "files": 135,
-   "sha256": "73270cc247341c069259dd0f3ec5987c1d763dba6f82a07643470e4946bb6323"
+   "sha256": "445a0a091f5c13292b247ccd8b25bcba36e65bc78fcbbc04638fcf236d347424"
   },
   "ibaraki/used_condo": {
    "files": 17,
-   "records": 452,
-   "sha256": "7561ce5390a909bcd3cb1031883c0d13b4d8bf02232a8daeda5ef0751b5028f7"
+   "records": 449,
+   "sha256": "51d5cfe444070eb373afcd2d26c9a10d913463faeda618dea2309164a8ec90eb"
   },
   "ibaraki/used_house": {
    "files": 39,
-   "records": 3300,
-   "sha256": "140ce11649679320d9dc0f96a022bb0e837a9b119db86d380025cf1799caa034"
+   "records": 3297,
+   "sha256": "1e4ad9a01c23a67b73fc134289a5bbdaef7887921102be05049e6beed1d4a143"
   },
   "ishikawa/areas.json": {
    "files": 1,
@@ -464,8 +464,8 @@
   },
   "ishikawa/land": {
    "files": 16,
-   "records": 1488,
-   "sha256": "e7d0edd9bf03ef260ed3fa105a7a3727df76c26b40b091bc61a5e82b78c01d3e"
+   "records": 1480,
+   "sha256": "878efc9bf018a9c3e2e7f49e35bdf14b1abf211cfe2059b8607f742d1ae8bba6"
   },
   "ishikawa/new_condo": {
    "files": 1,
@@ -474,22 +474,22 @@
   },
   "ishikawa/new_house": {
    "files": 12,
-   "records": 707,
-   "sha256": "1f6a82394a74f18cd9032523ca71a104d0769349b0269f33279e5dd50d379a39"
+   "records": 705,
+   "sha256": "ff1c420462913c10b1302038f3b58107127ff53ff639e6356968091476fef166"
   },
   "ishikawa/pages": {
    "files": 49,
-   "sha256": "7bbf4a8031adc37ba2806c45941a61f2d70bf7e345989c0d7a324672e9f01b97"
+   "sha256": "132f104960fe9e66b7fca493ba156fac43501dd978b9d4629e7acf612362bbaf"
   },
   "ishikawa/used_condo": {
    "files": 6,
-   "records": 212,
-   "sha256": "5fca94ef10ae1a4493c31dfb82ec3e83b497d2021a3d5f5a41864f246b6d2c17"
+   "records": 204,
+   "sha256": "ceca876f128ab8ea69726d720889f3ae2d6087d20493862b33aa2ce727a20b2c"
   },
   "ishikawa/used_house": {
    "files": 14,
-   "records": 869,
-   "sha256": "e6bd94579f592d47f775f7a09a28131f22931f5540b2d1d7cefa50419e83b553"
+   "records": 861,
+   "sha256": "cedd44deabc08ce0fb1838a21bdf5166615b8a63619b0dec7a6eccd1d69095fa"
   },
   "iwate/areas.json": {
    "files": 1,
@@ -497,8 +497,8 @@
   },
   "iwate/land": {
    "files": 18,
-   "records": 428,
-   "sha256": "bc3c607310798fdf3118f7e268431481e91676c93471b2c7a7945c495fa82e66"
+   "records": 426,
+   "sha256": "b7253efd4d53bd481b59e59627c9d5a2c70db11dd9a3afa4b34eac2f947cd371"
   },
   "iwate/new_condo": {
    "files": 1,
@@ -507,22 +507,22 @@
   },
   "iwate/new_house": {
    "files": 14,
-   "records": 469,
-   "sha256": "8435aa8f798fac11743f6ba0653950dc1056c73e15b3fa725140772a2b1d5298"
+   "records": 468,
+   "sha256": "c240d8b4a8a5ea72e593d602bf233883fbb38c7d3f176a2f6f88e9d0af4ca4c4"
   },
   "iwate/pages": {
    "files": 57,
-   "sha256": "983add9230199ddeec11615ee06008148034346ac2a3c581e953d1acd4963d20"
+   "sha256": "973badfe99479da56533d7cab94c53358d1cfe0caec91f2f5eaef7d8cad8d5e8"
   },
   "iwate/used_condo": {
    "files": 5,
-   "records": 161,
-   "sha256": "737e8a190419b5c0d39167e694a5587db4e4c1e4c9bbf479eee1a4a815cb4c55"
+   "records": 159,
+   "sha256": "2dd57c236118e89d162eb1cd5a68f08ca24b5d4b164f84fedd2a0f3440ae73f4"
   },
   "iwate/used_house": {
    "files": 19,
-   "records": 378,
-   "sha256": "8f0bb3f8d66d410a2cb4971bb24e0dab9c2690baf83aaf9d34bf9921e9420a8b"
+   "records": 371,
+   "sha256": "bfdfa98740824a292d83b65f68b99a0064cd142abb9fafb635e798077f63dc74"
   },
   "kagawa/areas.json": {
    "files": 1,
@@ -530,8 +530,8 @@
   },
   "kagawa/land": {
    "files": 12,
-   "records": 727,
-   "sha256": "86309b269e82138b49df326194fa5278d77f83b0bdcb63311ae2498ba4819224"
+   "records": 726,
+   "sha256": "5569eb95b3decfb1995444e4f04050b086bf650fff6372ac2d3b3b46cb4b9379"
   },
   "kagawa/new_condo": {
    "files": 1,
@@ -540,22 +540,22 @@
   },
   "kagawa/new_house": {
    "files": 10,
-   "records": 1579,
-   "sha256": "0ca58a80aaf9cb78c6e637aa9b7b9b9d763ad05bc5f22ee4f4861cbfb5ad45f6"
+   "records": 1581,
+   "sha256": "9e2228a98943b726e9a0922818210fdf1b03610202c4391a4f3861a9171e9b81"
   },
   "kagawa/pages": {
    "files": 40,
-   "sha256": "e4a94447a9edf28a451dc83c85421cbe60361632e65c8fcca5a308d5f22f0593"
+   "sha256": "4ec0136e2d04d13df78173b272ad578d35785ecefcdf4aba33fb1c61239a07f2"
   },
   "kagawa/used_condo": {
    "files": 5,
-   "records": 399,
-   "sha256": "780e0bc4a2a1356e9ffe9f1ad1238849540184690a0d7685e56b4be898d5e3a7"
+   "records": 398,
+   "sha256": "44d32bb970c7fdd93ba3bfd83b9564baf5c4cd95325030652ed0546fc853f8ce"
   },
   "kagawa/used_house": {
    "files": 12,
-   "records": 745,
-   "sha256": "f720231276c0d8f8b2aee112bfa42a94a0c7e7acbc3e773f5b2bc26024c29837"
+   "records": 741,
+   "sha256": "ba472ea4ec409b5a8b0508e3e9b1b7f855bf0ba9130e76397534aeeb83c89088"
   },
   "kagoshima/areas.json": {
    "files": 1,
@@ -563,8 +563,8 @@
   },
   "kagoshima/land": {
    "files": 18,
-   "records": 1147,
-   "sha256": "42b1f16bc04f0c09d15a391bc574e93a43ad5ac226c5608424ec8dae5d2f772d"
+   "records": 1146,
+   "sha256": "797ae6fd0d0d14ff91fc147ab56b4c727993290aaf78ece566a5a67c05439706"
   },
   "kagoshima/new_condo": {
    "files": 2,
@@ -573,22 +573,22 @@
   },
   "kagoshima/new_house": {
    "files": 18,
-   "records": 1413,
-   "sha256": "9608456f8e8a80d267ac1317841cf138a1a1f9fc28a265b33a527205e1fbcb02"
+   "records": 1420,
+   "sha256": "481a13361d6881ccac789c7a592f3075db01447251a75ae291c53b376aaa09bd"
   },
   "kagoshima/pages": {
    "files": 68,
-   "sha256": "24e71c9d7530d0a7cac71f97c6436bf11fed19ba6292b67bb49ca2ac320ed389"
+   "sha256": "1570c451f200989693623c362970be8dba305151fe9231c2d81cc2afcf4ee1c4"
   },
   "kagoshima/used_condo": {
    "files": 7,
-   "records": 437,
-   "sha256": "f52fdf4564e0c7239f0cd9f5fdff80d26e23837062eff80d3544bb803bc42f55"
+   "records": 432,
+   "sha256": "e7de1eb2370d724af49eebff79eeaa60321a161d4b2bccd5f27ec3d2679cb12e"
   },
   "kagoshima/used_house": {
    "files": 23,
-   "records": 1307,
-   "sha256": "2085240f858f7f642c96311159fa1144c1fd57730839b430924bae4c161be0ad"
+   "records": 1298,
+   "sha256": "c6fa794b72e35aebdfe9d7e2fed624e582375bc0f658d593ce9844b3272cad8c"
   },
   "kanagawa/areas.json": {
    "files": 1,
@@ -596,32 +596,32 @@
   },
   "kanagawa/land": {
    "files": 50,
-   "records": 6116,
-   "sha256": "15df1c1b354f81ddab6458752cf2f7d49c56c17c5d24118d57605b647854cd88"
+   "records": 6091,
+   "sha256": "10d7b545daa7a076a4ad5e3c0542c2aeabcbfef60493f811da590960c0032e52"
   },
   "kanagawa/new_condo": {
    "files": 35,
    "records": 161,
-   "sha256": "2bf36c43dbfa719e727066a7c187c7242dde5029f0c87ffc1f20b04933f36bfc"
+   "sha256": "b56a3cfc4e59b0d39ac0deb1cd63a0c2ca80a10621d8c45ea962d3c18f65bc5b"
   },
   "kanagawa/new_house": {
    "files": 50,
-   "records": 12895,
-   "sha256": "d2babee2f2175b5c9d57ecd52c15049d32b97c16b250ca4a57eae1727f5c48c5"
+   "records": 12670,
+   "sha256": "0bc110f33cbac5d31502c22c57e75ec5de1a4cbd22df61fac385080c2c7abb08"
   },
   "kanagawa/pages": {
    "files": 233,
-   "sha256": "280f3db77250cf225a00b896bdf85e03d2058ee1e6527e8456883a885f9b1dad"
+   "sha256": "bdc853f06e31e989aaf8bd44526e16659dd37650ef8b0ca040b73d8127bac902"
   },
   "kanagawa/used_condo": {
    "files": 48,
-   "records": 15020,
-   "sha256": "20ab645cf3fd133117f0c0c53c6ccd0c1e90515ce5e69f76e47e56fe9f128591"
+   "records": 14786,
+   "sha256": "2aa3d7b627c339339ca2632c72cc5ff4037afd2e7e29e221fca2284626b65133"
   },
   "kanagawa/used_house": {
    "files": 50,
-   "records": 8762,
-   "sha256": "c5a92a33c0adc4c1629290d919f32b5e509e0cb9c529b3b11ebac52c38d74f68"
+   "records": 8660,
+   "sha256": "a35fc8f7c2fddabf24625058389a3e513619359a00343b179cf38297836aa390"
   },
   "kochi/areas.json": {
    "files": 1,
@@ -629,8 +629,8 @@
   },
   "kochi/land": {
    "files": 15,
-   "records": 1784,
-   "sha256": "fa2275ac508cfeb2ee1529be5cabc23d3854f706259b15483459f7186be29b69"
+   "records": 1778,
+   "sha256": "a6a8e70be83b94e72c0752c36908cde7a2dd906f309830e43ae385c98b268030"
   },
   "kochi/new_condo": {
    "files": 1,
@@ -639,22 +639,22 @@
   },
   "kochi/new_house": {
    "files": 7,
-   "records": 1580,
-   "sha256": "9d8ea931dd6ad35f722bfe120226ddc34b706b9c38a28faed89671cf439799c7"
+   "records": 1585,
+   "sha256": "a5f6e627e14a474a3155574f508585b229e9cdb1555aa824708cf20be9a82810"
   },
   "kochi/pages": {
    "files": 40,
-   "sha256": "1ab52052a112ada890e955a2af675ae109bc7c458d8b0756c67148681f3b8164"
+   "sha256": "60fd119886b2671070d645aae2b989bb573b4b6c61465ec31cd90d00cd74cace"
   },
   "kochi/used_condo": {
    "files": 3,
-   "records": 377,
-   "sha256": "b717b84e8b07700f4fb2da9520e14bf789c709c0e0e5a114893971cacbec8dd3"
+   "records": 374,
+   "sha256": "e8f5e0338b765d88e5eb02ecd9dea457406c2004de6f762f0185f3325b4e1425"
   },
   "kochi/used_house": {
    "files": 14,
-   "records": 1534,
-   "sha256": "03f55dcaef2b4c112b52a742ae9e68d25fd56c38afd3f26fcc628ecf083944a0"
+   "records": 1533,
+   "sha256": "632dbc308c3f95100a9a217b13ef708e7c041463aa3494d84f3abbe35d01d661"
   },
   "kumamoto/areas.json": {
    "files": 1,
@@ -662,8 +662,8 @@
   },
   "kumamoto/land": {
    "files": 25,
-   "records": 803,
-   "sha256": "b14949889d59261d04c15b131f6501c0a3426f50347f9468734482ef5b666cfb"
+   "records": 798,
+   "sha256": "ddc8940dd7b3bc1d619135b900ef99b64afccb462b76a0fd37d9aaa23255e1b4"
   },
   "kumamoto/new_condo": {
    "files": 3,
@@ -672,22 +672,22 @@
   },
   "kumamoto/new_house": {
    "files": 20,
-   "records": 3562,
-   "sha256": "04880678f92cefb598bffa68e632d482d3f854b165e8da77eee220db91634760"
+   "records": 3544,
+   "sha256": "bf9cb0873dc071e9b8a632d325628d8ecc32efea4cae9c49b1f119d75951057e"
   },
   "kumamoto/pages": {
    "files": 83,
-   "sha256": "60c1ce2b161638cd6849e0c8537139ed36a45f3f5c37f2bc91b60f52126a12c7"
+   "sha256": "6b062870300a86494365ead4a658f4391e7390b7996eca148e4d6bbaf02967fe"
   },
   "kumamoto/used_condo": {
    "files": 10,
-   "records": 586,
-   "sha256": "86f46d23052d869153eaae1f90fe3c928d8f44e153e7866781f2c35c1e837445"
+   "records": 592,
+   "sha256": "f9be122bd0b63294b9f857df9536b30b119ff460e28f0197193633ebbfe148d3"
   },
   "kumamoto/used_house": {
    "files": 25,
-   "records": 1177,
-   "sha256": "3c50c7ce22d28db06141343ca1b17c39592c0568e833d196b141829253baab67"
+   "records": 1170,
+   "sha256": "52463ed3ddac347f68472ae40abe4216d5c2b53b8a41f17673884e8c1ff73c27"
   },
   "kyoto/areas.json": {
    "files": 1,
@@ -695,8 +695,8 @@
   },
   "kyoto/land": {
    "files": 31,
-   "records": 2841,
-   "sha256": "fb4aee0d42cc4e90efe11ef70740f60a7d396cf29d3f6b7734e18902badc4af4"
+   "records": 2834,
+   "sha256": "d42e17f0bd78d5318ef28153f78c1a06d7ab2c50506a77d6a82ba812ea6309dc"
   },
   "kyoto/new_condo": {
    "files": 13,
@@ -705,22 +705,22 @@
   },
   "kyoto/new_house": {
    "files": 28,
-   "records": 2558,
-   "sha256": "82d613c9e3bf98e2bf666a2bba8bb5838720d831be889e2ee636c67f478361fc"
+   "records": 2546,
+   "sha256": "ce72f3cd2d8164b4a4fb92918a24b90ec69678576b51f1b3d97ded76f98345de"
   },
   "kyoto/pages": {
    "files": 130,
-   "sha256": "02254efe3099b40efc559007be153bb64f617b7610816c595fabffe1b1ef511c"
+   "sha256": "6567ecf59e023aef7579917b5acdd2d786bec6e49d3ac6ea517ecb6b6b97813c"
   },
   "kyoto/used_condo": {
    "files": 27,
-   "records": 2984,
-   "sha256": "bcd81af788cd2601970cbbc8a2fd9514e141fe0aeb8455220fa45c2066f0d168"
+   "records": 2964,
+   "sha256": "080dc55a4bf5838857532b05f8833f2687215bdd0d948487fc20b60d87492ec9"
   },
   "kyoto/used_house": {
    "files": 31,
-   "records": 4088,
-   "sha256": "ce1ad6a9794cf8f1503b37ffbe1bcfa352ce37ec36a5a63e0b0d47c134a682ae"
+   "records": 4068,
+   "sha256": "7db49efc5558ba3b25c7b8f73b4d43c1dcf49d42051978577104cf91da3de280"
   },
   "mie/areas.json": {
    "files": 1,
@@ -728,8 +728,8 @@
   },
   "mie/land": {
    "files": 18,
-   "records": 1401,
-   "sha256": "14ead6b965a6001d9247738fc9641c061ac475c73b17f47f31d73f1dac1dd223"
+   "records": 1392,
+   "sha256": "93d6016672e63a4ff67becca3f3e33742a659c9bc73836e1d924cd939a8ac59d"
   },
   "mie/new_condo": {
    "files": 2,
@@ -738,22 +738,22 @@
   },
   "mie/new_house": {
    "files": 13,
-   "records": 677,
-   "sha256": "f758616d60a2c20cc0361edaec58cf2fdd568994edf584c52041eff24ac10f9e"
+   "records": 676,
+   "sha256": "fd07ce18a5f18d734e4a0445f062fcb9e59ca9f18544fe499859d78ab8afcac6"
   },
   "mie/pages": {
    "files": 58,
-   "sha256": "9de5ee6502c8e31dfecdad1e0ee460558f67359101d450081242aa114413f187"
+   "sha256": "0a28ffb224ba3fdde4d6fe3531362b147bd5afbf1882fb8a0fa7aa0ee52eff15"
   },
   "mie/used_condo": {
    "files": 8,
-   "records": 214,
-   "sha256": "43c6b4eb35442e2e2508b0178454bc4e90c41acb0a89740fb006ebcfea84ca0f"
+   "records": 206,
+   "sha256": "c6b3ab146438f7d8b1d0391015465ffbd57795970bbad3acc8ccd2fd4d79c477"
   },
   "mie/used_house": {
    "files": 17,
-   "records": 1194,
-   "sha256": "94f6985db3fa4ebe7b46107fbc4120da94349f0be6005f92e5e85a840dddaf05"
+   "records": 1190,
+   "sha256": "7331bd6862a18f7ea8bb292a4c08e4334cf3847d7530f1e9fd7ef86a888b9e1c"
   },
   "miyagi/areas.json": {
    "files": 1,
@@ -761,8 +761,8 @@
   },
   "miyagi/land": {
    "files": 27,
-   "records": 2537,
-   "sha256": "48f391c46bfabd678c990f92a7931e79bdcbf6bd439a8f501c5f0f2fda9f0be0"
+   "records": 2524,
+   "sha256": "4927defae682dc2447e1eefd1d66fffaf8aba4d6d87a23941ff5004711b3956b"
   },
   "miyagi/new_condo": {
    "files": 7,
@@ -771,22 +771,22 @@
   },
   "miyagi/new_house": {
    "files": 25,
-   "records": 5605,
-   "sha256": "fefc154dddddac087365c96e89367c803893e82aead70f91275f9b06da0dd2c0"
+   "records": 5625,
+   "sha256": "f97d12eac9c5b431017363c543a6bcac1f46dc68f2e59165a02c2562bbf19892"
   },
   "miyagi/pages": {
    "files": 101,
-   "sha256": "6cb7ea46ab51dcda8c3ab19045ef25529c5fb0d09d0dd3cb3bf624ffe9699775"
+   "sha256": "7f438206edbf33fe3be1fccd8367d56c5d4a03d6782e0fa51dfbf2247fcdc413"
   },
   "miyagi/used_condo": {
    "files": 14,
-   "records": 2626,
-   "sha256": "9b7252ffa8760e506e317dc127f5948cfb9df5d03baee4ccf4700c73f80b9da5"
+   "records": 2604,
+   "sha256": "00e4643cdcd772de807363c4b6056f7d82b35140667f6b00b48b3ee14c2059a1"
   },
   "miyagi/used_house": {
    "files": 28,
-   "records": 2756,
-   "sha256": "e39bd756227536d5ee3c3221ffd63f7e9e6a7ab97ff50cf78cf95ece9c2d92d8"
+   "records": 2747,
+   "sha256": "bb6a9f9bda0cfdd7fd7c9a1d8ff76a76f412bef5f09941102bfb87a2cfa5ada8"
   },
   "miyazaki/areas.json": {
    "files": 1,
@@ -794,8 +794,8 @@
   },
   "miyazaki/land": {
    "files": 14,
-   "records": 958,
-   "sha256": "0614c21c2728445b1f6b307908c452a860599bf345824ae27fd37e69e1de5fdb"
+   "records": 944,
+   "sha256": "df5b3f9cdf85d08841469ebffea61bfa8cb46641356a8697eaa7205dc481bfba"
   },
   "miyazaki/new_condo": {
    "files": 1,
@@ -804,22 +804,22 @@
   },
   "miyazaki/new_house": {
    "files": 13,
-   "records": 934,
-   "sha256": "30d5dc1a002993526691e48e56410cd501066ec7814ed52e5fa29e970210730b"
+   "records": 928,
+   "sha256": "b3dbad6f621674144a70c132d933da44f32685361278fa007a410ef2793d9537"
   },
   "miyazaki/pages": {
    "files": 46,
-   "sha256": "f80414b3dad8eec1f702d82cc24b91bd9e73b08d9c092061a910df2e687ca904"
+   "sha256": "91df65653bfc5e18e7e172618be2094503ede2ecb44a0532d3b12d2f7c3811ef"
   },
   "miyazaki/used_condo": {
    "files": 5,
-   "records": 328,
-   "sha256": "314e30bae934b89dd7c70276c11bfe62045ef863dfd735a8aa1efe6c8a3cd132"
+   "records": 325,
+   "sha256": "1453ce7b06d9490b812de81f2f52e284fc8707b1ab15ff4c79f5a954985e8329"
   },
   "miyazaki/used_house": {
    "files": 13,
-   "records": 1310,
-   "sha256": "117192221fad2918ddca104c7c4bf06588a14a8554ab8aff22387709e974bdb4"
+   "records": 1301,
+   "sha256": "974fd507c533be0b01a44078b690fce0a109d64362fcd68bde93c21910dd9eaa"
   },
   "nagano/areas.json": {
    "files": 1,
@@ -827,8 +827,8 @@
   },
   "nagano/land": {
    "files": 29,
-   "records": 1147,
-   "sha256": "4a65d361d68a3fc077104c356ddca0696ced7a28cdfd277142694dbf6b40328c"
+   "records": 1142,
+   "sha256": "f342d58b5e3acbe1d6e41bca92572505d663b3a66c2c1025097d14a08bc75a27"
   },
   "nagano/new_condo": {
    "files": 4,
@@ -837,22 +837,22 @@
   },
   "nagano/new_house": {
    "files": 27,
-   "records": 1126,
-   "sha256": "bca6d511e46a4cdff73715c77fd8b718ef6f8dceebb816b9fa6ea79028f0fd75"
+   "records": 1128,
+   "sha256": "83bc37902d1bd8a96da73c48effca13cbffd418521600aff206f0086055c633d"
   },
   "nagano/pages": {
    "files": 105,
-   "sha256": "2c385a5a42efa948acfe46b0cd0fbca3c4a45ef7ef3d59e6acc6ca6b05c68ac2"
+   "sha256": "e0f4f47fa6a3d9a852805d1f4f7a338dfd5beb80540960e7610deb2a9b616626"
   },
   "nagano/used_condo": {
    "files": 13,
-   "records": 168,
-   "sha256": "3f3d6e082463089544ebd9f90dd8f96c2f85f2f777b56785fb0f52fb14b7f805"
+   "records": 167,
+   "sha256": "93969cf8b4b02ba590349f0f030164adeb9050b313010e60a2c8fc6d92516738"
   },
   "nagano/used_house": {
    "files": 32,
-   "records": 1341,
-   "sha256": "3363b5ff4cdb2c524d972a6f3935584c846cdf37905a70a530567d1fb46f8d5a"
+   "records": 1339,
+   "sha256": "936b25a87dc458a7d69b0fe5ddd5d17f1fdb175fdf4504757a3d11f3b4b5e9eb"
   },
   "nagasaki/areas.json": {
    "files": 1,
@@ -861,7 +861,7 @@
   "nagasaki/land": {
    "files": 10,
    "records": 414,
-   "sha256": "44c56ce73313c145a8039f9a12c702b8968458c2bbf51eeca8543635c0faf8af"
+   "sha256": "8154adf85ab4bafdc9f0134cc8e522a93c4c0394b452989034c68c0e7b57a6b8"
   },
   "nagasaki/new_condo": {
    "files": 3,
@@ -870,22 +870,22 @@
   },
   "nagasaki/new_house": {
    "files": 8,
-   "records": 299,
-   "sha256": "4996cd8b64f0104885ee6c46bfa0c9074ed8918ea8c8c0335d74d5bf396a8b55"
+   "records": 300,
+   "sha256": "551d220c80576ec43f92cf47246700589cf15b41704fd0948d9f7c3b42ac4e2c"
   },
   "nagasaki/pages": {
    "files": 38,
-   "sha256": "e2bb1dad553d74d7190a45c40769f9c0238f9d75b3fd046894aad354256689c3"
+   "sha256": "10dde13a169799c2ddff7b133cce1c564df952b2bb35025a4b9a42ac282575d7"
   },
   "nagasaki/used_condo": {
    "files": 5,
-   "records": 279,
-   "sha256": "023c447b243d5c08ae90b15a204a1abfe73cba6b06a69a05d1d223882db96529"
+   "records": 284,
+   "sha256": "ac64e21a6cd11a402e239d26138cf67fb47b9f6b23d96f715fa8503f468089b5"
   },
   "nagasaki/used_house": {
    "files": 12,
-   "records": 500,
-   "sha256": "76b2e04c04446bbf2c037f6310b064f2c070cd57d133aa04f159332533ac87fe"
+   "records": 493,
+   "sha256": "ea39b79cbb96e49b59eb0f09231d7bd70b7fd4f9151b5bc7fe40168672518d7f"
   },
   "nara/areas.json": {
    "files": 1,
@@ -893,8 +893,8 @@
   },
   "nara/land": {
    "files": 28,
-   "records": 1464,
-   "sha256": "bf2ad3f4e1f3c09995a14de42ec47cc25888fbf1efdd6b768193dbb1bf20b2b5"
+   "records": 1465,
+   "sha256": "04efe1bc0df10f757268c64155d8131f2b81b301007ff7eb839e3c76f204ad6a"
   },
   "nara/new_condo": {
    "files": 2,
@@ -903,22 +903,22 @@
   },
   "nara/new_house": {
    "files": 23,
-   "records": 1796,
-   "sha256": "96c11865c2f460d6faf2c527f61f4fba24a9bcac3dec2edc24f4400084f974fa"
+   "records": 1771,
+   "sha256": "5196396025bfc883fc2d447b20c1576311a623c00548da7248cb99940f525dc7"
   },
   "nara/pages": {
-   "files": 102,
-   "sha256": "bc8b30d7552d24b86e5a551813f6fa20083e90e3444214bb55499f004c8a0fe7"
+   "files": 101,
+   "sha256": "e90a26f2558c2b60d3e2d8bcc435ed00c962b61dcb231d83ee8beefc50c0afe6"
   },
   "nara/used_condo": {
    "files": 17,
-   "records": 832,
-   "sha256": "4ba5369a414e8ced529ca85861503d7996c876983baabfad75e77b07a0ff643b"
+   "records": 840,
+   "sha256": "932e664a193bf7efb87a760201eeffaf2ac8347aa44d02df1a9744ff512e7ccc"
   },
   "nara/used_house": {
-   "files": 32,
-   "records": 1461,
-   "sha256": "efa73ee6c72a856ed3e4ecb1d854b04b496df4b4db543721f425f4c5d2b85e9b"
+   "files": 31,
+   "records": 1455,
+   "sha256": "e885b88382a41fdbae7cd2086797103be98e8ef5c163654eeed9ba7bf6158976"
   },
   "niigata/areas.json": {
    "files": 1,
@@ -926,8 +926,8 @@
   },
   "niigata/land": {
    "files": 31,
-   "records": 2268,
-   "sha256": "8f0beaa495dbc4cd66cdb3b1711cd13c7497c7bddd16a9f27bdbd631c2be5c1e"
+   "records": 2282,
+   "sha256": "f4253a7ef72d4d1c2bf0e96bbb9c09257f55d02110de5a91ca5c068a341e6217"
   },
   "niigata/new_condo": {
    "files": 3,
@@ -936,22 +936,22 @@
   },
   "niigata/new_house": {
    "files": 23,
-   "records": 1178,
-   "sha256": "71d79741a5d73894aa6a895edce96a710ab6239161594733474357c2d31a059b"
+   "records": 1156,
+   "sha256": "cf79032b20b1d8460d4032154af426a102436c563e6816c78c303447609f266a"
   },
   "niigata/pages": {
    "files": 104,
-   "sha256": "3544e77a409d17fdb3ddc5d305edf15e3262c2a2eb46bec08856676318316528"
+   "sha256": "713e965bcb69bb08ebc3ab872d22797c744695e4b19d1b54522cec3780ab915c"
   },
   "niigata/used_condo": {
    "files": 13,
-   "records": 626,
-   "sha256": "3cd3bcd3fb83eadf69ae1dc2d24c41af551af37e77f5058f33cb4e90f3a7bf9e"
+   "records": 638,
+   "sha256": "f25f9fc811ce3231a9b5e6347cce5e3b9f8aab3deb88e8510fb187b45ab73936"
   },
   "niigata/used_house": {
    "files": 34,
-   "records": 1647,
-   "sha256": "5b20118cd205eb018c3129509085ec1d5ffc939866c76b1d2547ebf27a3ebf5b"
+   "records": 1633,
+   "sha256": "a3065fc87f9b8ccd32623bf3d320bff905250055b48b7470321458779689cc89"
   },
   "oita/areas.json": {
    "files": 1,
@@ -960,7 +960,7 @@
   "oita/land": {
    "files": 16,
    "records": 835,
-   "sha256": "199f1203d22fd8d7560ed86dff04d68d27b934e33186f963c5e28674c8d5c593"
+   "sha256": "85fe255fa5e0939c4b233c08796610a719ce4a244d668ab90f2c51a572996014"
   },
   "oita/new_condo": {
    "files": 3,
@@ -969,22 +969,22 @@
   },
   "oita/new_house": {
    "files": 11,
-   "records": 1144,
-   "sha256": "569e52c7354cb3a648e956e7b3a5bc7b2adf137f0afdf6d06afe93936936db23"
+   "records": 1135,
+   "sha256": "fb4aa95a602f0e2f82d38c5730cbd2ed602557d4b7dd425b6245219294b9cfb0"
   },
   "oita/pages": {
    "files": 54,
-   "sha256": "11754103cb16645aab763022f45e57727cd97d32b0869589177f343922b42937"
+   "sha256": "440dc63677ac7a6e930528ff6ecda3af30b12a214d7b0ea2dcb89b9115a6bf58"
   },
   "oita/used_condo": {
    "files": 8,
-   "records": 491,
-   "sha256": "a264bfc47a7e017d028bc1fc4afaa62afd310ec8ca1ce1162fda6c090986ba22"
+   "records": 492,
+   "sha256": "daad0dd6fb7da087a376a388d723ce7769b7ba7d07a1cddbcf711257d23e8449"
   },
   "oita/used_house": {
    "files": 16,
-   "records": 1001,
-   "sha256": "b2efe2ca82cee2983acc31315fc253be7cc0411da233ef19c13439cc8f460b28"
+   "records": 1002,
+   "sha256": "80ed6dc23314aea528a58990513842465f9d8b66024e19ab07b70d7e0d9087d8"
   },
   "okayama/areas.json": {
    "files": 1,
@@ -992,8 +992,8 @@
   },
   "okayama/land": {
    "files": 26,
-   "records": 2158,
-   "sha256": "67662236345f75e15ace6934720923bfd98a4fe56086605a27807aa534efb0e6"
+   "records": 2159,
+   "sha256": "6a0277fdda813bea1bdd2a77cde247f9778831f9fc92a9afed399b1f5eb2955a"
   },
   "okayama/new_condo": {
    "files": 5,
@@ -1002,22 +1002,22 @@
   },
   "okayama/new_house": {
    "files": 21,
-   "records": 2262,
-   "sha256": "3dd88b6b54ab12a2ce9ad1feb828ca74223a596da5f6469edfef2a25b1bbc6e9"
+   "records": 2276,
+   "sha256": "adefa17f86e130bb1c550bf1608e367bc9db6f2185e6abef69daecb3422f4f9a"
   },
   "okayama/pages": {
    "files": 89,
-   "sha256": "3d37a87fa728f161e57c8f4bd77309d17fefb1b75bbc6fd50e3cac9f0cb5116c"
+   "sha256": "dec354191f1b22e267e5c58c1e87a09feeaae97ea8d70378dce097ae8acd2f76"
   },
   "okayama/used_condo": {
    "files": 11,
-   "records": 860,
-   "sha256": "b829406543335cd37b0d74a1b5d266672487dd2d56fbf53a8f49d05852b5eea7"
+   "records": 859,
+   "sha256": "b8cf3fb0b1cdd5d1e37449541d2c013478c80433a8b42c9027d49adf2fd50abb"
   },
   "okayama/used_house": {
    "files": 26,
-   "records": 2542,
-   "sha256": "893971ef4f5d54c0c4d3457778da64a975878b888f2dfd97d64b6150136a2579"
+   "records": 2560,
+   "sha256": "81823e71061166f58947df7403492618daf60e33675d6018aa1f889742f1aec6"
   },
   "okinawa/areas.json": {
    "files": 1,
@@ -1025,32 +1025,32 @@
   },
   "okinawa/land": {
    "files": 15,
-   "records": 564,
-   "sha256": "32d43f18da4c44a0f28b9e5955c32292e606a48282b04623d95ab1a27449d0b9"
+   "records": 560,
+   "sha256": "6d182426f8a89c32a09c8c3c9eb6f23230a152ddaad32816c4b5211e5ecaefae"
   },
   "okinawa/new_condo": {
    "files": 10,
-   "records": 61,
-   "sha256": "10443bc9d8da15ed82a1680d76d206796ab8011b464bc73a671046be315d30da"
+   "records": 60,
+   "sha256": "7de8a80c6213cb1ce9279fcac16c9982e19c988939c6ade24dadf6eb74414dbf"
   },
   "okinawa/new_house": {
    "files": 13,
-   "records": 1598,
-   "sha256": "ac070ff646b8e5953a71070fff6a4ecaa8d52afd272816300893c1b4ac9542d1"
+   "records": 1588,
+   "sha256": "65cb2f666eb81919b9e48d7b188ab541374ee689bd91a08664147fcec99f67a4"
   },
   "okinawa/pages": {
    "files": 67,
-   "sha256": "a86c284acc5eb345d0a0d0b359df1c4c8db7a8b3b07d01aec692d61c4d2cc595"
+   "sha256": "04ec4d104ea0f1f4d0643550de924dd4a9484d6343c46f568d44c3fca1071933"
   },
   "okinawa/used_condo": {
    "files": 14,
-   "records": 819,
-   "sha256": "01e97e31fdb051fb6653e3ea9b88e82e04b6a5bb17a902376b141c29b1d719c3"
+   "records": 813,
+   "sha256": "fc032d9ba8980eee40184466d6a30f7dd3e59094f518850a10c1528761153bc9"
   },
   "okinawa/used_house": {
    "files": 15,
-   "records": 445,
-   "sha256": "7cf482a20a2ce81c99112010c67450c32bea69dc7d9f5a306a69792c9edde1a9"
+   "records": 448,
+   "sha256": "3692a3d7925c4c3502d8a4f7f41f29e059c1783af339d1acc5b3225340ea8d81"
   },
   "osaka/areas.json": {
    "files": 1,
@@ -1058,32 +1058,32 @@
   },
   "osaka/land": {
    "files": 67,
-   "records": 7987,
-   "sha256": "58306696f01460b3b4a8c3ebc9ff43caca7c679fdf5a051cd21c8a9a4b23dede"
+   "records": 7901,
+   "sha256": "fc9e6a726aa85daf5c448ac53d67e2afd7af2b095a360928e84511c753d7d35b"
   },
   "osaka/new_condo": {
    "files": 43,
-   "records": 261,
-   "sha256": "6100b85c83d9c03866170d70723917d78c32c9ae7498641affcdda0634a11208"
+   "records": 263,
+   "sha256": "43970946eef9c14cd301c3079ebe4c06778411ee45aae9a1d75ddd705d3e8a22"
   },
   "osaka/new_house": {
    "files": 67,
-   "records": 8680,
-   "sha256": "25b6cbe5e9636a559586cc5e9f508c5d3a0bb88becb6d8cf8998d2158505ff90"
+   "records": 8408,
+   "sha256": "ed27e03bf3494c0a7a8df714925423c662423033aabac7b35f31a283680dbc5c"
   },
   "osaka/pages": {
    "files": 310,
-   "sha256": "04410024e11b379fd08b1c01df32ab21656edbe975007ee0c9450fd139b6e27a"
+   "sha256": "3440c0f0550c2781a453d7cfffe61c153800c63ab2aa215b6e49dc07d68f5632"
   },
   "osaka/used_condo": {
    "files": 66,
-   "records": 16210,
-   "sha256": "024585ecc14d4fcfbef664b2f29bf53a39e95d0fe9bb2fe083975d697b0d941f"
+   "records": 15946,
+   "sha256": "e2a254a3e3649621012beb523be3a315679799b859896600e9a9436ea06f12b7"
   },
   "osaka/used_house": {
    "files": 67,
-   "records": 11408,
-   "sha256": "b31c93bde1cd654a7337f7f66d49ca72eefb6cab742d05eb73efc07f74c4900e"
+   "records": 11213,
+   "sha256": "efe7e325a7ffc838639da608c0626f197beac1801c4d7fa30252449f6f70a148"
   },
   "saga/areas.json": {
    "files": 1,
@@ -1091,8 +1091,8 @@
   },
   "saga/land": {
    "files": 14,
-   "records": 482,
-   "sha256": "b466247b122621693622a56983e7d9e53bfada876ca9b316ed3d2d284c5b5b8d"
+   "records": 483,
+   "sha256": "b7cd47c14a2203a84066b86f0ba39c9e5b285c6c45940636941c0b974e7397ed"
   },
   "saga/new_condo": {
    "files": 4,
@@ -1101,22 +1101,22 @@
   },
   "saga/new_house": {
    "files": 14,
-   "records": 1296,
-   "sha256": "2b6f5650e5330a37bbac3885dd7e4f3e1ac1c9f35a8bcd03aa8a9f5661e796a0"
+   "records": 1201,
+   "sha256": "1ef9b1a2f4b909ec218b659cb2dd80cf2e444b427e60ab6bd050c745e9f1cfdc"
   },
   "saga/pages": {
    "files": 55,
-   "sha256": "e890590cab7353ff72d3276e59b456a2d4713b4be7c7d341a7261ae357dcce48"
+   "sha256": "3ac9883aa1e6d7d57ac60d9fcbcce94f3692e552153410e23fec8e7b2bd25624"
   },
   "saga/used_condo": {
    "files": 8,
    "records": 85,
-   "sha256": "196df670c5fd6749049a4c94c8292e22f83295a4599f99e860fd46ff945858ad"
+   "sha256": "f16b114fb7eeb0f8b9f98b71d431795895671c744aabfa07681c425bee834538"
   },
   "saga/used_house": {
    "files": 15,
-   "records": 388,
-   "sha256": "76dcacbd4ef817157cc9fb19bfb071cd3eea613ccfa511f19db2f9acbe459611"
+   "records": 384,
+   "sha256": "84dd0b855d1129b60723dd2e25b05f8011d2a82db318f591e46db6fb15dbd53b"
   },
   "saitama/areas.json": {
    "files": 1,
@@ -1124,32 +1124,32 @@
   },
   "saitama/land": {
    "files": 57,
-   "records": 5160,
-   "sha256": "fc28e634fc20f04997f19f6208693deaf36d2b7203dd3d76673e3a4ac079cf2d"
+   "records": 5154,
+   "sha256": "26447f3cb00441963c52a6539b366fa337ff1ac68d767b3ad6a2cce80b44ef03"
   },
   "saitama/new_condo": {
    "files": 34,
-   "records": 150,
-   "sha256": "844bc61170e0fc2ca82e47f94bf2b2569efb97ed44a3e4251470a559817e2f83"
+   "records": 149,
+   "sha256": "4fb7a75d4329beff9f23b2abc3126d2e33c6a2cd5d2dd439f859f4a13c4bb471"
   },
   "saitama/new_house": {
    "files": 56,
-   "records": 14094,
-   "sha256": "4d0c1929646851396582d5d52e8bdaa037afc7ed67d2509458e64ad50111dd2b"
+   "records": 13937,
+   "sha256": "dfe21c172cfd9aa5822f48b6b0b03dcfe4cbe7be4a887aec2c1de85f712cee3a"
   },
   "saitama/pages": {
    "files": 254,
-   "sha256": "d0d9ca0c40688a7250fdb829080a52f90527618b2ba0be10deb7f021e4cd527d"
+   "sha256": "4d9741058d198ebd2868e901a63a406037e75668b6b12e2a195ae172b11e6874"
   },
   "saitama/used_condo": {
    "files": 50,
-   "records": 7469,
-   "sha256": "81d4a34382b65797de42804a93d21fddb70cd84f60d730213765d4999637c712"
+   "records": 7431,
+   "sha256": "40dc33b5d93e68240932bff0e3f1b536d2156047e99342361d5da6cc0a90a2ab"
   },
   "saitama/used_house": {
    "files": 57,
-   "records": 7624,
-   "sha256": "c6b43246b1d51d81aef54dac6dad051ab0f691806c11216c1a393dff8d4fc701"
+   "records": 7596,
+   "sha256": "a43a20f2610145cfa085b1447c631208f052edfe5eb2ab861fd8859f9baecad4"
   },
   "shiga/areas.json": {
    "files": 1,
@@ -1157,8 +1157,8 @@
   },
   "shiga/land": {
    "files": 16,
-   "records": 1422,
-   "sha256": "b65d775f09366db9f730acca8aa7d8d2898074a046390aa85b02adc23734da0b"
+   "records": 1420,
+   "sha256": "e2bea8ab241b91326f57c45be81692bfe97e6b25d6feaf77ac9b7c5d331832ca"
   },
   "shiga/new_condo": {
    "files": 4,
@@ -1167,22 +1167,22 @@
   },
   "shiga/new_house": {
    "files": 16,
-   "records": 1323,
-   "sha256": "f9faef3eec1b6576710db660efb0e84b4787fab4c9ab93e0f85c3cc946ed4fdf"
+   "records": 1327,
+   "sha256": "69c01608d03e23a390a30f3a962f6a8c3f1ea89da16e310b0e4115f1059ff52d"
   },
   "shiga/pages": {
    "files": 62,
-   "sha256": "82bc26be5c2c967c4dd7d26c929347b085441fbef7e8b794c323bd720f7d039a"
+   "sha256": "e238590d7888c886edf35e6dabf0f12b24e5dd810b1e37d266a6884475677a16"
   },
   "shiga/used_condo": {
    "files": 10,
-   "records": 611,
-   "sha256": "a765cb37dc5af95ef2076701dd11b4a39215a362f51d46fbb04adfb78a955cb4"
+   "records": 605,
+   "sha256": "d313a030bca0e2cb30cf37974b8a444be3516f16b5ea59e062f13a5a0f8cca59"
   },
   "shiga/used_house": {
    "files": 16,
-   "records": 1539,
-   "sha256": "f3f0053a1919ea1694696e8cdb1ae92fd9b7dd823ba34743fec763bf5d275e7e"
+   "records": 1534,
+   "sha256": "fa21b95fbdae81ce10a6a0952984ae8fc9da6a292cf1b7035af63d4573518802"
   },
   "shimane/areas.json": {
    "files": 1,
@@ -1190,32 +1190,32 @@
   },
   "shimane/land": {
    "files": 9,
-   "records": 168,
-   "sha256": "90c5530f2b953248618c9d3a2cfa06208e5509a4db89283a19a68e5690815257"
+   "records": 167,
+   "sha256": "60dee5946736a5ef644a96af18041b9e45d26a2bc9031fa5b04a74b7c0299b1d"
   },
   "shimane/new_condo": {
    "files": 3,
-   "records": 8,
-   "sha256": "311589cfcb89d8fb547a857defb95529694523b0395f075d8c10f1a4d44174e6"
+   "records": 10,
+   "sha256": "47eff7db605a2efbbb5a33aa2bc4c00b9ffebe4d9ff88079aa66a9797e9bcec7"
   },
   "shimane/new_house": {
    "files": 6,
-   "records": 157,
-   "sha256": "0ae4e066c7b68ec2b6cedb8c5c07b2517d3c2510410df798c063944700bae8c4"
+   "records": 154,
+   "sha256": "4d9f4819bdf5f83b04e1553fdde5519205a298187a2253d1cea26d559ec3333a"
   },
   "shimane/pages": {
    "files": 30,
-   "sha256": "3b7e5c90345fa595e9162d1cc20f2baa9c7fcd2660ad9ab1472a401975ef4845"
+   "sha256": "3e23025eb782dd81c545fd2b89e5166dba22d7c01943096c1dbaae5ad000ed0e"
   },
   "shimane/used_condo": {
    "files": 2,
-   "records": 58,
-   "sha256": "b5804426d3d9d6a8c378b4c790309641091bc7c002ad8332c32b2ef1848bddc3"
+   "records": 55,
+   "sha256": "a5be16d6f3f57522243a3349d28e8d9bed0833cd8487d0d6b73cd62d72ad05c9"
   },
   "shimane/used_house": {
    "files": 10,
-   "records": 349,
-   "sha256": "977a26307c3c45ff522ea4a38b8f80c04443f73e67eebdd39848d70aa2c47ecb"
+   "records": 352,
+   "sha256": "0ce1c8ef98e1f6266b40c6aa69e1da337e8e74237e14a42152ec994afc50f1c0"
   },
   "shizuoka/areas.json": {
    "files": 1,
@@ -1223,8 +1223,8 @@
   },
   "shizuoka/land": {
    "files": 32,
-   "records": 1962,
-   "sha256": "7fed55b134b760ea13f904c0c7dd5c1631e6fb27d4c14c64add442cbddb3dfe5"
+   "records": 1947,
+   "sha256": "da012b46d8cf1d819a8087f4a0fbfbbced36edd22beaa3661e611453c649e0e9"
   },
   "shizuoka/new_condo": {
    "files": 9,
@@ -1233,22 +1233,22 @@
   },
   "shizuoka/new_house": {
    "files": 28,
-   "records": 4347,
-   "sha256": "79f0581d7481d1aa38238cbed873dd9ad1130cafee0845d7dd62e4fe534bc4ff"
+   "records": 4334,
+   "sha256": "7a3a1e3ee6469055616df73781681719449711a9195e0d82a9a981de96d71844"
   },
   "shizuoka/pages": {
    "files": 126,
-   "sha256": "8b956d71058b575e585115733100278ac5606aec4ceedfcf83145e076050fe27"
+   "sha256": "7af4c91751633acbfdd9409c91612baf40ca9a77b7053d7f0cde8e8dd9a1dbad"
   },
   "shizuoka/used_condo": {
    "files": 25,
-   "records": 1182,
-   "sha256": "f6b8327c70aefb104da016e1f9eb99c42f19f59feb2808b235d14084c8238361"
+   "records": 1173,
+   "sha256": "ef267d941c968d34d5b9714f0683831bf9169bc29b1e43d8e4bcbdf16f38e44d"
   },
   "shizuoka/used_house": {
    "files": 32,
-   "records": 2627,
-   "sha256": "8ab9f6788f49eed9ac1a6639d9f0e419342c9ea67490ae5a30ae6d8cda49f249"
+   "records": 2587,
+   "sha256": "605ce82a69401d38dc8834b383300dfa7ad3ba09cd411391438c394d067ca961"
   },
   "tochigi/areas.json": {
    "files": 1,
@@ -1256,8 +1256,8 @@
   },
   "tochigi/land": {
    "files": 19,
-   "records": 1776,
-   "sha256": "4b9be6172b94079380a7db4ba7d8ad9d44a5c5f0b2882f1e6d255039db83c2d7"
+   "records": 1756,
+   "sha256": "967bedaca30841473347011b50c7515f50d294d745b51714d0159c66ded65132"
   },
   "tochigi/new_condo": {
    "files": 3,
@@ -1266,22 +1266,22 @@
   },
   "tochigi/new_house": {
    "files": 18,
-   "records": 2661,
-   "sha256": "59198c8ebd28017003421d21e929151f9c643dad090566cf26111a30ab03846a"
+   "records": 2635,
+   "sha256": "29ee180acaf122617b49f7927ed8953d41202905fdee7eeb9e1eb39f50e51623"
   },
   "tochigi/pages": {
    "files": 72,
-   "sha256": "f521593b46f46981aa1ac7466447b6643871d07db87166cb8fe3e6472af1f06d"
+   "sha256": "2f9a40c3549ce6fa8a3b6919a135ba4ce79390c90b540638f8c8a228576c843e"
   },
   "tochigi/used_condo": {
    "files": 13,
-   "records": 285,
-   "sha256": "c60ebbcaf8ce963793c29b5ebe67ab0168e115ed90e91fe69417176eb654bac8"
+   "records": 287,
+   "sha256": "b0d7cb1a6e7f7dad186ad1b2a0edb749b64f242d704e20494ad6008b75f28e71"
   },
   "tochigi/used_house": {
    "files": 19,
-   "records": 2292,
-   "sha256": "3d1810b2727273e13782a40164df096541520df14931dc198e58f7c074393642"
+   "records": 2300,
+   "sha256": "91b7acc1e03971ebfcabfce31c424af959769f3174c2109d771b40a7f8f7e3db"
   },
   "tokushima/areas.json": {
    "files": 1,
@@ -1299,22 +1299,22 @@
   },
   "tokushima/new_house": {
    "files": 8,
-   "records": 746,
-   "sha256": "d01e1d40a09128f329e20522b4751b841298b7dc52d865907cef405a5aabfc1a"
+   "records": 756,
+   "sha256": "04d7fb4ae83cd43024d38c4dd37e37c44eccc2a32355d6864aa43afdb30a1644"
   },
   "tokushima/pages": {
    "files": 35,
-   "sha256": "a06de93b237eb6595a72b3ae9ae5c91b2dc27771ed7d0e85711d9af3a3540fee"
+   "sha256": "b2f88f7cdd5259bc5491e44de129812bd86448a602d1f5dc7de9f367f437b475"
   },
   "tokushima/used_condo": {
    "files": 3,
    "records": 104,
-   "sha256": "831425790f6715ca2c90bfcbdab2dad87bc26e068f368d5a510045377afc9dc8"
+   "sha256": "0a6fe9b8989c9f131d1dea768dc1e733aeff722ded98a3f1dbbf4f20859856e5"
   },
   "tokushima/used_house": {
    "files": 10,
-   "records": 254,
-   "sha256": "4fb9ac020d77466891b9c14baa538f0c1fcd8f7c2a62fbc0175dad7df112064e"
+   "records": 250,
+   "sha256": "3668660e7d8c035dae1b935c47701afb052add6cd608f3d74e64b53cc2c0a94e"
   },
   "tokyo/areas.json": {
    "files": 1,
@@ -1322,32 +1322,32 @@
   },
   "tokyo/land": {
    "files": 52,
-   "records": 9017,
-   "sha256": "6a143de800af9115b82825f2eb92342a2e93db412322098f0eabebc98c717eb9"
+   "records": 8929,
+   "sha256": "f05897b68fd8f7ef0d9b0e740e35a018673d68e64ea640be289952fa01fe48a8"
   },
   "tokyo/new_condo": {
    "files": 43,
-   "records": 982,
-   "sha256": "7c81ea789d70432d7085f7bd44626a11139712ac89ac1cc314c11d8fbd648ca6"
+   "records": 975,
+   "sha256": "1b03a769987d36d32b4943377b286ecf13706405e87033b6b8530c31101a948c"
   },
   "tokyo/new_house": {
    "files": 50,
-   "records": 13488,
-   "sha256": "0f11a5909df92a0296411dc5170aea7750b82f6b85a610f260fcb76e950ac69f"
+   "records": 13364,
+   "sha256": "4045a4af6529eb04cf20dc63e51ef5cfbe9932ce4fe149e96355fd1cc25a657b"
   },
   "tokyo/pages": {
    "files": 244,
-   "sha256": "d840a83774829c6dc89e22dc126c5e51e7c7f8dc3900b6a611a8bb3297889aba"
+   "sha256": "d762172fb051aa425cd62dc2248cdd87ac3ab54b38a141fb5a647b4c96cf7223"
   },
   "tokyo/used_condo": {
    "files": 49,
-   "records": 39892,
-   "sha256": "8be9219e49d0729e4172bc8624d9860ed7c4a1e6d1f36466db2e81d997f31f5a"
+   "records": 39396,
+   "sha256": "be5767eb74aed22b8867c7f3d89a106499649659d9ca3f973ef0a36803640303"
   },
   "tokyo/used_house": {
    "files": 50,
-   "records": 9286,
-   "sha256": "5a6181c15c1566a5d11e468f4c67c90cdfca6acba2a72aa5b4ae4110ebdca2a4"
+   "records": 9175,
+   "sha256": "a9a4f841e315fa36e85288fce5930fe42585352691bf958f939cba28f9b2b308"
   },
   "tottori/areas.json": {
    "files": 1,
@@ -1355,8 +1355,8 @@
   },
   "tottori/land": {
    "files": 8,
-   "records": 299,
-   "sha256": "2805783a57d9372273c2c3b061979c6a12ae4a8016dcec7b62e58b2c4d23cb0c"
+   "records": 292,
+   "sha256": "72dce36bdf71032e06114d5ed09169c040521f567c0dc68bc1e2240c704ec82c"
   },
   "tottori/new_condo": {
    "files": 1,
@@ -1365,22 +1365,22 @@
   },
   "tottori/new_house": {
    "files": 8,
-   "records": 333,
-   "sha256": "f51266fb1ba70abc895fe0f60b3134e935698a7ec54f46521359908414784d02"
+   "records": 321,
+   "sha256": "79907c3b6b7dace1a78c03af66daec209e0bf699cd0efa6fe0303c6c98f01fff"
   },
   "tottori/pages": {
    "files": 30,
-   "sha256": "0ef7c65a2a5555680970743e36011d0980049abcd415d2b3da999ceb1e0d9fee"
+   "sha256": "cd07bdaa34909bfb7275cf88402d443eaed058fb464c4e789a633c6adfccbfc1"
   },
   "tottori/used_condo": {
    "files": 4,
-   "records": 87,
-   "sha256": "ca3447bdd01fd252c7087c0b2be3ddd28cd62ca9a3e266d7a4513f85421bdc56"
+   "records": 86,
+   "sha256": "258db8ba51696f066c634423f5c96c9de2856d33d4357d2b60d10f5d92651264"
   },
   "tottori/used_house": {
    "files": 9,
-   "records": 408,
-   "sha256": "0cb9ebbb7415f44887f57c140615366364c6771d857374acaa1bc4fdabfd5a3f"
+   "records": 403,
+   "sha256": "973fd4d45fce4fbbcb04817409d3fee5edc7cd1ab7a5cde61604c3b5cf7b57c9"
   },
   "toyama/areas.json": {
    "files": 1,
@@ -1388,8 +1388,8 @@
   },
   "toyama/land": {
    "files": 12,
-   "records": 569,
-   "sha256": "0e98143d40d5d3a061290f0981de51fc59acc801c8b8dd0769af2bf3827c3b5f"
+   "records": 567,
+   "sha256": "3b2b885c8cb902685c431c28d5b0ec4504166f7aee7b1eccc1cacc2efb9d1299"
   },
   "toyama/new_condo": {
    "files": 1,
@@ -1398,12 +1398,12 @@
   },
   "toyama/new_house": {
    "files": 11,
-   "records": 519,
-   "sha256": "d46689b10f8451258427b13d017885b591b2bee48b7cab6fcf2f50f19f579287"
+   "records": 515,
+   "sha256": "aec5242780f56ce3b723736a9f6a43f0ce85f3e1aa0a59a89e834c321531468c"
   },
   "toyama/pages": {
    "files": 40,
-   "sha256": "d97d3d5611e6a90820aa3c7de9321f956406436d0151df620df615184f34432d"
+   "sha256": "ce065f46d764d2c65cc95db7cdad2b6e7ed29470005a47e6d913030d11f449be"
   },
   "toyama/used_condo": {
    "files": 4,
@@ -1412,8 +1412,8 @@
   },
   "toyama/used_house": {
    "files": 12,
-   "records": 616,
-   "sha256": "f759cadf70d5ca3c7df4ca0f7cdc75a75704b4866cc77d04095bf3195a1940d7"
+   "records": 611,
+   "sha256": "aa87e0c0f7cd172813024ed3ddb85c426737466b49d42c3d0a091c8119e53de9"
   },
   "wakayama/areas.json": {
    "files": 1,
@@ -1421,27 +1421,27 @@
   },
   "wakayama/land": {
    "files": 14,
-   "records": 442,
-   "sha256": "6399e7b4f0ae6d96ad940c809b8c0d710f7ed77455a6cd9ceed8142ebe0e1a95"
+   "records": 440,
+   "sha256": "cf8781a01ab8c200300736acf0e86227a97846e2f97013ccd0285acf5ac374c5"
   },
   "wakayama/new_house": {
    "files": 11,
-   "records": 287,
-   "sha256": "3f77a4f6bdca8793563cb5b76a91b3af3df8d35514d19a1138f9503126cf8a29"
+   "records": 280,
+   "sha256": "38cd1ece9c48a8061dc5c0882b63b2147e2d6ecbb332957195c9293839b7c5b6"
   },
   "wakayama/pages": {
    "files": 46,
-   "sha256": "51541c0e7f5b98b2d9ca2310391d72a09b65e2d4cc79416f7f64bf6eb6c4c913"
+   "sha256": "06ab86bbf0c2fbf35bc1c4eb165b380f58825dbcd7609d7b53951c4219fde242"
   },
   "wakayama/used_condo": {
    "files": 6,
-   "records": 127,
-   "sha256": "ae38fdac5f57567b02b900ed76b90f2fdc11c2f9053af4fc8c304cb11c8ed7aa"
+   "records": 126,
+   "sha256": "d38a18e85871080bf0eef16f2b722ab703cd5df0bb1e5d22c3fadef3f25a647c"
   },
   "wakayama/used_house": {
    "files": 15,
-   "records": 502,
-   "sha256": "a8b64fd08bfe73c4d4c12b8050244eb5529061eda3f76a96caad9f9006ea9fef"
+   "records": 499,
+   "sha256": "8b08128d9618876698ab7cf6607c5e4d8d02d84e213f49c3fce37c12f06b1838"
   },
   "yamagata/areas.json": {
    "files": 1,
@@ -1450,7 +1450,7 @@
   "yamagata/land": {
    "files": 20,
    "records": 898,
-   "sha256": "74c3cdaed04450579f5221730d6479e935ca2e095bf5603757eb1de552e32903"
+   "sha256": "f2492abc9474f01f07808aec03d6b54579a452ea8352529f5a62a609a77d106e"
   },
   "yamagata/new_condo": {
    "files": 1,
@@ -1459,22 +1459,22 @@
   },
   "yamagata/new_house": {
    "files": 18,
-   "records": 1004,
-   "sha256": "a351332f7d72bd0e8e62fed8e4e3d71033ff542fae8576f7c944075ff1a55824"
+   "records": 980,
+   "sha256": "0a53bc6ff9b86910c70b0446fb2cbea5b2828ea3f3bcaeccfce2c02e7dc2ccc8"
   },
   "yamagata/pages": {
    "files": 66,
-   "sha256": "be24321b976591bed19966bdd707203db7379d8a22e48a5732118de9a7e2a0e2"
+   "sha256": "c381bf2817fd7760a65cc19b04b8567a45027d53b63c904fd8533bf63789c5af"
   },
   "yamagata/used_condo": {
    "files": 6,
-   "records": 93,
-   "sha256": "49a3e65a8071445a113b3f4c4593a3ea33f359cbba1f16e9402b1039e4c9f98f"
+   "records": 92,
+   "sha256": "ee74cf4dc7cfa83271c9a70acd0a811dfd54bff8c6abb5fc0a35fb0079c390c9"
   },
   "yamagata/used_house": {
    "files": 21,
-   "records": 734,
-   "sha256": "876d47c0b145ad89f368bfafe8d81f0426829731a7e1da93397288f52f2afbb6"
+   "records": 728,
+   "sha256": "e5bf30e933f90ecbc19443ea402f11691180d38707ff8fc0f0380aa2fee58d7a"
   },
   "yamaguchi/areas.json": {
    "files": 1,
@@ -1482,8 +1482,8 @@
   },
   "yamaguchi/land": {
    "files": 16,
-   "records": 1214,
-   "sha256": "c659704b9f12d328dc4cacb0662fab08dbbc2cbce94e135397f5c7edbc1a1a74"
+   "records": 1215,
+   "sha256": "a8763de289e0cc98c943e2b0e117a85cb5573f10407c5aaf64149d35bfa8a7d2"
   },
   "yamaguchi/new_condo": {
    "files": 7,
@@ -1492,22 +1492,22 @@
   },
   "yamaguchi/new_house": {
    "files": 14,
-   "records": 904,
-   "sha256": "9e6420efdae0786167aa9770ceeebaae511604bac4e3091e45606f4521f39355"
+   "records": 897,
+   "sha256": "ae90d6bdebc2dd81a7a1c385d9713cbf21e0c1bb2f3e07fea29faf7d994f9900"
   },
   "yamaguchi/pages": {
    "files": 64,
-   "sha256": "b652cca0cc13c3c724c2936719f8375fb171d806105c0ced9472a538cb082398"
+   "sha256": "59b00caead12d19150f53e506b67b08e6034e8d15ce8f683171c7ef82d64e3b8"
   },
   "yamaguchi/used_condo": {
    "files": 11,
-   "records": 397,
-   "sha256": "f0b5a5a142a131ff26ede9a3cc73ec8f6f8f0a5f21359a0f234a9d292281cffd"
+   "records": 395,
+   "sha256": "c6aa98cc1033b0028900d328136d571b8ac1585e03ec83d4311ca69a5bfb4b32"
   },
   "yamaguchi/used_house": {
    "files": 16,
-   "records": 1723,
-   "sha256": "8ce96393b055b895ea35a32ebd8147a6ae586ef00d525db6edad749d4d4748f9"
+   "records": 1719,
+   "sha256": "f11e85b74f9234222a10b0e8b3c2760431f9d1592fc57daf94beda7ceaf0de68"
   },
   "yamanashi/areas.json": {
    "files": 1,
@@ -1515,8 +1515,8 @@
   },
   "yamanashi/land": {
    "files": 17,
-   "records": 656,
-   "sha256": "d9ca122438c32280a4686220ed837814cdadbaa915212b390588e6d0e22cfc2d"
+   "records": 653,
+   "sha256": "83456f107bd4f0e90ecfbb4e0ae4929f6bc08d1a373ab18689fe0d6404c45c20"
   },
   "yamanashi/new_condo": {
    "files": 1,
@@ -1525,25 +1525,25 @@
   },
   "yamanashi/new_house": {
    "files": 15,
-   "records": 446,
-   "sha256": "d889af41c9912cd964782079b2ec52bbb8095339b87819c6aee637c441538c30"
+   "records": 436,
+   "sha256": "424943da95227bb61ad6fd197f779c98ea058fb7759071097c5429ec0039d8a4"
   },
   "yamanashi/pages": {
    "files": 57,
-   "sha256": "d95d5bce9e428ff4f55d31c9cd4504b0d3fc7399e0d7d597739efba4ce1879f5"
+   "sha256": "489cb1492ae849040d3cb246577292e7661a4a119e93c9a7382b27815779eff6"
   },
   "yamanashi/used_condo": {
    "files": 6,
    "records": 96,
-   "sha256": "74a82ed0d68b256fa39d01bd320fc799bdd5b638cebece6ad3532d9535b71e39"
+   "sha256": "de834236a7b2f67d370b0c33f67584256e7ab6540796a698cbdd633aa6322026"
   },
   "yamanashi/used_house": {
    "files": 18,
-   "records": 771,
-   "sha256": "8cf8f3215481497890f29464b96bd92aa2690a5c60326bdc67b1b1a44ff21635"
+   "records": 764,
+   "sha256": "31d76c92b3c915f9097581af9b8759dd488979b7c45b0ea3b72be5748acc3c13"
   }
  },
- "sha256": "24515ba6aec319b4fdcdc193e2ca85d8a97fe42f82d477aa5fe3ee0998ad1f82",
- "size": 283699673,
+ "sha256": "64ec63af51cb8cb15f39c6e2efade8306c30dd8287d3842bc29d7a304ef33236",
+ "size": 281787646,
  "tag": "suumo-data"
 }
