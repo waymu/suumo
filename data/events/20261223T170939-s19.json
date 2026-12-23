@@ -1,0 +1,925 @@
+[
+ {
+  "area_code": "40106",
+  "id": "22359763",
+  "kind": "relisted",
+  "payload": {
+   "price": 8980000
+  },
+  "pref": "fukuoka",
+  "seq": 537614,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40133",
+  "id": "22484564",
+  "kind": "new",
+  "payload": {
+   "price": 47800000
+  },
+  "pref": "fukuoka",
+  "seq": 537615,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40133",
+  "id": "20128719",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 89000000,
+   "price": 87000000
+  },
+  "pref": "fukuoka",
+  "seq": 537616,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40133",
+  "id": "21631011",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 120000000,
+   "price": 115000000
+  },
+  "pref": "fukuoka",
+  "seq": 537617,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40133",
+  "id": "22025451",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 119900000,
+   "price": 117990000
+  },
+  "pref": "fukuoka",
+  "seq": 537618,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40133",
+  "id": "22484400",
+  "kind": "new",
+  "payload": {
+   "price": 230000000
+  },
+  "pref": "fukuoka",
+  "seq": 537619,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40134",
+  "id": "21987751",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 89800000,
+   "price": 87800000
+  },
+  "pref": "fukuoka",
+  "seq": 537620,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40135",
+  "id": "20623616",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30900000,
+   "price": 29800000
+  },
+  "pref": "fukuoka",
+  "seq": 537621,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40137",
+  "id": "22321412",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 18500000
+  },
+  "pref": "fukuoka",
+  "seq": 537622,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40137",
+  "id": "22484548",
+  "kind": "new",
+  "payload": {
+   "price": 42900000
+  },
+  "pref": "fukuoka",
+  "seq": 537623,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40137",
+  "id": "21889471",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 133000000,
+   "price": 128000000
+  },
+  "pref": "fukuoka",
+  "seq": 537624,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "40101",
+  "id": "22484443",
+  "kind": "new",
+  "payload": {
+   "price": 30880000
+  },
+  "pref": "fukuoka",
+  "seq": 537625,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40101",
+  "id": "20870119",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21800000,
+   "price": 19990000
+  },
+  "pref": "fukuoka",
+  "seq": 537626,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40103",
+  "id": "22479110",
+  "kind": "new",
+  "payload": {
+   "price": 27880000
+  },
+  "pref": "fukuoka",
+  "seq": 537627,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40103",
+  "id": "21945699",
+  "kind": "new",
+  "payload": {
+   "price": 31980000
+  },
+  "pref": "fukuoka",
+  "seq": 537628,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40103",
+  "id": "22477717",
+  "kind": "new",
+  "payload": {
+   "price": 31980000
+  },
+  "pref": "fukuoka",
+  "seq": 537629,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40105",
+  "id": "22478581",
+  "kind": "new",
+  "payload": {
+   "price": 43990000
+  },
+  "pref": "fukuoka",
+  "seq": 537630,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40106",
+  "id": "22478485",
+  "kind": "new",
+  "payload": {
+   "price": 37980000
+  },
+  "pref": "fukuoka",
+  "seq": 537631,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40107",
+  "id": "22484122",
+  "kind": "new",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "fukuoka",
+  "seq": 537632,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40107",
+  "id": "21040939",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 23900000,
+   "price": 22900000
+  },
+  "pref": "fukuoka",
+  "seq": 537633,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "21993753",
+  "kind": "new",
+  "payload": {
+   "price": 19980000
+  },
+  "pref": "fukuoka",
+  "seq": 537634,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22478807",
+  "kind": "new",
+  "payload": {
+   "price": 33880000
+  },
+  "pref": "fukuoka",
+  "seq": 537635,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22478011",
+  "kind": "new",
+  "payload": {
+   "price": 36980000
+  },
+  "pref": "fukuoka",
+  "seq": 537636,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22477584",
+  "kind": "new",
+  "payload": {
+   "price": 38980000
+  },
+  "pref": "fukuoka",
+  "seq": 537637,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22478363",
+  "kind": "new",
+  "payload": {
+   "price": 40980000
+  },
+  "pref": "fukuoka",
+  "seq": 537638,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22271013",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33880000,
+   "price": 32880000
+  },
+  "pref": "fukuoka",
+  "seq": 537639,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22054522",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25880000,
+   "price": 24880000
+  },
+  "pref": "fukuoka",
+  "seq": 537640,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22484270",
+  "kind": "new",
+  "payload": {
+   "price": 28880000
+  },
+  "pref": "fukuoka",
+  "seq": 537641,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22483978",
+  "kind": "new",
+  "payload": {
+   "price": 29880000
+  },
+  "pref": "fukuoka",
+  "seq": 537642,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "22268925",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34880000,
+   "price": 33880000
+  },
+  "pref": "fukuoka",
+  "seq": 537643,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "21302236",
+  "kind": "relisted",
+  "payload": {
+   "price": 19980000
+  },
+  "pref": "fukuoka",
+  "seq": 537644,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "21302236",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21980000,
+   "price": 19980000
+  },
+  "pref": "fukuoka",
+  "seq": 537645,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "20168025",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21980000,
+   "price": 19980000
+  },
+  "pref": "fukuoka",
+  "seq": 537646,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40131",
+  "id": "22465876",
+  "kind": "new",
+  "payload": {
+   "price": 44990000
+  },
+  "pref": "fukuoka",
+  "seq": 537647,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40131",
+  "id": "21666981",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41990000,
+   "price": 39990000
+  },
+  "pref": "fukuoka",
+  "seq": 537648,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40131",
+  "id": "21666914",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 43990000,
+   "price": 41990000
+  },
+  "pref": "fukuoka",
+  "seq": 537649,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40131",
+  "id": "22484291",
+  "kind": "new",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "fukuoka",
+  "seq": 537650,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40132",
+  "id": "20249045",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 45800000,
+   "price": 44800000
+  },
+  "pref": "fukuoka",
+  "seq": 537651,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40132",
+  "id": "21488511",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 52800000,
+   "price": 50800000
+  },
+  "pref": "fukuoka",
+  "seq": 537652,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40136",
+  "id": "21823087",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 42800000,
+   "price": 41800000
+  },
+  "pref": "fukuoka",
+  "seq": 537653,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40136",
+  "id": "22483917",
+  "kind": "new",
+  "payload": {
+   "price": 23400000
+  },
+  "pref": "fukuoka",
+  "seq": 537654,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40202",
+  "id": "20704250",
+  "kind": "relisted",
+  "payload": {
+   "price": 28600000
+  },
+  "pref": "fukuoka",
+  "seq": 537655,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40202",
+  "id": "20704250",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26600000,
+   "price": 28600000
+  },
+  "pref": "fukuoka",
+  "seq": 537656,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40205",
+  "id": "22100509",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 32980000,
+   "price": 31980000
+  },
+  "pref": "fukuoka",
+  "seq": 537657,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40205",
+  "id": "22483941",
+  "kind": "new",
+  "payload": {
+   "price": 28980000
+  },
+  "pref": "fukuoka",
+  "seq": 537658,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40210",
+  "id": "21987040",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 43800000,
+   "price": 43500000
+  },
+  "pref": "fukuoka",
+  "seq": 537659,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40211",
+  "id": "21757028",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 51800000,
+   "price": 51500000
+  },
+  "pref": "fukuoka",
+  "seq": 537660,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40215",
+  "id": "22484554",
+  "kind": "new",
+  "payload": {
+   "price": 23880000
+  },
+  "pref": "fukuoka",
+  "seq": 537661,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40215",
+  "id": "22466398",
+  "kind": "new",
+  "payload": {
+   "price": 31980000
+  },
+  "pref": "fukuoka",
+  "seq": 537662,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40218",
+  "id": "22476242",
+  "kind": "new",
+  "payload": {
+   "price": 16600000
+  },
+  "pref": "fukuoka",
+  "seq": 537663,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40219",
+  "id": "21670389",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 37800000,
+   "price": 36800000
+  },
+  "pref": "fukuoka",
+  "seq": 537664,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40223",
+  "id": "21958186",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 39900000,
+   "price": 37900000
+  },
+  "pref": "fukuoka",
+  "seq": 537665,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40343",
+  "id": "22111907",
+  "kind": "new",
+  "payload": {
+   "price": 25200000
+  },
+  "pref": "fukuoka",
+  "seq": 537666,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40383",
+  "id": "76151451",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 11300000,
+   "price": 11500000
+  },
+  "pref": "fukuoka",
+  "seq": 537667,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40105",
+  "id": "22395657",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 6000000,
+   "price": 4900000
+  },
+  "pref": "fukuoka",
+  "seq": 537668,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40106",
+  "id": "74344323",
+  "kind": "relisted",
+  "payload": {
+   "price": 7200000
+  },
+  "pref": "fukuoka",
+  "seq": 537669,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40131",
+  "id": "22484589",
+  "kind": "new",
+  "payload": {
+   "price": 35880000
+  },
+  "pref": "fukuoka",
+  "seq": 537670,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40134",
+  "id": "21574536",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27000000,
+   "price": 26500000
+  },
+  "pref": "fukuoka",
+  "seq": 537671,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40137",
+  "id": "22455095",
+  "kind": "new",
+  "payload": {
+   "price": 9500000
+  },
+  "pref": "fukuoka",
+  "seq": 537672,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40203",
+  "id": "22156974",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21000000,
+   "price": 19800000
+  },
+  "pref": "fukuoka",
+  "seq": 537673,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40231",
+  "id": "22484372",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "fukuoka",
+  "seq": 537674,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40105",
+  "id": "76893876",
+  "kind": "relisted",
+  "payload": {
+   "price": 7200000
+  },
+  "pref": "fukuoka",
+  "seq": 537675,
+  "type": "land"
+ },
+ {
+  "area_code": "40107",
+  "id": "75941450",
+  "kind": "relisted",
+  "payload": {
+   "price": 780000
+  },
+  "pref": "fukuoka",
+  "seq": 537676,
+  "type": "land"
+ },
+ {
+  "area_code": "40109",
+  "id": "21239531",
+  "kind": "relisted",
+  "payload": {
+   "price": 13000000
+  },
+  "pref": "fukuoka",
+  "seq": 537677,
+  "type": "land"
+ },
+ {
+  "area_code": "40109",
+  "id": "21986044",
+  "kind": "relisted",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "fukuoka",
+  "seq": 537678,
+  "type": "land"
+ },
+ {
+  "area_code": "40136",
+  "id": "22483917",
+  "kind": "new",
+  "payload": {
+   "price": 23400000
+  },
+  "pref": "fukuoka",
+  "seq": 537679,
+  "type": "land"
+ },
+ {
+  "area_code": "40204",
+  "id": "20710937",
+  "kind": "new",
+  "payload": {
+   "price": 1500000
+  },
+  "pref": "fukuoka",
+  "seq": 537680,
+  "type": "land"
+ },
+ {
+  "area_code": "40204",
+  "id": "76276507",
+  "kind": "relisted",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "fukuoka",
+  "seq": 537681,
+  "type": "land"
+ },
+ {
+  "area_code": "40215",
+  "id": "21795779",
+  "kind": "relisted",
+  "payload": {
+   "price": 2300000
+  },
+  "pref": "fukuoka",
+  "seq": 537682,
+  "type": "land"
+ },
+ {
+  "area_code": "40215",
+  "id": "20056614",
+  "kind": "relisted",
+  "payload": {
+   "price": 3840000
+  },
+  "pref": "fukuoka",
+  "seq": 537683,
+  "type": "land"
+ },
+ {
+  "area_code": "40218",
+  "id": "22476242",
+  "kind": "new",
+  "payload": {
+   "price": 16600000
+  },
+  "pref": "fukuoka",
+  "seq": 537684,
+  "type": "land"
+ },
+ {
+  "area_code": "40227",
+  "id": "78537768",
+  "kind": "relisted",
+  "payload": {
+   "price": 3300000
+  },
+  "pref": "fukuoka",
+  "seq": 537685,
+  "type": "land"
+ },
+ {
+  "area_code": "40230",
+  "id": "78282752",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 15500000,
+   "price": 15000000
+  },
+  "pref": "fukuoka",
+  "seq": 537686,
+  "type": "land"
+ },
+ {
+  "area_code": "40348",
+  "id": "21182691",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 17800000
+  },
+  "pref": "fukuoka",
+  "seq": 537687,
+  "type": "land"
+ },
+ {
+  "area_code": "40343",
+  "id": "22111907",
+  "kind": "new",
+  "payload": {
+   "price": 25200000
+  },
+  "pref": "fukuoka",
+  "seq": 537688,
+  "type": "land"
+ },
+ {
+  "area_code": "40383",
+  "id": "76151451",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 11300000,
+   "price": 11500000
+  },
+  "pref": "fukuoka",
+  "seq": 537689,
+  "type": "land"
+ },
+ {
+  "area_code": "40400",
+  "id": "77895310",
+  "kind": "relisted",
+  "payload": {
+   "price": 28000000
+  },
+  "pref": "fukuoka",
+  "seq": 537690,
+  "type": "land"
+ },
+ {
+  "area_code": "40400",
+  "id": "78036009",
+  "kind": "relisted",
+  "payload": {
+   "price": 30000000
+  },
+  "pref": "fukuoka",
+  "seq": 537691,
+  "type": "land"
+ },
+ {
+  "area_code": "40640",
+  "id": "78410267",
+  "kind": "relisted",
+  "payload": {
+   "price": 4603000
+  },
+  "pref": "fukuoka",
+  "seq": 537692,
+  "type": "land"
+ },
+ {
+  "area_code": "40640",
+  "id": "78410201",
+  "kind": "relisted",
+  "payload": {
+   "price": 5508000
+  },
+  "pref": "fukuoka",
+  "seq": 537693,
+  "type": "land"
+ },
+ {
+  "area_code": "40640",
+  "id": "77960235",
+  "kind": "relisted",
+  "payload": {
+   "price": 6060000
+  },
+  "pref": "fukuoka",
+  "seq": 537694,
+  "type": "land"
+ }
+]

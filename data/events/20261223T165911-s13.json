@@ -1,0 +1,125 @@
+[
+ {
+  "area_code": "45201",
+  "id": "22484687",
+  "kind": "new",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "miyazaki",
+  "seq": 635696,
+  "type": "new_house"
+ },
+ {
+  "area_code": "45201",
+  "id": "22472915",
+  "kind": "new",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "miyazaki",
+  "seq": 635697,
+  "type": "new_house"
+ },
+ {
+  "area_code": "45201",
+  "id": "21984124",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18300000,
+   "price": 17800000
+  },
+  "pref": "miyazaki",
+  "seq": 635698,
+  "type": "used_house"
+ },
+ {
+  "area_code": "45203",
+  "id": "22484252",
+  "kind": "new",
+  "payload": {
+   "price": 22490000
+  },
+  "pref": "miyazaki",
+  "seq": 635699,
+  "type": "used_house"
+ },
+ {
+  "area_code": "46201",
+  "id": "22483744",
+  "kind": "new",
+  "payload": {
+   "price": 18490000
+  },
+  "pref": "kagoshima",
+  "seq": 635700,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "46201",
+  "id": "22484011",
+  "kind": "new",
+  "payload": {
+   "price": 26490000
+  },
+  "pref": "kagoshima",
+  "seq": 635701,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "46201",
+  "id": "22484632",
+  "kind": "new",
+  "payload": {
+   "price": 5000000
+  },
+  "pref": "kagoshima",
+  "seq": 635702,
+  "type": "used_house"
+ },
+ {
+  "area_code": "46201",
+  "id": "76834776",
+  "kind": "relisted",
+  "payload": {
+   "price": 7800000
+  },
+  "pref": "kagoshima",
+  "seq": 635703,
+  "type": "used_house"
+ },
+ {
+  "area_code": "46201",
+  "id": "22484403",
+  "kind": "new",
+  "payload": {
+   "price": 28000000
+  },
+  "pref": "kagoshima",
+  "seq": 635704,
+  "type": "used_house"
+ },
+ {
+  "area_code": "46201",
+  "id": "22483749",
+  "kind": "new",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "kagoshima",
+  "seq": 635705,
+  "type": "used_house"
+ },
+ {
+  "area_code": "46201",
+  "id": "22310700",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 59800000,
+   "price": 61000000
+  },
+  "pref": "kagoshima",
+  "seq": 635706,
+  "type": "used_house"
+ }
+]

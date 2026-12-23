@@ -1,0 +1,798 @@
+[
+ {
+  "area_code": "23102",
+  "id": "22149891",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49800000,
+   "price": 48800000
+  },
+  "pref": "aichi",
+  "seq": 427594,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23102",
+  "id": "21278906",
+  "kind": "relisted",
+  "payload": {
+   "price": 69980000
+  },
+  "pref": "aichi",
+  "seq": 427595,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23102",
+  "id": "21278906",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 79900000,
+   "price": 69980000
+  },
+  "pref": "aichi",
+  "seq": 427596,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23103",
+  "id": "22484156",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "aichi",
+  "seq": 427597,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23105",
+  "id": "20974509",
+  "kind": "relisted",
+  "payload": {
+   "price": 129800000
+  },
+  "pref": "aichi",
+  "seq": 427598,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23106",
+  "id": "22406316",
+  "kind": "new",
+  "payload": {
+   "price": 43500000
+  },
+  "pref": "aichi",
+  "seq": 427599,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23106",
+  "id": "21735633",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22800000,
+   "price": 21800000
+  },
+  "pref": "aichi",
+  "seq": 427600,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23113",
+  "id": "21846190",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 16900000,
+   "price": 15900000
+  },
+  "pref": "aichi",
+  "seq": 427601,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23113",
+  "id": "20356129",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 16500000,
+   "price": 15990000
+  },
+  "pref": "aichi",
+  "seq": 427602,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23114",
+  "id": "21311795",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22500000,
+   "price": 21990000
+  },
+  "pref": "aichi",
+  "seq": 427603,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23115",
+  "id": "22369183",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29900000,
+   "price": 29500000
+  },
+  "pref": "aichi",
+  "seq": 427604,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23116",
+  "id": "21099953",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41990000,
+   "price": 39990000
+  },
+  "pref": "aichi",
+  "seq": 427605,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23206",
+  "id": "22420544",
+  "kind": "new",
+  "payload": {
+   "price": 16500000
+  },
+  "pref": "aichi",
+  "seq": 427606,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23206",
+  "id": "20536076",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30700000,
+   "price": 29900000
+  },
+  "pref": "aichi",
+  "seq": 427607,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23237",
+  "id": "20612068",
+  "kind": "new",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "aichi",
+  "seq": 427608,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23238",
+  "id": "22198327",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24980000,
+   "price": 24800000
+  },
+  "pref": "aichi",
+  "seq": 427609,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23101",
+  "id": "21285469",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49990000,
+   "price": 47990000
+  },
+  "pref": "aichi",
+  "seq": 427610,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23101",
+  "id": "21967801",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 65990000,
+   "price": 64990000
+  },
+  "pref": "aichi",
+  "seq": 427611,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23103",
+  "id": "22483636",
+  "kind": "new",
+  "payload": {
+   "price": 69700000
+  },
+  "pref": "aichi",
+  "seq": 427612,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23104",
+  "id": "21825246",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 51500000,
+   "price": 50500000
+  },
+  "pref": "aichi",
+  "seq": 427613,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23111",
+  "id": "22260145",
+  "kind": "new",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "aichi",
+  "seq": 427614,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23112",
+  "id": "21941784",
+  "kind": "new",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "aichi",
+  "seq": 427615,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23114",
+  "id": "20648629",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 47800000,
+   "price": 51800000
+  },
+  "pref": "aichi",
+  "seq": 427616,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23116",
+  "id": "22470767",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49340000,
+   "price": 46340000
+  },
+  "pref": "aichi",
+  "seq": 427617,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23201",
+  "id": "21349571",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 27800000
+  },
+  "pref": "aichi",
+  "seq": 427618,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23202",
+  "id": "21623451",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 39900000,
+   "price": 38900000
+  },
+  "pref": "aichi",
+  "seq": 427619,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23203",
+  "id": "21474121",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": null,
+   "price": 45800000
+  },
+  "pref": "aichi",
+  "seq": 427620,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23206",
+  "id": "79033860",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 42900000,
+   "price": 40980000
+  },
+  "pref": "aichi",
+  "seq": 427621,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23206",
+  "id": "22480781",
+  "kind": "new",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "aichi",
+  "seq": 427622,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23206",
+  "id": "22107338",
+  "kind": "new",
+  "payload": {
+   "price": 37900000
+  },
+  "pref": "aichi",
+  "seq": 427623,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23209",
+  "id": "22172023",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31900000,
+   "price": 30900000
+  },
+  "pref": "aichi",
+  "seq": 427624,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23210",
+  "id": "22428263",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34990000,
+   "price": 36900000
+  },
+  "pref": "aichi",
+  "seq": 427625,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23210",
+  "id": "78572887",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 59500000,
+   "price": 55470000
+  },
+  "pref": "aichi",
+  "seq": 427626,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23212",
+  "id": "22418732",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30770000,
+   "price": 29770000
+  },
+  "pref": "aichi",
+  "seq": 427627,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23212",
+  "id": "22478731",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 38700000,
+   "price": 38330000
+  },
+  "pref": "aichi",
+  "seq": 427628,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23213",
+  "id": "20351512",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31800000,
+   "price": 29800000
+  },
+  "pref": "aichi",
+  "seq": 427629,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23214",
+  "id": "79186598",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 40800000,
+   "price": 39800000
+  },
+  "pref": "aichi",
+  "seq": 427630,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23216",
+  "id": "21024424",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 39800000,
+   "price": 37800000
+  },
+  "pref": "aichi",
+  "seq": 427631,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23237",
+  "id": "22463556",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "aichi",
+  "seq": 427632,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23237",
+  "id": "21125889",
+  "kind": "relisted",
+  "payload": {
+   "price": 28990000
+  },
+  "pref": "aichi",
+  "seq": 427633,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23237",
+  "id": "22332695",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "aichi",
+  "seq": 427634,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23420",
+  "id": "21914876",
+  "kind": "new",
+  "payload": {
+   "price": 16980000
+  },
+  "pref": "aichi",
+  "seq": 427635,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23101",
+  "id": "22440857",
+  "kind": "relisted",
+  "payload": {
+   "price": 124000000
+  },
+  "pref": "aichi",
+  "seq": 427636,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23108",
+  "id": "72966488",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31900000,
+   "price": 29900000
+  },
+  "pref": "aichi",
+  "seq": 427637,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23115",
+  "id": "22484082",
+  "kind": "new",
+  "payload": {
+   "price": 62990000
+  },
+  "pref": "aichi",
+  "seq": 427638,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23202",
+  "id": "21727239",
+  "kind": "relisted",
+  "payload": {
+   "price": 110000000
+  },
+  "pref": "aichi",
+  "seq": 427639,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23203",
+  "id": "20968888",
+  "kind": "relisted",
+  "payload": {
+   "price": 79980000
+  },
+  "pref": "aichi",
+  "seq": 427640,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23205",
+  "id": "21617053",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18990000,
+   "price": 17990000
+  },
+  "pref": "aichi",
+  "seq": 427641,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23205",
+  "id": "21592429",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20990000,
+   "price": 19990000
+  },
+  "pref": "aichi",
+  "seq": 427642,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23205",
+  "id": "21617054",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24990000,
+   "price": 23990000
+  },
+  "pref": "aichi",
+  "seq": 427643,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23206",
+  "id": "22478231",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "aichi",
+  "seq": 427644,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23206",
+  "id": "22477366",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "aichi",
+  "seq": 427645,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23213",
+  "id": "20701590",
+  "kind": "relisted",
+  "payload": {
+   "price": 37000000
+  },
+  "pref": "aichi",
+  "seq": 427646,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23215",
+  "id": "21378402",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 14900000,
+   "price": 13900000
+  },
+  "pref": "aichi",
+  "seq": 427647,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23227",
+  "id": "78734524",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18500000,
+   "price": 17990000
+  },
+  "pref": "aichi",
+  "seq": 427648,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23440",
+  "id": "21617055",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19990000,
+   "price": 18990000
+  },
+  "pref": "aichi",
+  "seq": 427649,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23107",
+  "id": "22484609",
+  "kind": "new",
+  "payload": {
+   "price": 65000000
+  },
+  "pref": "aichi",
+  "seq": 427650,
+  "type": "land"
+ },
+ {
+  "area_code": "23110",
+  "id": "22484552",
+  "kind": "new",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "aichi",
+  "seq": 427651,
+  "type": "land"
+ },
+ {
+  "area_code": "23113",
+  "id": "77771134",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25000000,
+   "price": 23500000
+  },
+  "pref": "aichi",
+  "seq": 427652,
+  "type": "land"
+ },
+ {
+  "area_code": "23113",
+  "id": "22483740",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "aichi",
+  "seq": 427653,
+  "type": "land"
+ },
+ {
+  "area_code": "23116",
+  "id": "22484732",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "aichi",
+  "seq": 427654,
+  "type": "land"
+ },
+ {
+  "area_code": "23116",
+  "id": "22462319",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 23900000,
+   "price": 24500000
+  },
+  "pref": "aichi",
+  "seq": 427655,
+  "type": "land"
+ },
+ {
+  "area_code": "23202",
+  "id": "20769583",
+  "kind": "relisted",
+  "payload": {
+   "price": 22000000
+  },
+  "pref": "aichi",
+  "seq": 427656,
+  "type": "land"
+ },
+ {
+  "area_code": "23202",
+  "id": "21615377",
+  "kind": "relisted",
+  "payload": {
+   "price": 28600000
+  },
+  "pref": "aichi",
+  "seq": 427657,
+  "type": "land"
+ },
+ {
+  "area_code": "23202",
+  "id": "22484259",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "aichi",
+  "seq": 427658,
+  "type": "land"
+ },
+ {
+  "area_code": "23209",
+  "id": "21387569",
+  "kind": "relisted",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "aichi",
+  "seq": 427659,
+  "type": "land"
+ },
+ {
+  "area_code": "23213",
+  "id": "78979784",
+  "kind": "relisted",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "aichi",
+  "seq": 427660,
+  "type": "land"
+ },
+ {
+  "area_code": "23215",
+  "id": "22108965",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 8800000,
+   "price": 8300000
+  },
+  "pref": "aichi",
+  "seq": 427661,
+  "type": "land"
+ },
+ {
+  "area_code": "23420",
+  "id": "21914876",
+  "kind": "new",
+  "payload": {
+   "price": 16980000
+  },
+  "pref": "aichi",
+  "seq": 427662,
+  "type": "land"
+ }
+]
