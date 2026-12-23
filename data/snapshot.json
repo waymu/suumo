@@ -1,5 +1,5 @@
 {
- "asset": "data-20261223T0653-51176765626-1.tar.zst",
+ "asset": "data-20261223T0930-51207615495-1.tar.zst",
  "groups": {
   "aichi/areas.json": {
    "files": 1,
@@ -201,7 +201,7 @@
   "fukuoka/land": {
    "files": 61,
    "records": 3554,
-   "sha256": "0b42f0d697a8dbb3dd4b50fded703190bc7fe000444bfd4169662ab0831157b9"
+   "sha256": "19356b15d5c27b69817eb2a92dc7b643248007fc7492668cf6914f51d8e961df"
   },
   "fukuoka/new_condo": {
    "files": 23,
@@ -211,21 +211,21 @@
   "fukuoka/new_house": {
    "files": 61,
    "records": 10107,
-   "sha256": "4def071cb7e114358692097dc40e30595e64462ceab24bd4a424f02b9de50f55"
+   "sha256": "64a4ac6d083d106388701fb17f0dbb25929386f4d1d786df4c42878283ac272d"
   },
   "fukuoka/pages": {
    "files": 248,
-   "sha256": "40da609c46eca4d79e93fdbc328271de2a702443a6ff7bf10818dd59dfcfe215"
+   "sha256": "eb318d763586acf4fc527d99d637344fc66c38f3c93bbbf4f561daefe37a0b56"
   },
   "fukuoka/used_condo": {
    "files": 42,
    "records": 6910,
-   "sha256": "9379073bee568eb63d0ee2524bc6dba568ed0b9b52591535a609a2fe7de59ba9"
+   "sha256": "24bfdc91a3f7a8a9b21133238fbeed489696778ecf6b2f98bc2fc8bcc915801a"
   },
   "fukuoka/used_house": {
    "files": 61,
    "records": 4565,
-   "sha256": "14065c2bf9e7bed0be1b5431309f4e3ec5b50524af4bd6ab3cc778fc0c475587"
+   "sha256": "3319894f3d67ac85f45baeafc80fee8009f36765a3cbe37f5627b76eb2c21346"
   },
   "fukushima/areas.json": {
    "files": 1,
@@ -1543,7 +1543,7 @@
    "sha256": "b40c284556867b168d357d72252cc006a6b5cef3492e07102d5daaf1ad4aa69d"
   }
  },
- "sha256": "20e37b71b687acd20b5f31080c9f9bf5955ecb421808a2d4799e0b8e866ebeb0",
- "size": 283543097,
+ "sha256": "3e3a957be6e4ba8c1e15653a85317e25d11952261ccc70196091160c3092506b",
+ "size": 283637675,
  "tag": "suumo-data"
 }
