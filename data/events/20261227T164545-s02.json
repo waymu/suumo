@@ -1,0 +1,393 @@
+[
+ {
+  "area_code": "03209",
+  "id": "22405654",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 10700000,
+   "price": 13300000
+  },
+  "pref": "iwate",
+  "seq": 677024,
+  "type": "new_house"
+ },
+ {
+  "area_code": "03209",
+  "id": "22405654",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 10700000,
+   "price": 13300000
+  },
+  "pref": "iwate",
+  "seq": 677025,
+  "type": "land"
+ },
+ {
+  "area_code": "15103",
+  "id": "22515813",
+  "kind": "new",
+  "payload": {
+   "price": 19980000
+  },
+  "pref": "niigata",
+  "seq": 677026,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "15103",
+  "id": "22506865",
+  "kind": "new",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "niigata",
+  "seq": 677027,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "15102",
+  "id": "22517713",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "niigata",
+  "seq": 677028,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15102",
+  "id": "22517691",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 677029,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15102",
+  "id": "22517756",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "niigata",
+  "seq": 677030,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517096",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "niigata",
+  "seq": 677031,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517983",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "niigata",
+  "seq": 677032,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517893",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "niigata",
+  "seq": 677033,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517954",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "niigata",
+  "seq": 677034,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517879",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "niigata",
+  "seq": 677035,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517223",
+  "kind": "new",
+  "payload": {
+   "price": 38800000
+  },
+  "pref": "niigata",
+  "seq": 677036,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22517929",
+  "kind": "new",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "niigata",
+  "seq": 677037,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517121",
+  "kind": "new",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "niigata",
+  "seq": 677038,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517842",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 677039,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517809",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 677040,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517782",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 677041,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517110",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "niigata",
+  "seq": 677042,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517102",
+  "kind": "new",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "niigata",
+  "seq": 677043,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15218",
+  "id": "78340692",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26710000,
+   "price": 26830000
+  },
+  "pref": "niigata",
+  "seq": 677044,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "22517930",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "niigata",
+  "seq": 677045,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "22517792",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "niigata",
+  "seq": 677046,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "22517992",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 677047,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "22282402",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26800000,
+   "price": 25800000
+  },
+  "pref": "niigata",
+  "seq": 677048,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15107",
+  "id": "22517262",
+  "kind": "new",
+  "payload": {
+   "price": 25980000
+  },
+  "pref": "niigata",
+  "seq": 677049,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "22100713",
+  "kind": "relisted",
+  "payload": {
+   "price": 2000000
+  },
+  "pref": "niigata",
+  "seq": 677050,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "77889173",
+  "kind": "relisted",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "niigata",
+  "seq": 677051,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15222",
+  "id": "78011602",
+  "kind": "relisted",
+  "payload": {
+   "price": 4980000
+  },
+  "pref": "niigata",
+  "seq": 677052,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15105",
+  "id": "77686555",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 4490000,
+   "price": 3980000
+  },
+  "pref": "niigata",
+  "seq": 677053,
+  "type": "land"
+ },
+ {
+  "area_code": "15105",
+  "id": "20298377",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12000000,
+   "price": 10980000
+  },
+  "pref": "niigata",
+  "seq": 677054,
+  "type": "land"
+ },
+ {
+  "area_code": "17209",
+  "id": "22518253",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "ishikawa",
+  "seq": 677055,
+  "type": "new_house"
+ },
+ {
+  "area_code": "17209",
+  "id": "22518254",
+  "kind": "new",
+  "payload": {
+   "price": 33700000
+  },
+  "pref": "ishikawa",
+  "seq": 677056,
+  "type": "new_house"
+ },
+ {
+  "area_code": "17360",
+  "id": "22501788",
+  "kind": "new",
+  "payload": {
+   "price": 21500000
+  },
+  "pref": "ishikawa",
+  "seq": 677057,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17212",
+  "id": "22466748",
+  "kind": "new",
+  "payload": {
+   "price": 11000000
+  },
+  "pref": "ishikawa",
+  "seq": 677058,
+  "type": "land"
+ }
+]
