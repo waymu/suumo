@@ -1,0 +1,135 @@
+[
+ {
+  "area_code": "08201",
+  "id": "76650350",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 39800000,
+   "price": 38800000
+  },
+  "pref": "ibaraki",
+  "seq": 683282,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08201",
+  "id": "78572869",
+  "kind": "relisted",
+  "payload": {
+   "price": 34980000
+  },
+  "pref": "ibaraki",
+  "seq": 683283,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08204",
+  "id": "22473211",
+  "kind": "relisted",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "ibaraki",
+  "seq": 683284,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08217",
+  "id": "22530965",
+  "kind": "new",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "ibaraki",
+  "seq": 683285,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08221",
+  "id": "22470162",
+  "kind": "new",
+  "payload": {
+   "price": 29990000
+  },
+  "pref": "ibaraki",
+  "seq": 683286,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08204",
+  "id": "22530644",
+  "kind": "new",
+  "payload": {
+   "price": 5800000
+  },
+  "pref": "ibaraki",
+  "seq": 683287,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08219",
+  "id": "22530731",
+  "kind": "new",
+  "payload": {
+   "price": 4800000
+  },
+  "pref": "ibaraki",
+  "seq": 683288,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08440",
+  "id": "22530578",
+  "kind": "new",
+  "payload": {
+   "price": 2980000
+  },
+  "pref": "ibaraki",
+  "seq": 683289,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08220",
+  "id": "22273849",
+  "kind": "new",
+  "payload": {
+   "price": 14900000
+  },
+  "pref": "ibaraki",
+  "seq": 683290,
+  "type": "land"
+ },
+ {
+  "area_code": "08236",
+  "id": "76305623",
+  "kind": "new",
+  "payload": {
+   "price": 7000000
+  },
+  "pref": "ibaraki",
+  "seq": 683291,
+  "type": "land"
+ },
+ {
+  "area_code": "44201",
+  "id": "21681997",
+  "kind": "new",
+  "payload": {
+   "price": 9970000
+  },
+  "pref": "oita",
+  "seq": 683292,
+  "type": "land"
+ },
+ {
+  "area_code": "44201",
+  "id": "22265280",
+  "kind": "new",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "oita",
+  "seq": 683293,
+  "type": "land"
+ }
+]

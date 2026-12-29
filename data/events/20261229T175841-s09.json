@@ -1,0 +1,559 @@
+[
+ {
+  "area_code": "12101",
+  "id": "21831255",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 56800000,
+   "price": 55800000
+  },
+  "pref": "chiba",
+  "seq": 729164,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12101",
+  "id": "21641935",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 56800000,
+   "price": 55800000
+  },
+  "pref": "chiba",
+  "seq": 729165,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12203",
+  "id": "21681963",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "chiba",
+  "seq": 729166,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12207",
+  "id": "22272389",
+  "kind": "relisted",
+  "payload": {
+   "price": 18800000
+  },
+  "pref": "chiba",
+  "seq": 729167,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12207",
+  "id": "22409563",
+  "kind": "relisted",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "chiba",
+  "seq": 729168,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12207",
+  "id": "22528365",
+  "kind": "new",
+  "payload": {
+   "price": 63800000
+  },
+  "pref": "chiba",
+  "seq": 729169,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12217",
+  "id": "22526838",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 9800000,
+   "price": 11800000
+  },
+  "pref": "chiba",
+  "seq": 729170,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12217",
+  "id": "22345957",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 13800000,
+   "price": 12800000
+  },
+  "pref": "chiba",
+  "seq": 729171,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12102",
+  "id": "22505998",
+  "kind": "relisted",
+  "payload": {
+   "price": 40900000
+  },
+  "pref": "chiba",
+  "seq": 729172,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12104",
+  "id": "20746251",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 32900000,
+   "price": 31900000
+  },
+  "pref": "chiba",
+  "seq": 729173,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12104",
+  "id": "22011653",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30900000,
+   "price": 29900000
+  },
+  "pref": "chiba",
+  "seq": 729174,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12104",
+  "id": "22014114",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33900000,
+   "price": 32900000
+  },
+  "pref": "chiba",
+  "seq": 729175,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12104",
+  "id": "21645799",
+  "kind": "relisted",
+  "payload": {
+   "price": 43990000
+  },
+  "pref": "chiba",
+  "seq": 729176,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12203",
+  "id": "22529178",
+  "kind": "new",
+  "payload": {
+   "price": 72900000
+  },
+  "pref": "chiba",
+  "seq": 729177,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12203",
+  "id": "21092455",
+  "kind": "relisted",
+  "payload": {
+   "price": 39900000
+  },
+  "pref": "chiba",
+  "seq": 729178,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12203",
+  "id": "21092455",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41900000,
+   "price": 39900000
+  },
+  "pref": "chiba",
+  "seq": 729179,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12203",
+  "id": "22506092",
+  "kind": "relisted",
+  "payload": {
+   "price": 58900000
+  },
+  "pref": "chiba",
+  "seq": 729180,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12204",
+  "id": "22004369",
+  "kind": "relisted",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "chiba",
+  "seq": 729181,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12204",
+  "id": "22004369",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27900000,
+   "price": 32900000
+  },
+  "pref": "chiba",
+  "seq": 729182,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12204",
+  "id": "21889241",
+  "kind": "relisted",
+  "payload": {
+   "price": 47800000
+  },
+  "pref": "chiba",
+  "seq": 729183,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22488061",
+  "kind": "relisted",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "chiba",
+  "seq": 729184,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22450631",
+  "kind": "relisted",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "chiba",
+  "seq": 729185,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12208",
+  "id": "22530542",
+  "kind": "new",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "chiba",
+  "seq": 729186,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12211",
+  "id": "21840933",
+  "kind": "new",
+  "payload": {
+   "price": 40990000
+  },
+  "pref": "chiba",
+  "seq": 729187,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12212",
+  "id": "21966106",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31900000,
+   "price": 30900000
+  },
+  "pref": "chiba",
+  "seq": 729188,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12216",
+  "id": "22531055",
+  "kind": "new",
+  "payload": {
+   "price": 49800000
+  },
+  "pref": "chiba",
+  "seq": 729189,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12216",
+  "id": "22421561",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41980000,
+   "price": 39980000
+  },
+  "pref": "chiba",
+  "seq": 729190,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12216",
+  "id": "22531053",
+  "kind": "new",
+  "payload": {
+   "price": 53800000
+  },
+  "pref": "chiba",
+  "seq": 729191,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12217",
+  "id": "21960124",
+  "kind": "relisted",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "chiba",
+  "seq": 729192,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12217",
+  "id": "22506091",
+  "kind": "new",
+  "payload": {
+   "price": 39990000
+  },
+  "pref": "chiba",
+  "seq": 729193,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12217",
+  "id": "22243466",
+  "kind": "relisted",
+  "payload": {
+   "price": 54980000
+  },
+  "pref": "chiba",
+  "seq": 729194,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12220",
+  "id": "21284131",
+  "kind": "relisted",
+  "payload": {
+   "price": 50900000
+  },
+  "pref": "chiba",
+  "seq": 729195,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12224",
+  "id": "22529046",
+  "kind": "new",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "chiba",
+  "seq": 729196,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12102",
+  "id": "22530937",
+  "kind": "new",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "chiba",
+  "seq": 729197,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12105",
+  "id": "22518601",
+  "kind": "new",
+  "payload": {
+   "price": 4000000
+  },
+  "pref": "chiba",
+  "seq": 729198,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22473763",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33500000,
+   "price": 32990000
+  },
+  "pref": "chiba",
+  "seq": 729199,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22439712",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33500000,
+   "price": 32990000
+  },
+  "pref": "chiba",
+  "seq": 729200,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22440901",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33500000,
+   "price": 32990000
+  },
+  "pref": "chiba",
+  "seq": 729201,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12217",
+  "id": "22530256",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "chiba",
+  "seq": 729202,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12220",
+  "id": "21148468",
+  "kind": "relisted",
+  "payload": {
+   "price": 29980000
+  },
+  "pref": "chiba",
+  "seq": 729203,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12225",
+  "id": "74935409",
+  "kind": "relisted",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "chiba",
+  "seq": 729204,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12229",
+  "id": "21665023",
+  "kind": "new",
+  "payload": {
+   "price": 4800000
+  },
+  "pref": "chiba",
+  "seq": 729205,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12206",
+  "id": "79230663",
+  "kind": "relisted",
+  "payload": {
+   "price": 3300000
+  },
+  "pref": "chiba",
+  "seq": 729206,
+  "type": "land"
+ },
+ {
+  "area_code": "12217",
+  "id": "22530891",
+  "kind": "new",
+  "payload": {
+   "price": 19000000
+  },
+  "pref": "chiba",
+  "seq": 729207,
+  "type": "land"
+ },
+ {
+  "area_code": "12222",
+  "id": "20965956",
+  "kind": "new",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "chiba",
+  "seq": 729208,
+  "type": "land"
+ },
+ {
+  "area_code": "37201",
+  "id": "22148365",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25800000,
+   "price": 23800000
+  },
+  "pref": "kagawa",
+  "seq": 729209,
+  "type": "new_house"
+ },
+ {
+  "area_code": "37201",
+  "id": "22148366",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25800000,
+   "price": 24800000
+  },
+  "pref": "kagawa",
+  "seq": 729210,
+  "type": "new_house"
+ },
+ {
+  "area_code": "37201",
+  "id": "22178709",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24800000,
+   "price": 25800000
+  },
+  "pref": "kagawa",
+  "seq": 729211,
+  "type": "new_house"
+ },
+ {
+  "area_code": "37201",
+  "id": "78316949",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 8800000,
+   "price": 7800000
+  },
+  "pref": "kagawa",
+  "seq": 729212,
+  "type": "used_house"
+ }
+]

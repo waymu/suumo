@@ -1,0 +1,80 @@
+[
+ {
+  "area_code": "04203",
+  "id": "21897310",
+  "kind": "new",
+  "payload": {
+   "price": 9000000
+  },
+  "pref": "miyagi",
+  "seq": 654819,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "04101",
+  "id": "21778325",
+  "kind": "new",
+  "payload": {
+   "price": 36000000
+  },
+  "pref": "miyagi",
+  "seq": 654820,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04215",
+  "id": "22510930",
+  "kind": "new",
+  "payload": {
+   "price": 20800000
+  },
+  "pref": "miyagi",
+  "seq": 654821,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04101",
+  "id": "22528496",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "miyagi",
+  "seq": 654822,
+  "type": "used_house"
+ },
+ {
+  "area_code": "04102",
+  "id": "21954983",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 27800000
+  },
+  "pref": "miyagi",
+  "seq": 654823,
+  "type": "land"
+ },
+ {
+  "area_code": "06201",
+  "id": "22407549",
+  "kind": "new",
+  "payload": {
+   "price": 4500000
+  },
+  "pref": "yamagata",
+  "seq": 654824,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "36202",
+  "id": "22530523",
+  "kind": "new",
+  "payload": {
+   "price": 500000
+  },
+  "pref": "tokushima",
+  "seq": 654825,
+  "type": "used_house"
+ }
+]

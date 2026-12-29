@@ -1,0 +1,137 @@
+[
+ {
+  "area_code": "01101",
+  "id": "22530837",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hokkaido_",
+  "seq": 178969,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01102",
+  "id": "22356494",
+  "kind": "relisted",
+  "payload": {
+   "price": 18800000
+  },
+  "pref": "hokkaido_",
+  "seq": 178970,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01102",
+  "id": "22531010",
+  "kind": "new",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hokkaido_",
+  "seq": 178971,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01103",
+  "id": "22318381",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31000000,
+   "price": 29990000
+  },
+  "pref": "hokkaido_",
+  "seq": 178972,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22503037",
+  "kind": "new",
+  "payload": {
+   "price": 40500000
+  },
+  "pref": "hokkaido_",
+  "seq": 178973,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01103",
+  "id": "95570968",
+  "kind": "relisted",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "hokkaido_",
+  "seq": 178974,
+  "type": "new_house"
+ },
+ {
+  "area_code": "01104",
+  "id": "20656131",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22500000,
+   "price": 22000000
+  },
+  "pref": "hokkaido_",
+  "seq": 178975,
+  "type": "used_house"
+ },
+ {
+  "area_code": "01110",
+  "id": "22530985",
+  "kind": "new",
+  "payload": {
+   "price": 18500000
+  },
+  "pref": "hokkaido_",
+  "seq": 178976,
+  "type": "used_house"
+ },
+ {
+  "area_code": "01110",
+  "id": "21743528",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 23800000,
+   "price": 21800000
+  },
+  "pref": "hokkaido_",
+  "seq": 178977,
+  "type": "used_house"
+ },
+ {
+  "area_code": "01101",
+  "id": "97283270",
+  "kind": "relisted",
+  "payload": {
+   "price": 17500000
+  },
+  "pref": "hokkaido_",
+  "seq": 178978,
+  "type": "land"
+ },
+ {
+  "area_code": "01103",
+  "id": "95570968",
+  "kind": "relisted",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "hokkaido_",
+  "seq": 178979,
+  "type": "land"
+ },
+ {
+  "area_code": "01224",
+  "id": "20548299",
+  "kind": "relisted",
+  "payload": {
+   "price": 14900000
+  },
+  "pref": "hokkaido_",
+  "seq": 178980,
+  "type": "land"
+ }
+]

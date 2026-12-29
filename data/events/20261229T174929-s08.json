@@ -1,0 +1,174 @@
+[
+ {
+  "area_code": "11203",
+  "id": "22530821",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "saitama",
+  "seq": 526552,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "11219",
+  "id": "22530789",
+  "kind": "new",
+  "payload": {
+   "price": 35000000
+  },
+  "pref": "saitama",
+  "seq": 526553,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "11230",
+  "id": "22149444",
+  "kind": "relisted",
+  "payload": {
+   "price": 14100000
+  },
+  "pref": "saitama",
+  "seq": 526554,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "11230",
+  "id": "22196140",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49800000,
+   "price": 46800000
+  },
+  "pref": "saitama",
+  "seq": 526555,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "11108",
+  "id": "20523559",
+  "kind": "relisted",
+  "payload": {
+   "price": 52990000
+  },
+  "pref": "saitama",
+  "seq": 526556,
+  "type": "new_house"
+ },
+ {
+  "area_code": "11222",
+  "id": "22044245",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 27800000
+  },
+  "pref": "saitama",
+  "seq": 526557,
+  "type": "new_house"
+ },
+ {
+  "area_code": "11234",
+  "id": "22052953",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 35800000,
+   "price": 33800000
+  },
+  "pref": "saitama",
+  "seq": 526558,
+  "type": "new_house"
+ },
+ {
+  "area_code": "11245",
+  "id": "21045362",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33800000,
+   "price": 32800000
+  },
+  "pref": "saitama",
+  "seq": 526559,
+  "type": "new_house"
+ },
+ {
+  "area_code": "11440",
+  "id": "22530925",
+  "kind": "new",
+  "payload": {
+   "price": 13900000
+  },
+  "pref": "saitama",
+  "seq": 526560,
+  "type": "new_house"
+ },
+ {
+  "area_code": "11110",
+  "id": "22012831",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 28990000
+  },
+  "pref": "saitama",
+  "seq": 526561,
+  "type": "used_house"
+ },
+ {
+  "area_code": "11201",
+  "id": "22522289",
+  "kind": "new",
+  "payload": {
+   "price": 14800000
+  },
+  "pref": "saitama",
+  "seq": 526562,
+  "type": "used_house"
+ },
+ {
+  "area_code": "11216",
+  "id": "22387058",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 6000000,
+   "price": 4950000
+  },
+  "pref": "saitama",
+  "seq": 526563,
+  "type": "used_house"
+ },
+ {
+  "area_code": "11238",
+  "id": "22530788",
+  "kind": "new",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "saitama",
+  "seq": 526564,
+  "type": "used_house"
+ },
+ {
+  "area_code": "11216",
+  "id": "22196418",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 6000000,
+   "price": 4950000
+  },
+  "pref": "saitama",
+  "seq": 526565,
+  "type": "land"
+ },
+ {
+  "area_code": "11440",
+  "id": "22530925",
+  "kind": "new",
+  "payload": {
+   "price": 13900000
+  },
+  "pref": "saitama",
+  "seq": 526566,
+  "type": "land"
+ }
+]
