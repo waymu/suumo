@@ -15,7 +15,7 @@ from pathlib import Path
 # tables with a pref column, split by it; queue rows follow their listing; runs and meta (parse_v, backfilled, queue_v)
 # go to every shard. Columns are copied by name: a state that gained columns by ALTER TABLE (db.COLUMNS) has them in
 # another order than a new one.
-BY_PREF = ("listings", "areas", "events", "prefs", "ended")
+BY_PREF = ("listings", "areas", "events", "prefs", "ended", "drops")
 
 
 def load(path, scope_prefs=None):

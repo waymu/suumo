@@ -185,6 +185,7 @@ def normalize(raw):
             "derive_errors": pages.get("derive_errors", 0) or ("derive_errors" in flags),
             "coverage": cov,
             "areas": {"all": len(status), "bad": sum(s in BAD_AREA for s in status.values()), "failed": failed},
+            "drops": {f"{t.get('pref')}/{t.get('type')}": t["drop"] for t in raw.get("targets") or [] if t.get("drop")},
             "unknown": {"labels": pages.get("unknown_labels") or {}, "sections": pages.get("unknown_sections") or {}}}
 
 
@@ -257,6 +258,9 @@ def health(path):
     for line in coverage_lines(report.get("coverage", {})):
         print(line)
     print(f"extract errors {report.get('extract_errors', 0)}, derive errors {report.get('derive_errors', 0)}")
+    for key, d in sorted(report.get("drops", {}).items()):  # believed (pipeline._check_drop): not a problem
+        print(f"::warning::{key}: the area page lists {d.get('listed')} of the {d.get('held')} listings held, as on "
+              f"every crawl day since {d.get('since')}: believed (the ones gone end after their misses)")
     bad = problems(report)
     for p in bad:
         print(f"::error::{p}")

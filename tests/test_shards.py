@@ -81,6 +81,13 @@ def test_split_gives_each_shard_its_prefectures_and_join_puts_them_back(tmp_path
     assert _counts(tmp_path / "joined.db") == _counts(tmp_path / "state.db")
 
 
+def test_every_table_with_a_pref_column_is_split_by_it(tmp_path):
+    db = DB(tmp_path / "state.db")   # a new state: every table (db.SCHEMA and db.TABLES)
+    tables = [r[0] for r in db.x("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
+    with_pref = {t for t in tables if "pref" in {r["name"] for r in db.x(f"PRAGMA table_info({t})")}}
+    assert with_pref == set(shards.BY_PREF)
+
+
 def test_split_and_join_carry_page_records_and_meta(tmp_path):
     _state(tmp_path / "state.db")
     db = DB(tmp_path / "state.db")

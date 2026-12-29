@@ -70,6 +70,9 @@ nothing of ours but `parse`. `parse`, `extract`, `detail` and `catalog` are pure
   crash). `run --crawl-at 5,15` crawls while any prefecture wasn't crawled since the latest of those hours, so a
   stopped crawl resumes with the next prefecture.
 - `ended` (PK `type, id`): tombstones of deleted listings, kept `TOMBSTONE_DAYS` (14).
+- `drops` (PK `pref, type`): a target whose area page lists far fewer than held: `seen_on` (the crawl day it was
+  first seen), `last_on` (the latest), `deep` (went under `DROP_FLOOR` of what's held), `listed` (the lowest total:
+  the reference); cleared by a crawl that sees no drop.
 - `events`: new / price_changed / removed / relisted, `payload` `{price, old_price?}`; kept 90 days in the DB and
   for good in `data/events/<run_id>.json` (git), from which the site's 新着, 値下げ and price history come.
 - `runs`: one row per run, a JSON report and `progress`. Ctrl-C/SIGTERM roll back the open transaction (never half
@@ -104,7 +107,10 @@ nothing of ours but `parse`. `parse`, `extract`, `detail` and `catalog` are pure
   `saved.json`. Incomplete/error areas never count; a `suspect` crawl (lost >30% of ≥20) counts nothing and uses up
   the day, and its count becomes the reference. A search page without SUUMO's hit count is an error, never
   "complete with 0". An area page with no areas, or whose areas' counts add up to less than (1 - `SUSPECT_DROP`) of
-  the ≥`SUSPECT_MIN_HITS` listings held, is an error (`AreaPageError`) before anything is reconciled. An area that
+  the ≥`SUSPECT_MIN_HITS` listings held, is an error (`AreaPageError`) before anything is reconciled; such a drop
+  shown on every crawl day in a row is believed `DROP_DAYS` (2) crawl days after it was first seen, `DEEP_DROP_DAYS`
+  (7) once under `DROP_FLOOR` (half) of what's held; its lowest total is the reference, a fall of >30% from it counts
+  anew (`pipeline._check_drop`, table `drops`: the gone listings would hold it open for good). An area that
   vanishes from the area page, or shows "(0)" without a link, is reconciled as complete with 0 hits (same guards);
   so is a new_condo area another type knows but the new_condo page doesn't list.
 - **Returns are relisted.** A deleted listing seen again within its tombstone's 14 days gets back its `first_seen`,

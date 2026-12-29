@@ -239,7 +239,9 @@ and names are in `data/<pref>/areas.json` after a run.
 1. **Search results**: every page of every area in scope (100 listings per page, one request at a time),
    with the parsed count checked against SUUMO's count. Short areas are retried once,
    then marked `incomplete`; a page without SUUMO's count is an `error`. An area page with no areas, or whose
-   counts add up to less than 70% of the (≥20) listings held there, is an error and nothing of it is reconciled.
+   counts add up to less than 70% of the (≥20) listings held there, is an error and nothing of it is reconciled;
+   a drop like that, shown on every crawl day in a row, is believed 2 crawl days after it was first seen (SUUMO's,
+   e.g. a new_condo development sold out; 7 when it leaves under half of what's held).
    A failed area page or area is tried once more at the end of the crawl. Each prefecture is marked crawled as
    soon as it's done (retry included). Areas listed as "(0)" (and new_condo areas the other types know but the
    new_condo page doesn't list) count as crawled with 0, so their first listing is new.
@@ -339,7 +341,7 @@ On the site, a listing's record (`data/l/`) is this one less what its key and it
 | Red run: derive errors | fix `suumo/detail.py`, bump `PARSE_VERSION`: the next run re-derives every record (no requests) |
 | `another suumo process is running` | a writing command holds the state's lock; it frees when it exits |
 | An area shows `incomplete` or `suspect` | transient on SUUMO's side; no listings are removed for it; the next run retries |
-| `ERROR area page: ...` in the log | the area page looked broken (no areas, or far fewer listings than held); nothing was reconciled; tried again at the end of the crawl, and the next day |
+| `ERROR area page: ...` in the log | the area page looked broken (no areas, or far fewer listings than held); nothing was reconciled; tried again at the end of the crawl, and the next day. A drop every crawl day shows is believed 2 crawl days after it was first seen (7 when under half of what's held is left; the error says from when): a warning `... believed`, the target crawls normally |
 | The site didn't update | Actions tab on GitHub: the `Site` workflow runs tests first; a failing test blocks the deploy |
 | 「地図に表示できない物件が…」 on the map | towns not geocoded yet (`uv run python -m suumo geocode`), or found by neither 位置参照情報 nor the address search |
 

@@ -48,6 +48,7 @@ def prune(db, targets, data_dir: Path, apply=False, log=print):
         db.x("DELETE FROM areas WHERE pref=? AND type=? AND code=?", r["pref"], r["type"], r["area_code"])
     for pref in gone_prefs:
         db.x("DELETE FROM areas WHERE pref=?", pref)
+        db.x("DELETE FROM drops WHERE pref=?", pref)
         shutil.rmtree(data_dir / pref, ignore_errors=True)
     db.commit()
     log(f"deleted {n} listings; removed prefectures: {gone_prefs or 'none'}")

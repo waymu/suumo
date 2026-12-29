@@ -3,6 +3,23 @@
 The owner's decisions behind the rules in CLAUDE.md, newest first, with the reason at the time. A rule in CLAUDE.md
 states what holds now; this file says why and since when. Change a rule only with the owner, then add an entry.
 
+## 2026-12-29: an area-page drop that lasts two crawl days is believed
+
+- The area-page guard (far fewer listings in a target's areas than held: an error, nothing reconciled) is believed
+  when the drop was shown on every crawl day in a row, 2 crawl days after it was first seen (`DROP_DAYS`: at least
+  ~38 h, two of SUUMO's daily updates); a drop to under half of what's held (`DROP_FLOOR`: an empty or half-parsed
+  page, or a big sell-out in a small target) after 7 (`DEEP_DROP_DAYS`: a week of red runs and the watchdog's
+  issue first, rather than refused for good). Its lowest total is the guard's reference from then on (as an area's
+  last count after a suspect crawl): a fall of more than 30% from it counts anew. `pipeline._check_drop`, table
+  `drops`.
+- Why: kumamoto/new_condo lost one development of 8 listings on 2026-12-08 (14 listed, 21 held); the 8 kept the
+  guard tripped, so the target was refused at every crawl for three weeks (one pass on 12-23), the 8 never ended,
+  and shard 4 turned every crawl red. Removal still needs its two misses on different crawl days after that; a
+  believed drop is a warning in the run, not an error. Reviews turned down: believing it the next crawl day (~14 h
+  on), a drop of any size as fast, one sighting after a day without any, never believing a drop to under half (a
+  target locked out for good, like before), a count that starts anew whenever the total crosses half, and a
+  believed drop that lets a later break through at once.
+
 ## 2026-11-25: data/<pref>/ leaves git; history reset
 
 - `data/<pref>/` (listings, page side files, areas.json) travels as one asset, `data-<stamp>.tar.zst` on the release

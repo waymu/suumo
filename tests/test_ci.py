@@ -316,6 +316,16 @@ def test_health_counts_only_the_areas_this_run_crawled():
     assert ci.problems(ci.normalize(areas_report(target("tokyo", "land", "suspect", "not_listed", "no_slug")))) == []
 
 
+def test_a_believed_drop_is_a_warning_not_a_problem(tmp_path, capsys):
+    t = {**target("kumamoto", "new_condo", "complete"), "drop": {"since": "2026-12-29", "listed": 15, "held": 23}}
+    assert ci.problems(ci.normalize(areas_report(t))) == []
+    f = tmp_path / "report.json"
+    f.write_text(json.dumps(areas_report(t)))
+    assert ci.main(["health", str(f)]) == 0
+    assert ("::warning::kumamoto/new_condo: the area page lists 15 of the 23 listings held, as on every crawl day "
+            "since 2026-12-29: believed") in capsys.readouterr().out
+
+
 @pytest.mark.parametrize("code, report, want", [
     ("0", {"export": {}}, True),
     ("3", {"export": {}, "offline": True}, True),   # an outage, after the export

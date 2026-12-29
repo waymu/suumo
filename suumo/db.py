@@ -107,6 +107,14 @@ CREATE INDEX IF NOT EXISTS events_run ON events (run_id, type, id);   -- a run's
 CREATE TABLE IF NOT EXISTS meta (            -- parse_v: detail.PARSE_VERSION of detail_json; backfilled: set once
     key TEXT PRIMARY KEY, value TEXT         -- every lead's page record was filled (migration or seed)
 );
+CREATE TABLE IF NOT EXISTS drops (           -- targets whose area page lists far fewer than held (pipeline._check_drop)
+    pref TEXT NOT NULL, type TEXT NOT NULL,
+    seen_on TEXT NOT NULL,                   -- the crawl day the drop was first seen (refused; believed DROP_DAYS on,
+    last_on TEXT NOT NULL,                   -- DEEP_DROP_DAYS once deep: under DROP_FLOOR); last_on: the latest crawl
+    deep INTEGER NOT NULL,                   -- day it was seen (a day without a sighting starts the count again);
+    listed INTEGER NOT NULL,                 -- listed: the lowest total seen (a fall of over SUSPECT_DROP: anew)
+    PRIMARY KEY (pref, type)
+);
 """
 COLUMNS = [("areas", "missed_on", "TEXT"),
            ("runs", "progress", "TEXT"),  # (table, column, type). progress: JSON {phase, text, at} while running

@@ -624,6 +624,110 @@ def test_an_area_page_with_far_fewer_listings_than_held_is_an_error(env):
     client = _Pages({CITY: area_page(("13219", "狛江市", 18, "sc_komae"))}, default="<html></html>")
     Pipeline(db, client, targets, T0 + timedelta(days=1), "r2", log=QUIET).crawl_lists()
     assert client.paths[:2] == [CITY, KOMAE]                     # 18 of 25: within the suspect margin, crawled
+    assert db.x("SELECT COUNT(*) FROM drops").fetchone()[0] == 0  # the drop forgotten
+
+
+CHOFU = "13208"
+
+
+@pytest.fixture
+def two_areas(env):
+    """狛江市 with 12 listings and 調布市 with 10 held (22: the drop guard applies; each area alone is under
+    SUSPECT_MIN_HITS, so no area is suspect); crawl(day, komae, chofu, hours) crawls at 05:07 + hours with the area
+    page listing that many and the search results showing the first that many listings held (no requests for
+    those: _fetch_area answers). Returns the target's report."""
+    db, _, _, _ = env
+    targets = [Target("tokyo", "used_condo", None)]
+    held = {"13219": [rec(i) for i in range(1, 13)], CHOFU: [rec(i) for i in range(101, 111)]}
+    names = {"13219": ("狛江市", "sc_komae"), CHOFU: ("調布市", "sc_chofu")}
+    p = Pipeline(db, None, targets, T0, "r0", log=QUIET)
+    for code, recs in held.items():
+        a = {"code": code, "name": names[code][0], "slug": names[code][1], "expected": len(recs)}
+        db.upsert_area("tokyo", "used_condo", a)
+        p.reconcile("tokyo", "used_condo", a, len(recs), {r["id"]: r for r in recs}, True)
+    db.commit()
+
+    def crawl(day, komae, chofu, hours=0):
+        now = datetime(2026, 10, 6, 5, 7, tzinfo=JST) + timedelta(days=day, hours=hours)
+        shown = {"13219": held["13219"][:komae], CHOFU: held[CHOFU][:chofu]}
+        page = area_page(*[(c, names[c][0], len(shown[c]), names[c][1]) for c in shown])
+        p = Pipeline(db, _Pages({CITY: page}), targets, now, now.strftime("%Y%m%dT%H%M%S"), log=QUIET)
+        p._fetch_area = lambda pref, type_key, a: (len(shown[a["code"]]), {r["id"]: r for r in shown[a["code"]]}, [])
+        p.crawl_lists()
+        db.commit()
+        return p.report["targets"][-1]
+
+    return db, crawl
+
+
+def missed(db, ids):
+    return [db.listing("used_condo", str(i))["missed"] if db.listing("used_condo", str(i)) else "deleted"
+            for i in ids]
+
+
+def test_a_drop_the_area_page_still_shows_two_crawl_days_on_is_believed(two_areas):
+    """Kumamoto new_condo, 2026-12: a development of 8 listings sold out, the area page's total stayed under 70% of
+    what was held, and every crawl for three weeks refused the target (the 8 never ended, nothing new came in)."""
+    db, crawl = two_areas
+    gone = range(5, 13)                                          # 8 of 狛江市's 12 sold: 14 listed, 22 held
+    error = crawl(0, 4, 10)["error"]
+    assert "14 listings in its areas, 22 held" in error and "believed from the crawl day 2026-10-08" in error
+    assert "error" in crawl(0, 4, 10, hours=10)                  # 15:07, the same crawl day: refused
+    assert "error" in crawl(1, 4, 10)                            # the next crawl day: refused (a glitch, maybe)
+    assert missed(db, gone) == [0] * 8
+    t = crawl(2, 4, 10)                                          # two crawl days on, as every crawl showed: believed
+    assert "error" not in t and t["drop"] == {"since": "2026-10-06", "listed": 14, "held": 22}
+    assert [a["status"] for a in t["areas"]] == ["complete", "complete"] and missed(db, gone) == [1] * 8
+    t = crawl(3, 4, 10)                                          # still believed (held: 22 until they end)
+    assert t["drop"]["since"] == "2026-10-06" and missed(db, gone) == ["deleted"] * 8
+    assert sorted(i for _, i in events(db, "removed")) == sorted(str(i) for i in gone)
+    t = crawl(4, 4, 10)                                          # 14 of 14: no drop, the record cleared
+    assert "drop" not in t and "error" not in t and db.x("SELECT COUNT(*) FROM drops").fetchone()[0] == 0
+
+
+def test_a_crawl_without_the_drop_starts_the_count_again(two_areas):
+    db, crawl = two_areas
+    assert "error" in crawl(0, 4, 10)                            # 14 of 22: refused
+    assert "error" not in crawl(1, 12, 10)                       # a glitch: all back the next day, forgotten
+    assert "error" in crawl(2, 4, 10) and "error" in crawl(3, 4, 10)   # 14 again: counted from day 2
+    assert crawl(4, 4, 10)["drop"]["since"] == "2026-10-08"
+    assert missed(db, range(5, 13)) == [1] * 8
+
+
+def test_a_crawl_day_without_a_sighting_starts_the_count_again(two_areas):
+    """Day 1 never read the page (the canary stopped the shards, or the area page didn't answer): the sighting of
+    day 0 and one on day 2 aren't three crawl days of it."""
+    db, crawl = two_areas
+    assert "error" in crawl(0, 4, 10)
+    assert "believed from the crawl day 2026-10-10" in crawl(2, 4, 10)["error"]   # counted from day 2
+    assert "error" in crawl(3, 4, 10) and missed(db, range(5, 13)) == [0] * 8
+    assert crawl(4, 4, 10)["drop"]["since"] == "2026-10-08"
+
+
+def test_a_drop_to_under_half_of_what_is_held_takes_a_week(two_areas):
+    """An empty new_condo area page (no areas: allowed for that type) or a half-parsed one: a week of red runs before
+    anything ends (a whole development selling out in a small target is real, and mustn't be refused for good)."""
+    db, crawl = two_areas
+    assert "believed from the crawl day 2026-10-13" in crawl(0, 4, 5)["error"]    # 9 of 22 (under 11): deep
+    assert "believed from the crawl day 2026-10-13" in crawl(1, 4, 10)["error"]   # 14: still counted as deep
+    for day in range(2, 7):                                      # (swinging across the floor doesn't start anew)
+        assert "error" in crawl(day, 4, 5 if day % 2 else 10)
+    assert missed(db, [*range(1, 13), *range(101, 111)]) == [0] * 22
+    t = crawl(7, 4, 5)                                           # a week of it: believed
+    assert t["drop"] == {"since": "2026-10-06", "listed": 9, "held": 22}
+    assert missed(db, range(5, 13)) == [1] * 8 and missed(db, range(106, 111)) == [1] * 5
+
+
+def test_a_further_fall_after_a_believed_drop_is_counted_anew(two_areas):
+    """A drop believed is the target's reference now, as an area's last count is after a suspect crawl: a page that
+    breaks on top of it is refused again, not believed at once."""
+    db, crawl = two_areas
+    for day in range(3):
+        t = crawl(day, 4, 10)                                    # 14 of 22: believed on day 2
+    assert t["drop"]["since"] == "2026-10-06" and missed(db, range(5, 13)) == [1] * 8
+    t = crawl(3, 4, 3)                                           # 7: down by half from 14
+    assert "believed from the crawl day 2026-10-16" in t["error"]  # (7 of 22 is deep too)
+    assert missed(db, range(5, 13)) == [1] * 8 and missed(db, range(104, 111)) == [0] * 7   # nothing reconciled
 
 
 def test_a_failed_target_is_tried_again_once_at_the_end(env):

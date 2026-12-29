@@ -35,6 +35,9 @@ DAY_STARTS = 4           # hour SUUMO's daily update lands; a crawl day runs fro
 EVENT_DAYS = 90          # events/runs rows kept this long in the DB (data/events/ in git keeps all)
 SUSPECT_DROP = 0.30      # an area losing more than this share at once is distrusted (no removals)
 SUSPECT_MIN_HITS = 20    # ...but only when it had at least this many (small areas swing naturally)
+DROP_DAYS = 2            # an area page's drop (same thresholds, a whole target: _check_drop) is believed this many
+DROP_FLOOR = 0.5         # crawl days after it was first seen, every crawl day showing it; once under this share of
+DEEP_DROP_DAYS = 7       # what's held, after this many (a week of red runs and the watchdog's issue first)
 TOMBSTONE_DAYS = 14      # a deleted listing's tombstone (ended table) is kept this long
 MAX_DETAIL_ATTEMPTS = 3
 NET_STREAK = 2           # targets (or areas of one) in a row failing because SUUMO or the network is down stop the
@@ -227,8 +230,8 @@ class Pipeline:
 
     def _area_page(self, t, rep):
         """Fetch and check the target's area page, reconcile the areas it shows without a link (or doesn't show);
-        returns the areas to crawl. A page that can't be right (no areas but for new_condo, or far fewer listings in
-        the target's areas than held there) raises AreaPageError before anything is reconciled (target = error)."""
+        returns the areas to crawl. A page that can't be right (no areas but for new_condo, or a drop _check_drop
+        refuses) raises AreaPageError before anything is reconciled (target = error)."""
         html = self.client.get(f"/{TYPES[t.type]}/{t.pref}/city/")
         parsed = parse_areas(html, TYPES[t.type], t.pref)
         if not parsed and t.type != "new_condo":  # new_condo lists only areas with developments: maybe none
@@ -239,10 +242,7 @@ class Pipeline:
                               WHERE pref=? AND type=? AND status='active' GROUP BY area_code""", t.pref, t.type):
             if t.includes(r["area_code"]):
                 held[r["area_code"]] = (r["name"], r["n"])
-        n_held, expected = sum(n for _, n in held.values()), sum(a["expected"] for a in areas)
-        if n_held >= SUSPECT_MIN_HITS and expected < n_held * (1 - SUSPECT_DROP):
-            raise AreaPageError(f"area page: {expected:,} listings in its areas, {n_held:,} held there "
-                                "(a broken page? nothing reconciled)")
+        self._check_drop(t, sum(n for _, n in held.values()), sum(a["expected"] for a in areas), rep)
 
         # An area can drop off the area page entirely (e.g. new_condo lists only areas that currently have
         # developments). Treat it as crawled with zero listings so what we hold there is reconciled too. The same for
@@ -278,6 +278,39 @@ class Pipeline:
             self.log(f"  {empty} areas without listings: recorded as crawled with 0")
         self.db.commit()
         return crawl
+
+    def _check_drop(self, t, n_held, listed, rep):
+        """The area page's total for the target's areas against the listings held there. Far fewer (listed under
+        1 - SUSPECT_DROP of n_held, n_held >= SUSPECT_MIN_HITS) is refused (AreaPageError): a broken page, maybe.
+        Shown on every crawl day in a row, by every crawl that read the page, it's SUUMO's (a new_condo development
+        of a dozen listings sold out, 2026-12) and believed while it lasts from DROP_DAYS crawl days after it was
+        first seen (DEEP_DROP_DAYS once it went under DROP_FLOOR of what's held: an empty or half-parsed page, or a
+        big sell-out), so the listings gone end after their misses; refused for good, those listings would keep the
+        drop open and nothing of the target would be reconciled again. The lowest total seen is the reference, as an
+        area's last count is for a suspect crawl: a fall of more than SUSPECT_DROP from it, or a crawl day without a
+        sighting, starts the count again; a crawl that sees no drop clears it (table drops)."""
+        key = (t.pref, t.type)
+        seen = self.db.x("SELECT seen_on, last_on, deep, listed FROM drops WHERE pref=? AND type=?", *key).fetchone()
+        if n_held < SUSPECT_MIN_HITS or listed >= n_held * (1 - SUSPECT_DROP):
+            if seen:
+                self.db.x("DELETE FROM drops WHERE pref=? AND type=?", *key)
+            return
+        day = lambda d, n: (datetime.fromisoformat(d) + timedelta(days=n)).date().isoformat()  # noqa: E731
+        deep = listed < n_held * DROP_FLOOR
+        if seen and seen["last_on"] >= day(self.crawl_day, -1) and listed >= seen["listed"] * (1 - SUSPECT_DROP):
+            since, deep, ref = seen["seen_on"], deep or bool(seen["deep"]), min(listed, seen["listed"])
+        else:
+            since, ref = self.crawl_day, listed
+        self.db.x("INSERT OR REPLACE INTO drops (pref, type, seen_on, last_on, deep, listed) VALUES (?,?,?,?,?,?)",
+                  *key, since, self.crawl_day, int(deep), ref)
+        believed_on = day(since, DEEP_DROP_DAYS if deep else DROP_DAYS)
+        if self.crawl_day < believed_on:
+            raise AreaPageError(f"area page: {listed:,} listings in its areas, {n_held:,} held there (a broken page? "
+                                f"nothing reconciled; believed from the crawl day {believed_on} if every crawl day "
+                                "shows it)")
+        rep["drop"] = {"since": since, "listed": listed, "held": n_held}
+        self.log(f"  area page: {listed:,} listings in its areas, {n_held:,} held there: a drop seen since {since}, "
+                 "believed")
 
     def _fetch_area(self, pref, type_key, a):
         path = f"/{TYPES[type_key]}/{pref}/{a['slug']}/?pc={PAGE_SIZE}"
