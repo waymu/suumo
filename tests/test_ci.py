@@ -120,6 +120,23 @@ def test_the_queue_budget_follows_the_run_start_not_the_wave(tmp_path):
     assert out["budget"] == "600s"
 
 
+def test_a_queue_only_shard_ends_before_the_next_crawl_hour(tmp_path):
+    """A 01:37 run's last wave (5 at a time, 45 min each) mustn't run into 05:07 and hold the crawl back."""
+    (tmp_path / "shards.toml").write_text('shards = [["tokyo"]]\n')
+    db = tmp_path / "s.db"
+    import sqlite3
+    with sqlite3.connect(db) as c:
+        c.execute("CREATE TABLE prefs (pref TEXT PRIMARY KEY, crawled_at TEXT)")
+        c.execute("INSERT INTO prefs VALUES ('tokyo', '2026-11-15T15:30:00+09:00')")
+    params = lambda now, budget="": ci.params(db, 0, budget, "", True, now=now, started=at(1, 37),  # noqa: E731
+                                              shards_file=tmp_path / "shards.toml")["budget"]
+    assert params(at(3, 50)) == "2700s"            # 70 min to 05:00
+    assert params(at(4, 20)) == "1500s"            # 40 min to go: 25 of them
+    assert params(at(4, 50)) == "0s"
+    assert params(at(4, 20), "45m") == "2700s"     # a dispatch's budget is its own
+    assert ci.until_crawl(at(20)) == 9 * 3600 - 7 * 60   # 05:00 the next day
+
+
 SHARDS = [["tokyo"], ["chiba", "kagawa"], ["saitama"], ["aichi"], ["osaka"]]
 
 
@@ -143,6 +160,16 @@ def test_plan_runs_only_shards_with_work():
     for bad in ("[]", "[7]", '"0"', "[0.5]"):
         with pytest.raises(ValueError):
             ci.plan(release, SHARDS, at(10), bad)
+
+
+def test_plan_starts_the_largest_states_first():
+    fresh = "2026-11-16T05:31:00+09:00"
+    sizes = {0: 16, 1: 98, 2: 11, 3: None, 4: 46}   # MB; 3: no size given
+    release = {"assets": [{**asset(n, f"queued=1 crawled=x@{fresh}"), **({"size": mb} if mb else {})}
+                          for n, mb in sizes.items()]}
+    assert ci.plan(release, SHARDS, at(10)) == [1, 4, 0, 2, 3]
+    assert ci.plan(release, SHARDS, at(10), "[2, 3, 4]") == [4, 2, 3]   # a dispatch's too
+    assert ci.plan({"assets": []}, SHARDS, at(15, 7)) == [0, 1, 2, 3, 4]   # no assets: in shard order
 
 
 def test_plan_command(tmp_path, monkeypatch, capsys):
@@ -184,7 +211,7 @@ def test_state_sh_rejects_a_shard_that_isnt_a_number(n):
 def test_params_clamp_the_delay_and_read_the_shard(tmp_path):
     (tmp_path / "shards.toml").write_text('shards = [["tokyo"]]\n')
     out = ci.params(tmp_path / "missing.db", 0, "", "0.3", True, now=at(10), shards_file=tmp_path / "shards.toml")
-    assert out == {"budget": "600s", "delay": "1"}   # no state readable: assumed to crawl
+    assert out == {"budget": "600s", "delay": "0.5"}   # no state readable: assumed to crawl
     out = ci.params(tmp_path / "missing.db", 0, "", "2.5", True, now=at(10), shards_file=tmp_path / "shards.toml")
     assert out["delay"] == "2.5"
 

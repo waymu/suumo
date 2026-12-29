@@ -106,7 +106,8 @@ CPU throttling), 103 s and 1.5 GB on an 18-core Mac. pages.yml writes the size t
 ## How it runs: GitHub Actions (no machine of ours)
 
 `.github/workflows/crawl.yml` does the crawl in parallel. `shards.toml` gives each of 20 workers a fixed set of
-prefectures; at most 8 run at once (`max-parallel`: the account's 20 runners are shared with other repos, see below).
+prefectures; at most 5 run at once, largest state first (`max-parallel`: the account's 20 runners are shared with
+other repos, see below).
 Schedule: GitHub's cron, every 30 minutes plus fixed slots (GitHub delivers only a fraction of scheduled runs, so
 there are many ticks; no external scheduler). Every run passes `--crawl-at 5,15`: the first run after 05:00 and after
 15:00 JST (just after SUUMO's two daily updates) crawls all search results; other runs only work the listing-page
@@ -117,13 +118,14 @@ queue. A run:
 2. **canary** (~16 requests): an area page, a search page and listing pages per type through the parsers. Search
    pages broken: no shard runs (red). Listing pages broken: shards crawl search results only (red). SUUMO
    unreachable: shards run anyway (they pause on outages themselves);
-3. **shards** (at most 8 at once), each: download `state-<n>.db.zst` from the release **`suumo-state`** (public like
-   `data/`) and check it; `python -m suumo --shard N --debug-dir … run --crawl-at 5,15 --delay 1.0 --budget B
-   --no-geocode` into an empty `data/` (B: 10m after a crawl, 45m on the 01:xx/10:xx queue runs, a dispatch's input
-   up to 60m); save the state back even when the run failed or timed out (`state.sh`: WAL folded in, integrity
-   check, swapped in only once whole; the previous upload kept as `state-<n>.prev.db.zst`); upload its `data/`, its
-   run report and its debug sample (7 days); **Healthy**: red on an outage, incomplete areas, an extract streak,
-   extract or derive errors, or low coverage (coordinates, photos, spec rows per template);
+3. **shards** (at most 5 at once, largest state first), each: download `state-<n>.db.zst` from the release
+   **`suumo-state`** (public like `data/`) and check it; `python -m suumo --shard N --debug-dir … run --crawl-at 5,15
+   --delay 0.5 --budget B --no-geocode` into an empty `data/` (B: 10m after a crawl, 45m on the 01:xx/10:xx queue
+   runs, a queue-only shard's ending 15 min before 05:00/15:00; a dispatch's input up to 60m); save the state back
+   even when the run failed or timed out (`state.sh`: WAL folded in, integrity check, swapped in only once whole;
+   the previous upload kept as `state-<n>.prev.db.zst`); upload its `data/`, its run report and its debug sample
+   (7 days); **Healthy**: red on an outage, incomplete areas, an extract streak, extract or derive errors, or low
+   coverage (coordinates, photos, spec rows per template);
 4. **combine**: unpacks the last data snapshot, lays every worker's prefectures over it (a failed worker's stay as
    they were), sums the reports (coverage, unrecognised page labels/sections) into the summary, geocodes new towns,
    updates `fx.json`, uploads the new snapshot, commits `data: run ...` (its pointer and the new events files),
@@ -153,9 +155,9 @@ all there).
 it's a test (snapshots on `suumo-data-test`, starting from the branch's pointer, or main's once that asset is pruned): the
 state comes from the release `suumo-state-test` and the result goes to the branch `crawl-test`, never to main.
 
-**Runner budget** (the owner's decision, 2026-11-15): the GitHub account's 20 concurrent runners are shared by all
-its repos (Free plan): suumo 8, fitness's Kalori scraper 10, the fitness ITS runner 1 (always on), the rest for
-deploys and checks. Raise `max-parallel` in crawl.yml only together with that budget.
+**Runner budget** (the owner's decisions, 2026-11-15 and 2026-12-29): the GitHub account's 20 concurrent runners
+are shared by all its repos (Free plan): suumo 5, fitness's Kalori scraper 10, the fitness ITS runner 1 (always on),
+the rest for deploys and checks. Raise `max-parallel` in crawl.yml only together with that budget.
 
 **Changing shards** (moving a prefecture, a new one in scope.toml, more workers): with no crawl running, download the
 states from the release, join, edit `shards.toml`, split, upload:

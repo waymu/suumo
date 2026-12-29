@@ -40,7 +40,7 @@ header (module docstring or top comment) has its details. Keep those three in st
 | `site/i18n.js` | Every user-facing string, Japanese and English |
 | `site/sw.js` | Service worker: indexes stale-while-revalidate, code network-first, photos cache-first with a cap |
 | `site/supercluster.min.js`, `fzstd.min.js` | Vendored: map clustering (ISC), zstd decoding (MIT) |
-| `.github/workflows/crawl.yml` | plan → canary → shards (≤ 8 at once) → combine (snapshot in, shards over it, gate, snapshot out, commit, push) |
+| `.github/workflows/crawl.yml` | plan → canary → shards (≤ 5 at once, largest first) → combine (snapshot in, shards over it, gate, snapshot out, commit, push) |
 | `.github/workflows/pages.yml` | On push: lint, tests, snapshot unpack, build, size check, deploy |
 | `biome.json`, `tests/test_smoke.py` | Front-end checks (pages.yml's `frontend` job, deploy needs it): JS lint (correctness rules only) and a headless-browser smoke test of a fixture site |
 | `.github/workflows/watch.yml` | The watchdog (every 3 h): stale data, failed runs, disabled crawl → one tracking issue |
@@ -97,10 +97,11 @@ nothing of ours but `parse`. `parse`, `extract`, `detail` and `catalog` are pure
   `/{type path}/{pref}/city/`, listing pages the `path` from the search result; never `/jj/bukken/ichiran/...` or a
   `sort=` parameter. Redirects aren't followed.
 - **Polite.** One request at a time per crawler, `--delay` ≥ 0.3 s (`cli.MIN_DELAY`) + up to 50% jitter; 1.0 s once
-  a run on record got a 429/403 (`cli.run_delay`); on Actions 1.0 s per worker, at most 8 workers on disjoint
-  prefectures. `http.Client` slows itself down on 429/5xx/network errors/slow responses (doubling, max 10 s, honours
-  `Retry-After`) and eases back. Geocoding is one request at a time too. Never a second crawler on the same states.
-  (docs/decisions.md 2026-10-14…17, 2026-11-15.)
+  a run on record got a 429/403 (`cli.run_delay`); on Actions 0.5 s per worker (`ci.MIN_DELAY`), at most 5 workers
+  on disjoint prefectures. `http.Client` slows itself down on 429/5xx/network errors/slow responses (doubling, max
+  10 s, honours `Retry-After`) and eases back. Geocoding is one request at a time too. Never a second crawler on the
+  same states.
+  (docs/decisions.md 2026-10-14…17, 2026-11-15, 2026-12-29.)
 - **Removal needs evidence.** A listing is removed only after `REMOVE_AFTER_MISSES` (2) consecutive *complete* crawls
   of its area miss it, on different crawl days (a day starts at 04:00, `pipeline.DAY_STARTS`; `areas.missed_on`), so
   a restarted crawl can't remove anything. Then it's deleted (tombstone in `ended`), or kept as `removed` if it's in

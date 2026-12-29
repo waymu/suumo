@@ -3,6 +3,20 @@
 The owner's decisions behind the rules in CLAUDE.md, newest first, with the reason at the time. A rule in CLAUDE.md
 states what holds now; this file says why and since when. Change a rule only with the owner, then add an entry.
 
+## 2026-12-29: 0.5 s per worker, 5 workers at once, largest shard first
+
+- Each crawl worker waits 0.5 s (+ up to 50% jitter) between requests, not 1.0 s (`ci.MIN_DELAY`; dispatches
+  clamped to ≥ 0.5); `cli.run_delay` still puts a shard whose runs got a 429/403 (90 days) back on 1.0 s. Per
+  worker (its own runner IP) that is ~1.5 requests/s, under the single crawler's 0.3 s that drew no pushback in
+  ~220k pages (2026-10-17); 5 workers together ~7.7/s at most, against ~6.2/s for 8 at 1.0 s. Why: at 1.0 s a
+  crawl took ~280 runner-minutes and ~44 min with 8 runners (12,200 requests, ~1.3 s each), none of them pushed
+  back (no 429/403, no slow-down in the runs since 2026-12-15).
+- At most 5 shards at once (`max-parallel`), not 8: the runner budget is suumo 5, Kalori 10, ITS 1, the rest for
+  deploys and checks. The plan lists shards largest state asset first (`ci.plan`), so tokyo (~2x any other shard)
+  starts in the first wave. Expected: ~30-35 min a crawl (half the request time, on 5 runners). With 4 waves a
+  scheduled queue-only shard's listing-page budget ends 15 min before the next crawl hour (`ci.CRAWL_MARGIN`), so a
+  long 01:xx run with every shard queued can't hold the 05:07 crawl back.
+
 ## 2026-12-29: an area-page drop that lasts two crawl days is believed
 
 - The area-page guard (far fewer listings in a target's areas than held: an error, nothing reconciled) is believed

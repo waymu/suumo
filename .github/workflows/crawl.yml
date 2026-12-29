@@ -1,5 +1,5 @@
 # The crawl, in parallel: a plan (which shards have work) and a canary (a few requests: are SUUMO's pages still
-# understood?), then one job per shard with work (20 shards, at most 8 at once; shards.toml: each worker owns a fixed
+# understood?), then one job per shard with work (20 shards, at most 5 at once, largest first; shards.toml: each worker owns a fixed
 # set of prefectures and its own state, state-<n>.db.zst on the release STATE_TAG), then one job that lays the workers'
 # data/ over the last snapshot's, geocodes, uploads the new snapshot, commits its pointer, pushes and starts the site's
 # build (a push with GITHUB_TOKEN doesn't trigger pages.yml).
@@ -29,7 +29,8 @@ on:
     # GitHub delivers only a few percent of scheduled ticks (2-11% measured, 2026-11-15), so: many ticks. Every run
     # passes --crawl-at $CRAWL_AT: the first run after 05:00 or 15:00 JST (just after SUUMO's two daily updates, ~04:00
     # and ~14:30) crawls the search results, every other run only works the listing-page queue, briefly (ci.py: 10 min,
-    # 45 for runs started at 01 and 10 JST), and only on shards with a queue (the plan job). Odd minutes (GitHub drops more at :00). A run held by the concurrency group waits; a third
+    # 45 for runs started at 01 and 10 JST; ending 15 min before a crawl hour), and only on shards with a queue (the
+    # plan job). Odd minutes (GitHub drops more at :00). A run held by the concurrency group waits; a third
     # one replaces the waiting one.
     - cron: '7,37 * * * *'
     # The important slots once more (a schedule of their own: one more chance to be delivered)
@@ -40,8 +41,8 @@ on:
   workflow_dispatch:
     inputs:
       delay:
-        description: 'Base seconds between requests, per worker (+0-50% jitter)'
-        default: '1.0'
+        description: 'Base seconds between requests, per worker (+0-50% jitter; at least 0.5)'
+        default: '0.5'
       budget:
         description: 'Time for listing pages after the crawl, per worker (e.g. 45m; at most 60m; empty: as scheduled)'
         default: ''
@@ -158,9 +159,10 @@ jobs:
       contents: write   # the state release
     strategy:
       fail-fast: false
-      # The account's 20 runners are shared by every repo (Free plan): suumo 8, kalori 10, the ITS runner 1, the rest
-      # for deploys and checks (the owner's budget, 2026-11-15). The 20 shards run in waves of 8.
-      max-parallel: 8
+      # The account's 20 runners are shared by every repo (Free plan): suumo 5, kalori 10, the ITS runner 1, the rest
+      # for deploys and checks (the owner's budget, 2026-11-15, 2026-12-29). The 20 shards start in the plan's order,
+      # largest state first (ci.py plan), 5 at a time.
+      max-parallel: 5
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     env:
@@ -184,7 +186,7 @@ jobs:
           # (state.sh needs them; a new runner image might not have them)
           if ! command -v sqlite3 > /dev/null || ! command -v zstd > /dev/null; then sudo apt-get install -y -q sqlite3 zstd; fi
           .github/scripts/state.sh get "$STATE_TAG" "$N" "$DB"
-      # The listing-page budget and the delay (dispatch inputs clamped: at most 60m, at least 1.0 s): ci.py params
+      # The listing-page budget and the delay (dispatch inputs clamped: at most 60m, at least 0.5 s): ci.py params
       - name: Budget
         id: params
         env:

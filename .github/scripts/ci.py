@@ -34,7 +34,9 @@ CRAWL_HOURS = tuple(int(h) for h in os.environ.get("CRAWL_AT", "5,15").split(","
 QUEUE_HOURS = (1, 10)     # JST hours (of the run's start) whose runs get the long queue budget (not the evening)
 # 10m, 45m, 60m (a dispatch's input is clamped to MAX_BUDGET: the run's 75 min leave room for purge and export)
 SHORT, LONG, MAX_BUDGET = 600, 2700, 3600
-MIN_DELAY = 1.0           # a dispatch can't make a worker faster than this
+MIN_DELAY = 0.5           # every worker's delay (2026-12-29); a dispatch can't make one faster
+CRAWL_MARGIN = 900        # a scheduled queue-only shard stops its listing pages this long before the next crawl hour
+                          # (a late wave of a long queue run mustn't hold the crawl back in the concurrency group)
 BAD_AREA = {"error", "incomplete"}   # area statuses that make a crawl not whole
 SPEC_ROWS = {"kr": 10, "ms": 5}   # (pipeline.py counts pages with at least this many spec rows as "spec")
 # template: (minimum pages before judging, {coverage key: minimum share})
@@ -55,6 +57,13 @@ def crawl_slot(now, hours=CRAWL_HOURS):
     today = [h for h in sorted(hours) if h <= now.hour]
     since = now.replace(hour=today[-1] if today else max(hours), minute=0, second=0, microsecond=0)
     return since if today else since - timedelta(days=1)
+
+
+def until_crawl(now, hours=CRAWL_HOURS):
+    """Seconds from now (JST) to the next crawl hour."""
+    day = now.replace(minute=0, second=0, microsecond=0)
+    slots = [day.replace(hour=h) + timedelta(days=d) for d in (0, 1) for h in hours]
+    return min((s - now).total_seconds() for s in slots if s > now)
 
 
 def due_prefs(crawled, prefs, now):
@@ -92,23 +101,25 @@ def parse_label(label):
 
 
 def plan(release, shards, now, override=""):
-    """The shards to run: override (a dispatch's JSON list) as given; else those whose state asset says a crawl is due
-    or listing pages are queued. An asset without a readable label (an old state, a save that stopped before its
-    rename) counts as work."""
+    """The shards to run: override (a dispatch's JSON list); else those whose state asset says a crawl is due or
+    listing pages are queued. An asset without a readable label (an old state, a save that stopped before its
+    rename) counts as work. Largest state asset first: crawl.yml starts them in this order, max-parallel at a time,
+    so the longest (tokyo, ~2x any other) doesn't wait for a wave to finish (the asset's size tracks a shard's
+    crawl time)."""
+    assets = {a["name"]: a for a in release.get("assets", [])}
     if override.strip():
         chosen = json.loads(override)
         if not isinstance(chosen, list) or not chosen:
             raise ValueError(f"shards: a non-empty JSON list, not {override!r}")
         if not all(isinstance(n, int) and 0 <= n < len(shards) for n in chosen):
             raise ValueError(f"shards: numbers 0-{len(shards) - 1}, not {override!r}")
-        return chosen
-    labels = {a["name"]: a.get("label") for a in release.get("assets", [])}
-    out = []
-    for n, prefs in enumerate(shards):
-        got = parse_label(labels.get(f"state-{n}.db.zst"))
-        if got is None or got[0] > 0 or due_prefs(got[1], prefs, now):
-            out.append(n)
-    return out
+    else:
+        chosen = []
+        for n, prefs in enumerate(shards):
+            got = parse_label((assets.get(f"state-{n}.db.zst") or {}).get("label"))
+            if got is None or got[0] > 0 or due_prefs(got[1], prefs, now):
+                chosen.append(n)
+    return sorted(chosen, key=lambda n: -((assets.get(f"state-{n}.db.zst") or {}).get("size") or 0))
 
 
 def crawl_due_in(release, shards, chosen, now):
@@ -139,8 +150,9 @@ def budget(now, due, given=None, list_ok=True):
 
 
 def params(db, shard, given_budget, given_delay, list_ok, now=None, started=None, shards_file="shards.toml"):
-    """now: the shard's start (whether its run crawls); started: the run's start (the canary job's), the same for
-    every wave of shards, which picks the queue budget."""
+    """now: the shard's start (whether its run crawls; a queue-only shard's budget ends CRAWL_MARGIN before the next
+    crawl hour); started: the run's start (the canary job's), the same for every wave of shards, which picks the
+    queue budget."""
     now = now or datetime.now(JST)
     started = started.astimezone(JST) if started else now
     prefs = shards_of(shards_file)[shard]
@@ -150,6 +162,8 @@ def params(db, shard, given_budget, given_delay, list_ok, now=None, started=None
         print(f"::warning::couldn't tell whether shard {shard} crawls ({e}); assuming it does", file=sys.stderr)
         due = True
     b = budget(started, due, given_budget, list_ok)
+    if not due and not given_budget:   # a scheduled queue-only shard: done before the next crawl hour
+        b = min(b, max(0.0, until_crawl(now) - CRAWL_MARGIN))
     delay = max(MIN_DELAY, float(given_delay or MIN_DELAY))
     print(f"shard {shard}: crawl {'due' if due else 'done'}, budget {b:.0f}s, delay {delay}s", file=sys.stderr)
     return {"budget": f"{b:.0f}s", "delay": f"{delay:g}"}
