@@ -1,0 +1,57 @@
+[
+ {
+  "area_code": "08224",
+  "id": "22467478",
+  "kind": "new",
+  "payload": {
+   "price": 68800000
+  },
+  "pref": "ibaraki",
+  "seq": 683413,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "08217",
+  "id": "22499630",
+  "kind": "new",
+  "payload": {
+   "price": 24990000
+  },
+  "pref": "ibaraki",
+  "seq": 683414,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08220",
+  "id": "22532983",
+  "kind": "new",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "ibaraki",
+  "seq": 683415,
+  "type": "used_house"
+ },
+ {
+  "area_code": "18208",
+  "id": "21976232",
+  "kind": "relisted",
+  "payload": {
+   "price": 4990000
+  },
+  "pref": "fukui",
+  "seq": 683416,
+  "type": "used_house"
+ },
+ {
+  "area_code": "18210",
+  "id": "22478563",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "fukui",
+  "seq": 683417,
+  "type": "used_house"
+ }
+]

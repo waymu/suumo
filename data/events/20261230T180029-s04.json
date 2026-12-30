@@ -1,0 +1,291 @@
+[
+ {
+  "area_code": "07201",
+  "id": "22382475",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27880000,
+   "price": 27100000
+  },
+  "pref": "fukushima",
+  "seq": 577050,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07201",
+  "id": "22157953",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 34800000
+  },
+  "pref": "fukushima",
+  "seq": 577051,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532868",
+  "kind": "new",
+  "payload": {
+   "price": 17800000
+  },
+  "pref": "fukushima",
+  "seq": 577052,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532859",
+  "kind": "new",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "fukushima",
+  "seq": 577053,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532864",
+  "kind": "new",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "fukushima",
+  "seq": 577054,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532865",
+  "kind": "new",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "fukushima",
+  "seq": 577055,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532860",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "fukushima",
+  "seq": 577056,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532849",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "fukushima",
+  "seq": 577057,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532854",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "fukushima",
+  "seq": 577058,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532857",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "fukushima",
+  "seq": 577059,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532850",
+  "kind": "new",
+  "payload": {
+   "price": 24990000
+  },
+  "pref": "fukushima",
+  "seq": 577060,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532855",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "fukushima",
+  "seq": 577061,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532856",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "fukushima",
+  "seq": 577062,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532852",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "fukushima",
+  "seq": 577063,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532863",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "fukushima",
+  "seq": 577064,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532861",
+  "kind": "new",
+  "payload": {
+   "price": 30900000
+  },
+  "pref": "fukushima",
+  "seq": 577065,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532858",
+  "kind": "new",
+  "payload": {
+   "price": 30900000
+  },
+  "pref": "fukushima",
+  "seq": 577066,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532867",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "fukushima",
+  "seq": 577067,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532853",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "fukushima",
+  "seq": 577068,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532851",
+  "kind": "new",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "fukushima",
+  "seq": 577069,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532862",
+  "kind": "new",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "fukushima",
+  "seq": 577070,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22532866",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "fukushima",
+  "seq": 577071,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22445371",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 10980000,
+   "price": 9980000
+  },
+  "pref": "fukushima",
+  "seq": 577072,
+  "type": "used_house"
+ },
+ {
+  "area_code": "43103",
+  "id": "22532960",
+  "kind": "new",
+  "payload": {
+   "price": 29500000
+  },
+  "pref": "kumamoto",
+  "seq": 577073,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "43103",
+  "id": "22532962",
+  "kind": "new",
+  "payload": {
+   "price": 29500000
+  },
+  "pref": "kumamoto",
+  "seq": 577074,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "43206",
+  "id": "22532927",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "kumamoto",
+  "seq": 577075,
+  "type": "new_house"
+ }
+]

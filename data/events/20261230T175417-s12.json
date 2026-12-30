@@ -1,0 +1,126 @@
+[
+ {
+  "area_code": "19208",
+  "id": "22341006",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33290000,
+   "price": 29700000
+  },
+  "pref": "yamanashi",
+  "seq": 473306,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22101",
+  "id": "22532819",
+  "kind": "new",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "shizuoka",
+  "seq": 473307,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22101",
+  "id": "22532544",
+  "kind": "new",
+  "payload": {
+   "price": 38800000
+  },
+  "pref": "shizuoka",
+  "seq": 473308,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22102",
+  "id": "22532932",
+  "kind": "new",
+  "payload": {
+   "price": 36980000
+  },
+  "pref": "shizuoka",
+  "seq": 473309,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22138",
+  "id": "22532641",
+  "kind": "new",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "shizuoka",
+  "seq": 473310,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22138",
+  "id": "22532643",
+  "kind": "new",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "shizuoka",
+  "seq": 473311,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22138",
+  "id": "22532645",
+  "kind": "new",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "shizuoka",
+  "seq": 473312,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22139",
+  "id": "22532646",
+  "kind": "new",
+  "payload": {
+   "price": 33990000
+  },
+  "pref": "shizuoka",
+  "seq": 473313,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22139",
+  "id": "22532650",
+  "kind": "new",
+  "payload": {
+   "price": 36990000
+  },
+  "pref": "shizuoka",
+  "seq": 473314,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22138",
+  "id": "21208373",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25990000,
+   "price": 24500000
+  },
+  "pref": "shizuoka",
+  "seq": 473315,
+  "type": "used_house"
+ },
+ {
+  "area_code": "22206",
+  "id": "21698622",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22500000,
+   "price": 21990000
+  },
+  "pref": "shizuoka",
+  "seq": 473316,
+  "type": "used_house"
+ }
+]

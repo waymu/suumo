@@ -1,0 +1,135 @@
+[
+ {
+  "area_code": "39201",
+  "id": "22271804",
+  "kind": "relisted",
+  "payload": {
+   "price": 52500000
+  },
+  "pref": "kochi",
+  "seq": 514842,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "21816389",
+  "kind": "relisted",
+  "payload": {
+   "price": 65500000
+  },
+  "pref": "kochi",
+  "seq": 514843,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22238753",
+  "kind": "relisted",
+  "payload": {
+   "price": 17993000
+  },
+  "pref": "kochi",
+  "seq": 514844,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "21823197",
+  "kind": "relisted",
+  "payload": {
+   "price": 18945000
+  },
+  "pref": "kochi",
+  "seq": 514845,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22272940",
+  "kind": "relisted",
+  "payload": {
+   "price": 20230000
+  },
+  "pref": "kochi",
+  "seq": 514846,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22238753",
+  "kind": "relisted",
+  "payload": {
+   "price": 17993000
+  },
+  "pref": "kochi",
+  "seq": 514847,
+  "type": "land"
+ },
+ {
+  "area_code": "39201",
+  "id": "21823197",
+  "kind": "relisted",
+  "payload": {
+   "price": 18945000
+  },
+  "pref": "kochi",
+  "seq": 514848,
+  "type": "land"
+ },
+ {
+  "area_code": "39201",
+  "id": "22272940",
+  "kind": "relisted",
+  "payload": {
+   "price": 20230000
+  },
+  "pref": "kochi",
+  "seq": 514849,
+  "type": "land"
+ },
+ {
+  "area_code": "47320",
+  "id": "20860936",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 36800000,
+   "price": 36500000
+  },
+  "pref": "okinawa",
+  "seq": 514850,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "47211",
+  "id": "22532810",
+  "kind": "new",
+  "payload": {
+   "price": 61990000
+  },
+  "pref": "okinawa",
+  "seq": 514851,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22532574",
+  "kind": "new",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "okinawa",
+  "seq": 514852,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47210",
+  "id": "78297976",
+  "kind": "relisted",
+  "payload": {
+   "price": 55100000
+  },
+  "pref": "okinawa",
+  "seq": 514853,
+  "type": "land"
+ }
+]
