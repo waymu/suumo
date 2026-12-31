@@ -1,0 +1,344 @@
+[
+ {
+  "area_code": "27207",
+  "id": "22534435",
+  "kind": "new",
+  "payload": {
+   "price": 65000000
+  },
+  "pref": "osaka",
+  "seq": 320202,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27210",
+  "id": "21349396",
+  "kind": "relisted",
+  "payload": {
+   "price": null
+  },
+  "pref": "osaka",
+  "seq": 320203,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27210",
+  "id": "21349396",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 67900000,
+   "price": null
+  },
+  "pref": "osaka",
+  "seq": 320204,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27210",
+  "id": "22534428",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "osaka",
+  "seq": 320205,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27210",
+  "id": "22534547",
+  "kind": "new",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "osaka",
+  "seq": 320206,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27210",
+  "id": "22534468",
+  "kind": "new",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "osaka",
+  "seq": 320207,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27212",
+  "id": "22534413",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "osaka",
+  "seq": 320208,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27212",
+  "id": "22534486",
+  "kind": "new",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "osaka",
+  "seq": 320209,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27212",
+  "id": "22534420",
+  "kind": "new",
+  "payload": {
+   "price": 44900000
+  },
+  "pref": "osaka",
+  "seq": 320210,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27215",
+  "id": "22534489",
+  "kind": "new",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "osaka",
+  "seq": 320211,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27221",
+  "id": "22534479",
+  "kind": "new",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "osaka",
+  "seq": 320212,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27222",
+  "id": "22534543",
+  "kind": "new",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "osaka",
+  "seq": 320213,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27222",
+  "id": "22534431",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "osaka",
+  "seq": 320214,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27222",
+  "id": "22534398",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "osaka",
+  "seq": 320215,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27222",
+  "id": "22534416",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "osaka",
+  "seq": 320216,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27226",
+  "id": "22534439",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "osaka",
+  "seq": 320217,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27226",
+  "id": "22534484",
+  "kind": "new",
+  "payload": {
+   "price": 24300000
+  },
+  "pref": "osaka",
+  "seq": 320218,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27226",
+  "id": "22534394",
+  "kind": "new",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "osaka",
+  "seq": 320219,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27226",
+  "id": "22534371",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "osaka",
+  "seq": 320220,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27230",
+  "id": "21770416",
+  "kind": "new",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "osaka",
+  "seq": 320221,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27231",
+  "id": "22534408",
+  "kind": "new",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "osaka",
+  "seq": 320222,
+  "type": "new_house"
+ },
+ {
+  "area_code": "27214",
+  "id": "22534442",
+  "kind": "new",
+  "payload": {
+   "price": 25000000
+  },
+  "pref": "osaka",
+  "seq": 320223,
+  "type": "used_house"
+ },
+ {
+  "area_code": "27216",
+  "id": "22534421",
+  "kind": "new",
+  "payload": {
+   "price": 4800000
+  },
+  "pref": "osaka",
+  "seq": 320224,
+  "type": "used_house"
+ },
+ {
+  "area_code": "27227",
+  "id": "22534644",
+  "kind": "new",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "osaka",
+  "seq": 320225,
+  "type": "used_house"
+ },
+ {
+  "area_code": "27227",
+  "id": "22534657",
+  "kind": "new",
+  "payload": {
+   "price": 17300000
+  },
+  "pref": "osaka",
+  "seq": 320226,
+  "type": "used_house"
+ },
+ {
+  "area_code": "27227",
+  "id": "22178174",
+  "kind": "new",
+  "payload": {
+   "price": 20800000
+  },
+  "pref": "osaka",
+  "seq": 320227,
+  "type": "used_house"
+ },
+ {
+  "area_code": "27207",
+  "id": "22534437",
+  "kind": "new",
+  "payload": {
+   "price": 17000000
+  },
+  "pref": "osaka",
+  "seq": 320228,
+  "type": "land"
+ },
+ {
+  "area_code": "27207",
+  "id": "22534440",
+  "kind": "new",
+  "payload": {
+   "price": 72800000
+  },
+  "pref": "osaka",
+  "seq": 320229,
+  "type": "land"
+ },
+ {
+  "area_code": "27211",
+  "id": "22534436",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "osaka",
+  "seq": 320230,
+  "type": "land"
+ },
+ {
+  "area_code": "27212",
+  "id": "22534433",
+  "kind": "new",
+  "payload": {
+   "price": 3980000
+  },
+  "pref": "osaka",
+  "seq": 320231,
+  "type": "land"
+ },
+ {
+  "area_code": "27216",
+  "id": "22534403",
+  "kind": "new",
+  "payload": {
+   "price": 5500000
+  },
+  "pref": "osaka",
+  "seq": 320232,
+  "type": "land"
+ }
+]
