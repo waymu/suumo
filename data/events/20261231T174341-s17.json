@@ -1,0 +1,25 @@
+[
+ {
+  "area_code": "28217",
+  "id": "21769589",
+  "kind": "relisted",
+  "payload": {
+   "price": 49800000
+  },
+  "pref": "hyogo",
+  "seq": 613130,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28214",
+  "id": "21073619",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 44800000,
+   "price": 43800000
+  },
+  "pref": "hyogo",
+  "seq": 613131,
+  "type": "land"
+ }
+]

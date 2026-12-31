@@ -1,0 +1,70 @@
+[
+ {
+  "area_code": "10201",
+  "id": "22128313",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25900000,
+   "price": 24900000
+  },
+  "pref": "gumma",
+  "seq": 515773,
+  "type": "used_house"
+ },
+ {
+  "area_code": "10203",
+  "id": "78693385",
+  "kind": "relisted",
+  "payload": {
+   "price": 7500000
+  },
+  "pref": "gumma",
+  "seq": 515774,
+  "type": "land"
+ },
+ {
+  "area_code": "10520",
+  "id": "21534949",
+  "kind": "relisted",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "gumma",
+  "seq": 515775,
+  "type": "land"
+ },
+ {
+  "area_code": "20201",
+  "id": "21878839",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20990000,
+   "price": 19990000
+  },
+  "pref": "nagano",
+  "seq": 515776,
+  "type": "used_house"
+ },
+ {
+  "area_code": "31203",
+  "id": "22534777",
+  "kind": "new",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "tottori",
+  "seq": 515777,
+  "type": "used_house"
+ },
+ {
+  "area_code": "35201",
+  "id": "22534392",
+  "kind": "new",
+  "payload": {
+   "price": 20980000
+  },
+  "pref": "yamaguchi",
+  "seq": 515778,
+  "type": "used_house"
+ }
+]

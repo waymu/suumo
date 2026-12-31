@@ -1,0 +1,448 @@
+[
+ {
+  "area_code": "13105",
+  "id": "22483734",
+  "kind": "new",
+  "payload": {
+   "price": 69800000
+  },
+  "pref": "tokyo",
+  "seq": 330061,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13105",
+  "id": "22422616",
+  "kind": "new",
+  "payload": {
+   "price": 73800000
+  },
+  "pref": "tokyo",
+  "seq": 330062,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13113",
+  "id": "21763415",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 498000000,
+   "price": 488000000
+  },
+  "pref": "tokyo",
+  "seq": 330063,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13109",
+  "id": "22362194",
+  "kind": "relisted",
+  "payload": {
+   "price": 188000000
+  },
+  "pref": "tokyo",
+  "seq": 330064,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13112",
+  "id": "22534341",
+  "kind": "new",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "tokyo",
+  "seq": 330065,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13112",
+  "id": "22439622",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 48990000,
+   "price": 44990000
+  },
+  "pref": "tokyo",
+  "seq": 330066,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13112",
+  "id": "21225238",
+  "kind": "relisted",
+  "payload": {
+   "price": 54800000
+  },
+  "pref": "tokyo",
+  "seq": 330067,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13115",
+  "id": "22391874",
+  "kind": "new",
+  "payload": {
+   "price": 72990000
+  },
+  "pref": "tokyo",
+  "seq": 330068,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13201",
+  "id": "22113747",
+  "kind": "new",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "tokyo",
+  "seq": 330069,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13201",
+  "id": "20650936",
+  "kind": "relisted",
+  "payload": {
+   "price": 30480000
+  },
+  "pref": "tokyo",
+  "seq": 330070,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13202",
+  "id": "22351499",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 44800000,
+   "price": 42980000
+  },
+  "pref": "tokyo",
+  "seq": 330071,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13204",
+  "id": "22302954",
+  "kind": "relisted",
+  "payload": {
+   "price": 57800000
+  },
+  "pref": "tokyo",
+  "seq": 330072,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13206",
+  "id": "21546808",
+  "kind": "new",
+  "payload": {
+   "price": 51990000
+  },
+  "pref": "tokyo",
+  "seq": 330073,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13206",
+  "id": "21321984",
+  "kind": "new",
+  "payload": {
+   "price": 52800000
+  },
+  "pref": "tokyo",
+  "seq": 330074,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13206",
+  "id": "20880338",
+  "kind": "new",
+  "payload": {
+   "price": 39990000
+  },
+  "pref": "tokyo",
+  "seq": 330075,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13206",
+  "id": "22534588",
+  "kind": "new",
+  "payload": {
+   "price": 46990000
+  },
+  "pref": "tokyo",
+  "seq": 330076,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13207",
+  "id": "21103650",
+  "kind": "relisted",
+  "payload": {
+   "price": 21000000
+  },
+  "pref": "tokyo",
+  "seq": 330077,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13207",
+  "id": "21103650",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22990000,
+   "price": 21000000
+  },
+  "pref": "tokyo",
+  "seq": 330078,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13208",
+  "id": "22512913",
+  "kind": "new",
+  "payload": {
+   "price": 35980000
+  },
+  "pref": "tokyo",
+  "seq": 330079,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13208",
+  "id": "21528355",
+  "kind": "new",
+  "payload": {
+   "price": 42500000
+  },
+  "pref": "tokyo",
+  "seq": 330080,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13209",
+  "id": "79227067",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 42800000,
+   "price": 39800000
+  },
+  "pref": "tokyo",
+  "seq": 330081,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13209",
+  "id": "21303670",
+  "kind": "new",
+  "payload": {
+   "price": 45800000
+  },
+  "pref": "tokyo",
+  "seq": 330082,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13210",
+  "id": "22370866",
+  "kind": "relisted",
+  "payload": {
+   "price": 81800000
+  },
+  "pref": "tokyo",
+  "seq": 330083,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13210",
+  "id": "22534625",
+  "kind": "new",
+  "payload": {
+   "price": 48800000
+  },
+  "pref": "tokyo",
+  "seq": 330084,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13219",
+  "id": "22511978",
+  "kind": "new",
+  "payload": {
+   "price": 54800000
+  },
+  "pref": "tokyo",
+  "seq": 330085,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13224",
+  "id": "22036789",
+  "kind": "relisted",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "tokyo",
+  "seq": 330086,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13229",
+  "id": "22534674",
+  "kind": "new",
+  "payload": {
+   "price": 47980000
+  },
+  "pref": "tokyo",
+  "seq": 330087,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13229",
+  "id": "21838831",
+  "kind": "new",
+  "payload": {
+   "price": 41600000
+  },
+  "pref": "tokyo",
+  "seq": 330088,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13111",
+  "id": "22534540",
+  "kind": "new",
+  "payload": {
+   "price": 49800000
+  },
+  "pref": "tokyo",
+  "seq": 330089,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13111",
+  "id": "22534546",
+  "kind": "new",
+  "payload": {
+   "price": 79900000
+  },
+  "pref": "tokyo",
+  "seq": 330090,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13205",
+  "id": "20932208",
+  "kind": "relisted",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "tokyo",
+  "seq": 330091,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13215",
+  "id": "21909418",
+  "kind": "new",
+  "payload": {
+   "price": 69800000
+  },
+  "pref": "tokyo",
+  "seq": 330092,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13118",
+  "id": "22531789",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 50000000,
+   "price": 49990000
+  },
+  "pref": "tokyo",
+  "seq": 330093,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13111",
+  "id": "22534542",
+  "kind": "new",
+  "payload": {
+   "price": 65800000
+  },
+  "pref": "tokyo",
+  "seq": 330094,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13111",
+  "id": "22534539",
+  "kind": "new",
+  "payload": {
+   "price": 66990000
+  },
+  "pref": "tokyo",
+  "seq": 330095,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13220",
+  "id": "21726796",
+  "kind": "new",
+  "payload": {
+   "price": 54800000
+  },
+  "pref": "tokyo",
+  "seq": 330096,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13115",
+  "id": "22287605",
+  "kind": "relisted",
+  "payload": {
+   "price": 158000000
+  },
+  "pref": "tokyo",
+  "seq": 330097,
+  "type": "land"
+ },
+ {
+  "area_code": "13120",
+  "id": "22534407",
+  "kind": "new",
+  "payload": {
+   "price": 76300000
+  },
+  "pref": "tokyo",
+  "seq": 330098,
+  "type": "land"
+ },
+ {
+  "area_code": "13117",
+  "id": "22534410",
+  "kind": "new",
+  "payload": {
+   "price": 55900000
+  },
+  "pref": "tokyo",
+  "seq": 330099,
+  "type": "land"
+ },
+ {
+  "area_code": "13211",
+  "id": "22160126",
+  "kind": "relisted",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "tokyo",
+  "seq": 330100,
+  "type": "land"
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "area_code": "14103",
+  "id": "22498483",
+  "kind": "new",
+  "payload": {
+   "price": 66800000
+  },
+  "pref": "kanagawa",
+  "seq": 420999,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14117",
+  "id": "22534606",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "kanagawa",
+  "seq": 421000,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14133",
+  "id": "22528389",
+  "kind": "new",
+  "payload": {
+   "price": 84990000
+  },
+  "pref": "kanagawa",
+  "seq": 421001,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14133",
+  "id": "21187318",
+  "kind": "new",
+  "payload": {
+   "price": 46800000
+  },
+  "pref": "kanagawa",
+  "seq": 421002,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14136",
+  "id": "22501482",
+  "kind": "new",
+  "payload": {
+   "price": 32990000
+  },
+  "pref": "kanagawa",
+  "seq": 421003,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14136",
+  "id": "22226404",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "kanagawa",
+  "seq": 421004,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14137",
+  "id": "22511527",
+  "kind": "new",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "kanagawa",
+  "seq": 421005,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14152",
+  "id": "21263059",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "kanagawa",
+  "seq": 421006,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14205",
+  "id": "22534675",
+  "kind": "new",
+  "payload": {
+   "price": 59800000
+  },
+  "pref": "kanagawa",
+  "seq": 421007,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14213",
+  "id": "21638768",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34980000,
+   "price": 34480000
+  },
+  "pref": "kanagawa",
+  "seq": 421008,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "14101",
+  "id": "22452810",
+  "kind": "new",
+  "payload": {
+   "price": 42800000
+  },
+  "pref": "kanagawa",
+  "seq": 421009,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14101",
+  "id": "22534587",
+  "kind": "new",
+  "payload": {
+   "price": 64800000
+  },
+  "pref": "kanagawa",
+  "seq": 421010,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14133",
+  "id": "22496850",
+  "kind": "new",
+  "payload": {
+   "price": 87980000
+  },
+  "pref": "kanagawa",
+  "seq": 421011,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14205",
+  "id": "21875073",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 75800000,
+   "price": 74800000
+  },
+  "pref": "kanagawa",
+  "seq": 421012,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14212",
+  "id": "21638881",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34800000,
+   "price": 33800000
+  },
+  "pref": "kanagawa",
+  "seq": 421013,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14320",
+  "id": "22531330",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "kanagawa",
+  "seq": 421014,
+  "type": "new_house"
+ },
+ {
+  "area_code": "14211",
+  "id": "22174460",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 18800000
+  },
+  "pref": "kanagawa",
+  "seq": 421015,
+  "type": "land"
+ }
+]
