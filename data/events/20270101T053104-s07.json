@@ -1,0 +1,290 @@
+[
+ {
+  "area_code": "10202",
+  "id": "21178250",
+  "kind": "removed",
+  "payload": {
+   "price": 32980000
+  },
+  "pref": "gumma",
+  "seq": 515779,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10204",
+  "id": "22535456",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "gumma",
+  "seq": 515780,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10205",
+  "id": "22535468",
+  "kind": "new",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "gumma",
+  "seq": 515781,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10209",
+  "id": "22535472",
+  "kind": "new",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "gumma",
+  "seq": 515782,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10201",
+  "id": "22146706",
+  "kind": "removed",
+  "payload": {
+   "price": 14000000
+  },
+  "pref": "gumma",
+  "seq": 515783,
+  "type": "used_house"
+ },
+ {
+  "area_code": "10204",
+  "id": "22535484",
+  "kind": "new",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "gumma",
+  "seq": 515784,
+  "type": "used_house"
+ },
+ {
+  "area_code": "10203",
+  "id": "76330191",
+  "kind": "removed",
+  "payload": {
+   "price": 6900000
+  },
+  "pref": "gumma",
+  "seq": 515785,
+  "type": "land"
+ },
+ {
+  "area_code": "10205",
+  "id": "21276650",
+  "kind": "removed",
+  "payload": {
+   "price": 18730000
+  },
+  "pref": "gumma",
+  "seq": 515786,
+  "type": "land"
+ },
+ {
+  "area_code": "10207",
+  "id": "21887365",
+  "kind": "removed",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "gumma",
+  "seq": 515787,
+  "type": "land"
+ },
+ {
+  "area_code": "20207",
+  "id": "78226767",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 40800000,
+   "price": 39900000
+  },
+  "pref": "nagano",
+  "seq": 515788,
+  "type": "new_house"
+ },
+ {
+  "area_code": "20201",
+  "id": "22126831",
+  "kind": "removed",
+  "payload": {
+   "price": 23500000
+  },
+  "pref": "nagano",
+  "seq": 515789,
+  "type": "used_house"
+ },
+ {
+  "area_code": "20202",
+  "id": "21955263",
+  "kind": "relisted",
+  "payload": {
+   "price": 23990000
+  },
+  "pref": "nagano",
+  "seq": 515790,
+  "type": "used_house"
+ },
+ {
+  "area_code": "20202",
+  "id": "21955263",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 23490000,
+   "price": 23990000
+  },
+  "pref": "nagano",
+  "seq": 515791,
+  "type": "used_house"
+ },
+ {
+  "area_code": "20220",
+  "id": "21610418",
+  "kind": "removed",
+  "payload": {
+   "price": 15400000
+  },
+  "pref": "nagano",
+  "seq": 515792,
+  "type": "land"
+ },
+ {
+  "area_code": "20440",
+  "id": "76331831",
+  "kind": "removed",
+  "payload": {
+   "price": 4800000
+  },
+  "pref": "nagano",
+  "seq": 515793,
+  "type": "land"
+ },
+ {
+  "area_code": "31201",
+  "id": "21708226",
+  "kind": "removed",
+  "payload": {
+   "price": 24780000
+  },
+  "pref": "tottori",
+  "seq": 515794,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31201",
+  "id": "21708310",
+  "kind": "removed",
+  "payload": {
+   "price": 25780000
+  },
+  "pref": "tottori",
+  "seq": 515795,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31201",
+  "id": "21029333",
+  "kind": "removed",
+  "payload": {
+   "price": 27780000
+  },
+  "pref": "tottori",
+  "seq": 515796,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31202",
+  "id": "20032846",
+  "kind": "relisted",
+  "payload": {
+   "price": 45000000
+  },
+  "pref": "tottori",
+  "seq": 515797,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31202",
+  "id": "22117951",
+  "kind": "relisted",
+  "payload": {
+   "price": 49800000
+  },
+  "pref": "tottori",
+  "seq": 515798,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31202",
+  "id": "21078378",
+  "kind": "relisted",
+  "payload": {
+   "price": 10852000
+  },
+  "pref": "tottori",
+  "seq": 515799,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31203",
+  "id": "22035758",
+  "kind": "removed",
+  "payload": {
+   "price": 21780000
+  },
+  "pref": "tottori",
+  "seq": 515800,
+  "type": "new_house"
+ },
+ {
+  "area_code": "31201",
+  "id": "22535356",
+  "kind": "new",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "tottori",
+  "seq": 515801,
+  "type": "land"
+ },
+ {
+  "area_code": "31202",
+  "id": "21078378",
+  "kind": "relisted",
+  "payload": {
+   "price": 10852000
+  },
+  "pref": "tottori",
+  "seq": 515802,
+  "type": "land"
+ },
+ {
+  "area_code": "35215",
+  "id": "22143953",
+  "kind": "relisted",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "yamaguchi",
+  "seq": 515803,
+  "type": "new_house"
+ },
+ {
+  "area_code": "35215",
+  "id": "20918554",
+  "kind": "removed",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "yamaguchi",
+  "seq": 515804,
+  "type": "new_house"
+ }
+]

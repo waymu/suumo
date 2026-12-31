@@ -1,0 +1,396 @@
+[
+ {
+  "area_code": "01101",
+  "id": "21771907",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 42900000,
+   "price": 39900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179281,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01101",
+  "id": "22154538",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 46900000,
+   "price": 44900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179282,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01101",
+  "id": "21571173",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179283,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01101",
+  "id": "21255040",
+  "kind": "removed",
+  "payload": {
+   "price": 2100000
+  },
+  "pref": "hokkaido_",
+  "seq": 179284,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01101",
+  "id": "22387106",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179285,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01101",
+  "id": "22387115",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179286,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01102",
+  "id": "21939703",
+  "kind": "removed",
+  "payload": {
+   "price": 37500000
+  },
+  "pref": "hokkaido_",
+  "seq": 179287,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01102",
+  "id": "22387056",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179288,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01103",
+  "id": "21632189",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26900000,
+   "price": 24900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179289,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01103",
+  "id": "22154536",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 28900000,
+   "price": 27900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179290,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01104",
+  "id": "22468859",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179291,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22166265",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20900000,
+   "price": 19900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179292,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "21602564",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31900000,
+   "price": 30900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179293,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "21499244",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33900000,
+   "price": 31900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179294,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22332925",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179295,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22387080",
+  "kind": "removed",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179296,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22387060",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179297,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22387087",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179298,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22387122",
+  "kind": "removed",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179299,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01105",
+  "id": "22417772",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179300,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01107",
+  "id": "22387047",
+  "kind": "removed",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179301,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01108",
+  "id": "21419294",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41900000,
+   "price": 40900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179302,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01110",
+  "id": "21416250",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22900000,
+   "price": 21900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179303,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01110",
+  "id": "21229138",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hokkaido_",
+  "seq": 179304,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "01102",
+  "id": "21516800",
+  "kind": "removed",
+  "payload": {
+   "price": 34990000
+  },
+  "pref": "hokkaido_",
+  "seq": 179305,
+  "type": "new_house"
+ },
+ {
+  "area_code": "01104",
+  "id": "22387288",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179306,
+  "type": "new_house"
+ },
+ {
+  "area_code": "01217",
+  "id": "21568438",
+  "kind": "removed",
+  "payload": {
+   "price": 39900000
+  },
+  "pref": "hokkaido_",
+  "seq": 179307,
+  "type": "new_house"
+ },
+ {
+  "area_code": "01206",
+  "id": "74890857",
+  "kind": "removed",
+  "payload": {
+   "price": 5500000
+  },
+  "pref": "hokkaido_",
+  "seq": 179308,
+  "type": "new_house"
+ },
+ {
+  "area_code": "01225",
+  "id": "22535833",
+  "kind": "new",
+  "payload": {
+   "price": 17480000
+  },
+  "pref": "hokkaido_",
+  "seq": 179309,
+  "type": "used_house"
+ },
+ {
+  "area_code": "01235",
+  "id": "22467955",
+  "kind": "removed",
+  "payload": {
+   "price": 12800000
+  },
+  "pref": "hokkaido_",
+  "seq": 179310,
+  "type": "used_house"
+ },
+ {
+  "area_code": "01106",
+  "id": "22037733",
+  "kind": "removed",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "hokkaido_",
+  "seq": 179311,
+  "type": "land"
+ },
+ {
+  "area_code": "01203",
+  "id": "22535463",
+  "kind": "new",
+  "payload": {
+   "price": 700000
+  },
+  "pref": "hokkaido_",
+  "seq": 179312,
+  "type": "land"
+ },
+ {
+  "area_code": "01235",
+  "id": "21945582",
+  "kind": "removed",
+  "payload": {
+   "price": 4800000
+  },
+  "pref": "hokkaido_",
+  "seq": 179313,
+  "type": "land"
+ },
+ {
+  "area_code": "01505",
+  "id": "22092578",
+  "kind": "removed",
+  "payload": {
+   "price": 300000
+  },
+  "pref": "hokkaido_",
+  "seq": 179314,
+  "type": "land"
+ },
+ {
+  "area_code": "01206",
+  "id": "74890857",
+  "kind": "removed",
+  "payload": {
+   "price": 5500000
+  },
+  "pref": "hokkaido_",
+  "seq": 179315,
+  "type": "land"
+ }
+]
