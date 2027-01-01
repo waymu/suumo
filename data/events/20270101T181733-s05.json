@@ -1,0 +1,90 @@
+[
+ {
+  "area_code": "08203",
+  "id": "22103985",
+  "kind": "new",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "ibaraki",
+  "seq": 683480,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08210",
+  "id": "22490798",
+  "kind": "new",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "ibaraki",
+  "seq": 683481,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08211",
+  "id": "22415512",
+  "kind": "new",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "ibaraki",
+  "seq": 683482,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08540",
+  "id": "22532917",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "ibaraki",
+  "seq": 683483,
+  "type": "land"
+ },
+ {
+  "area_code": "44201",
+  "id": "20230929",
+  "kind": "relisted",
+  "payload": {
+   "price": 34200000
+  },
+  "pref": "oita",
+  "seq": 683484,
+  "type": "new_house"
+ },
+ {
+  "area_code": "44201",
+  "id": "20230928",
+  "kind": "relisted",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "oita",
+  "seq": 683485,
+  "type": "used_house"
+ },
+ {
+  "area_code": "44201",
+  "id": "20242993",
+  "kind": "relisted",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "oita",
+  "seq": 683486,
+  "type": "used_house"
+ },
+ {
+  "area_code": "44213",
+  "id": "20230926",
+  "kind": "relisted",
+  "payload": {
+   "price": 2800000
+  },
+  "pref": "oita",
+  "seq": 683487,
+  "type": "land"
+ }
+]

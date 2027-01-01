@@ -1,0 +1,92 @@
+[
+ {
+  "area_code": "07204",
+  "id": "22536001",
+  "kind": "new",
+  "payload": {
+   "price": 17800000
+  },
+  "pref": "fukushima",
+  "seq": 577222,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22535999",
+  "kind": "new",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "fukushima",
+  "seq": 577223,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22535998",
+  "kind": "new",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "fukushima",
+  "seq": 577224,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22535993",
+  "kind": "new",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "fukushima",
+  "seq": 577225,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22427650",
+  "kind": "relisted",
+  "payload": {
+   "price": 17800000
+  },
+  "pref": "fukushima",
+  "seq": 577226,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22427650",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18800000,
+   "price": 17800000
+  },
+  "pref": "fukushima",
+  "seq": 577227,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07204",
+  "id": "22427649",
+  "kind": "relisted",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "fukushima",
+  "seq": 577228,
+  "type": "new_house"
+ },
+ {
+  "area_code": "16201",
+  "id": "74835081",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 65500000,
+   "price": 55880000
+  },
+  "pref": "toyama",
+  "seq": 577229,
+  "type": "new_house"
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "area_code": "23109",
+  "id": "22446138",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 28300000
+  },
+  "pref": "aichi",
+  "seq": 435051,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23109",
+  "id": "21807083",
+  "kind": "relisted",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "aichi",
+  "seq": 435052,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "23116",
+  "id": "22535907",
+  "kind": "new",
+  "payload": {
+   "price": 47990000
+  },
+  "pref": "aichi",
+  "seq": 435053,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23202",
+  "id": "22535980",
+  "kind": "new",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "aichi",
+  "seq": 435054,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23202",
+  "id": "22535903",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "aichi",
+  "seq": 435055,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23440",
+  "id": "22252540",
+  "kind": "new",
+  "payload": {
+   "price": 33990000
+  },
+  "pref": "aichi",
+  "seq": 435056,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23440",
+  "id": "22288407",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "aichi",
+  "seq": 435057,
+  "type": "new_house"
+ },
+ {
+  "area_code": "23113",
+  "id": "22271918",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49500000,
+   "price": 46800000
+  },
+  "pref": "aichi",
+  "seq": 435058,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23211",
+  "id": "74658809",
+  "kind": "relisted",
+  "payload": {
+   "price": 19890000
+  },
+  "pref": "aichi",
+  "seq": 435059,
+  "type": "used_house"
+ },
+ {
+  "area_code": "23214",
+  "id": "73576577",
+  "kind": "new",
+  "payload": {
+   "price": 11000000
+  },
+  "pref": "aichi",
+  "seq": 435060,
+  "type": "land"
+ },
+ {
+  "area_code": "23216",
+  "id": "72023754",
+  "kind": "relisted",
+  "payload": {
+   "price": 2490000
+  },
+  "pref": "aichi",
+  "seq": 435061,
+  "type": "land"
+ }
+]

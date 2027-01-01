@@ -1,0 +1,85 @@
+[
+ {
+  "area_code": "10202",
+  "id": "77718197",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 63000000,
+   "price": 59800000
+  },
+  "pref": "gumma",
+  "seq": 515805,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10202",
+  "id": "74809225",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 14000000,
+   "price": 13800000
+  },
+  "pref": "gumma",
+  "seq": 515806,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10204",
+  "id": "77427814",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12800000,
+   "price": 12000000
+  },
+  "pref": "gumma",
+  "seq": 515807,
+  "type": "new_house"
+ },
+ {
+  "area_code": "10202",
+  "id": "74809225",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 14000000,
+   "price": 13800000
+  },
+  "pref": "gumma",
+  "seq": 515808,
+  "type": "land"
+ },
+ {
+  "area_code": "10203",
+  "id": "98371097",
+  "kind": "relisted",
+  "payload": {
+   "price": 1800000
+  },
+  "pref": "gumma",
+  "seq": 515809,
+  "type": "land"
+ },
+ {
+  "area_code": "10204",
+  "id": "77427814",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12800000,
+   "price": 12000000
+  },
+  "pref": "gumma",
+  "seq": 515810,
+  "type": "land"
+ },
+ {
+  "area_code": "35206",
+  "id": "21716674",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33600000,
+   "price": 33300000
+  },
+  "pref": "yamaguchi",
+  "seq": 515811,
+  "type": "new_house"
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "area_code": "13104",
+  "id": "21715809",
+  "kind": "new",
+  "payload": {
+   "price": 250000000
+  },
+  "pref": "tokyo",
+  "seq": 330286,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13106",
+  "id": "21000694",
+  "kind": "relisted",
+  "payload": {
+   "price": 51500000
+  },
+  "pref": "tokyo",
+  "seq": 330287,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13111",
+  "id": "22125008",
+  "kind": "relisted",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "tokyo",
+  "seq": 330288,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13112",
+  "id": "22523374",
+  "kind": "relisted",
+  "payload": {
+   "price": 51800000
+  },
+  "pref": "tokyo",
+  "seq": 330289,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13120",
+  "id": "21474208",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 43880000,
+   "price": 42800000
+  },
+  "pref": "tokyo",
+  "seq": 330290,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13120",
+  "id": "22270149",
+  "kind": "new",
+  "payload": {
+   "price": 44900000
+  },
+  "pref": "tokyo",
+  "seq": 330291,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13117",
+  "id": "21369804",
+  "kind": "relisted",
+  "payload": {
+   "price": 64900000
+  },
+  "pref": "tokyo",
+  "seq": 330292,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13117",
+  "id": "21369804",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 69800000,
+   "price": 64900000
+  },
+  "pref": "tokyo",
+  "seq": 330293,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "13111",
+  "id": "22528687",
+  "kind": "new",
+  "payload": {
+   "price": 84800000
+  },
+  "pref": "tokyo",
+  "seq": 330294,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13112",
+  "id": "20990967",
+  "kind": "relisted",
+  "payload": {
+   "price": 189900000
+  },
+  "pref": "tokyo",
+  "seq": 330295,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13115",
+  "id": "22536107",
+  "kind": "new",
+  "payload": {
+   "price": 79800000
+  },
+  "pref": "tokyo",
+  "seq": 330296,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13117",
+  "id": "22093907",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 77800000,
+   "price": 79800000
+  },
+  "pref": "tokyo",
+  "seq": 330297,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13209",
+  "id": "22340136",
+  "kind": "relisted",
+  "payload": {
+   "price": 53900000
+  },
+  "pref": "tokyo",
+  "seq": 330298,
+  "type": "new_house"
+ },
+ {
+  "area_code": "13112",
+  "id": "21919584",
+  "kind": "new",
+  "payload": {
+   "price": 138000000
+  },
+  "pref": "tokyo",
+  "seq": 330299,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13112",
+  "id": "22511440",
+  "kind": "new",
+  "payload": {
+   "price": 158000000
+  },
+  "pref": "tokyo",
+  "seq": 330300,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13229",
+  "id": "22233788",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 69900000,
+   "price": 67900000
+  },
+  "pref": "tokyo",
+  "seq": 330301,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13229",
+  "id": "22228521",
+  "kind": "new",
+  "payload": {
+   "price": 59990000
+  },
+  "pref": "tokyo",
+  "seq": 330302,
+  "type": "used_house"
+ },
+ {
+  "area_code": "13104",
+  "id": "21608258",
+  "kind": "new",
+  "payload": {
+   "price": 128000000
+  },
+  "pref": "tokyo",
+  "seq": 330303,
+  "type": "land"
+ },
+ {
+  "area_code": "13105",
+  "id": "22535854",
+  "kind": "new",
+  "payload": {
+   "price": 59800000
+  },
+  "pref": "tokyo",
+  "seq": 330304,
+  "type": "land"
+ },
+ {
+  "area_code": "13120",
+  "id": "22353896",
+  "kind": "new",
+  "payload": {
+   "price": 59900000
+  },
+  "pref": "tokyo",
+  "seq": 330305,
+  "type": "land"
+ },
+ {
+  "area_code": "13117",
+  "id": "22535852",
+  "kind": "new",
+  "payload": {
+   "price": 59800000
+  },
+  "pref": "tokyo",
+  "seq": 330306,
+  "type": "land"
+ },
+ {
+  "area_code": "13209",
+  "id": "21015173",
+  "kind": "relisted",
+  "payload": {
+   "price": 64800000
+  },
+  "pref": "tokyo",
+  "seq": 330307,
+  "type": "land"
+ }
+]

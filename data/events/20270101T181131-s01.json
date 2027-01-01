@@ -1,0 +1,58 @@
+[
+ {
+  "area_code": "34202",
+  "id": "21645684",
+  "kind": "relisted",
+  "payload": {
+   "price": 5800000
+  },
+  "pref": "hiroshima",
+  "seq": 690098,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "79148187",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 9900000,
+   "price": 9000000
+  },
+  "pref": "hiroshima",
+  "seq": 690099,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "22536172",
+  "kind": "new",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 690100,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "22536005",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 690101,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "21542552",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "nagasaki",
+  "seq": 690102,
+  "type": "used_condo"
+ }
+]

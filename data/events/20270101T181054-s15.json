@@ -1,0 +1,35 @@
+[
+ {
+  "area_code": "26104",
+  "id": "22536092",
+  "kind": "new",
+  "payload": {
+   "price": 48980000
+  },
+  "pref": "kyoto",
+  "seq": 588710,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26208",
+  "id": "21086248",
+  "kind": "relisted",
+  "payload": {
+   "price": 28500000
+  },
+  "pref": "kyoto",
+  "seq": 588711,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26400",
+  "id": "22536002",
+  "kind": "new",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "kyoto",
+  "seq": 588712,
+  "type": "used_house"
+ }
+]

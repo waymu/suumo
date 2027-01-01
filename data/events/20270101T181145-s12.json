@@ -1,0 +1,48 @@
+[
+ {
+  "area_code": "19213",
+  "id": "20868390",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 10800000,
+   "price": 9800000
+  },
+  "pref": "yamanashi",
+  "seq": 473552,
+  "type": "used_house"
+ },
+ {
+  "area_code": "19213",
+  "id": "21545078",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25000000,
+   "price": 22000000
+  },
+  "pref": "yamanashi",
+  "seq": 473553,
+  "type": "used_house"
+ },
+ {
+  "area_code": "22138",
+  "id": "22536003",
+  "kind": "new",
+  "payload": {
+   "price": 35990000
+  },
+  "pref": "shizuoka",
+  "seq": 473554,
+  "type": "new_house"
+ },
+ {
+  "area_code": "22139",
+  "id": "78377605",
+  "kind": "new",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "shizuoka",
+  "seq": 473555,
+  "type": "used_house"
+ }
+]

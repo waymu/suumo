@@ -1,0 +1,46 @@
+[
+ {
+  "area_code": "29204",
+  "id": "22536112",
+  "kind": "new",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "nara",
+  "seq": 515032,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "78848464",
+  "kind": "relisted",
+  "payload": {
+   "price": 2000000
+  },
+  "pref": "nara",
+  "seq": 515033,
+  "type": "land"
+ },
+ {
+  "area_code": "47211",
+  "id": "22530873",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "okinawa",
+  "seq": 515034,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22530712",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "okinawa",
+  "seq": 515035,
+  "type": "new_house"
+ }
+]
