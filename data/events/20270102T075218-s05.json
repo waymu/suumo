@@ -1,0 +1,101 @@
+[
+ {
+  "area_code": "08204",
+  "id": "21668708",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "ibaraki",
+  "seq": 683488,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08214",
+  "id": "21655920",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "ibaraki",
+  "seq": 683489,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08220",
+  "id": "22368342",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "ibaraki",
+  "seq": 683490,
+  "type": "new_house"
+ },
+ {
+  "area_code": "08205",
+  "id": "21982239",
+  "kind": "removed",
+  "payload": {
+   "price": 1190000
+  },
+  "pref": "ibaraki",
+  "seq": 683491,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08210",
+  "id": "21472133",
+  "kind": "removed",
+  "payload": {
+   "price": 11980000
+  },
+  "pref": "ibaraki",
+  "seq": 683492,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08215",
+  "id": "21724659",
+  "kind": "removed",
+  "payload": {
+   "price": 4500000
+  },
+  "pref": "ibaraki",
+  "seq": 683493,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08222",
+  "id": "22536267",
+  "kind": "new",
+  "payload": {
+   "price": 6600000
+  },
+  "pref": "ibaraki",
+  "seq": 683494,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08440",
+  "id": "22536592",
+  "kind": "new",
+  "payload": {
+   "price": 48800000
+  },
+  "pref": "ibaraki",
+  "seq": 683495,
+  "type": "used_house"
+ },
+ {
+  "area_code": "08236",
+  "id": "77884167",
+  "kind": "removed",
+  "payload": {
+   "price": 400000
+  },
+  "pref": "ibaraki",
+  "seq": 683496,
+  "type": "land"
+ }
+]

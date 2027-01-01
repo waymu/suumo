@@ -1,0 +1,79 @@
+[
+ {
+  "area_code": "21214",
+  "id": "22227609",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "gifu",
+  "seq": 637208,
+  "type": "new_house"
+ },
+ {
+  "area_code": "21201",
+  "id": "78759944",
+  "kind": "relisted",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "gifu",
+  "seq": 637209,
+  "type": "used_house"
+ },
+ {
+  "area_code": "45201",
+  "id": "22021871",
+  "kind": "removed",
+  "payload": {
+   "price": 50000000
+  },
+  "pref": "miyazaki",
+  "seq": 637210,
+  "type": "used_house"
+ },
+ {
+  "area_code": "45201",
+  "id": "22057324",
+  "kind": "removed",
+  "payload": {
+   "price": 19300000
+  },
+  "pref": "miyazaki",
+  "seq": 637211,
+  "type": "land"
+ },
+ {
+  "area_code": "46201",
+  "id": "22536976",
+  "kind": "new",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "kagoshima",
+  "seq": 637212,
+  "type": "land"
+ },
+ {
+  "area_code": "46215",
+  "id": "78956235",
+  "kind": "removed",
+  "payload": {
+   "price": 6660000
+  },
+  "pref": "kagoshima",
+  "seq": 637213,
+  "type": "land"
+ },
+ {
+  "area_code": "46218",
+  "id": "96641439",
+  "kind": "removed",
+  "payload": {
+   "price": 2700000
+  },
+  "pref": "kagoshima",
+  "seq": 637214,
+  "type": "land"
+ }
+]

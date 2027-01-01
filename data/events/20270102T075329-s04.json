@@ -1,0 +1,68 @@
+[
+ {
+  "area_code": "05201",
+  "id": "20032338",
+  "kind": "removed",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "akita",
+  "seq": 577230,
+  "type": "new_house"
+ },
+ {
+  "area_code": "07203",
+  "id": "22415117",
+  "kind": "removed",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "fukushima",
+  "seq": 577231,
+  "type": "new_house"
+ },
+ {
+  "area_code": "43102",
+  "id": "22412670",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "kumamoto",
+  "seq": 577232,
+  "type": "new_house"
+ },
+ {
+  "area_code": "43104",
+  "id": "20869422",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "kumamoto",
+  "seq": 577233,
+  "type": "new_house"
+ },
+ {
+  "area_code": "43105",
+  "id": "21218195",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "kumamoto",
+  "seq": 577234,
+  "type": "new_house"
+ },
+ {
+  "area_code": "43105",
+  "id": "20691613",
+  "kind": "removed",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "kumamoto",
+  "seq": 577235,
+  "type": "land"
+ }
+]

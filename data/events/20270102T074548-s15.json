@@ -1,0 +1,256 @@
+[
+ {
+  "area_code": "24202",
+  "id": "20917674",
+  "kind": "removed",
+  "payload": {
+   "price": 23000000
+  },
+  "pref": "mie",
+  "seq": 588713,
+  "type": "land"
+ },
+ {
+  "area_code": "26105",
+  "id": "21736519",
+  "kind": "removed",
+  "payload": {
+   "price": 33300000
+  },
+  "pref": "kyoto",
+  "seq": 588714,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "26108",
+  "id": "21909862",
+  "kind": "removed",
+  "payload": {
+   "price": 40800000
+  },
+  "pref": "kyoto",
+  "seq": 588715,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26108",
+  "id": "22059520",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "kyoto",
+  "seq": 588716,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26109",
+  "id": "21564065",
+  "kind": "removed",
+  "payload": {
+   "price": 34300000
+  },
+  "pref": "kyoto",
+  "seq": 588717,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26109",
+  "id": "21359241",
+  "kind": "removed",
+  "payload": {
+   "price": 37500000
+  },
+  "pref": "kyoto",
+  "seq": 588718,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26204",
+  "id": "22288723",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "kyoto",
+  "seq": 588719,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26211",
+  "id": "22259289",
+  "kind": "removed",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "kyoto",
+  "seq": 588720,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26211",
+  "id": "22413483",
+  "kind": "removed",
+  "payload": {
+   "price": 25980000
+  },
+  "pref": "kyoto",
+  "seq": 588721,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26211",
+  "id": "22413505",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "kyoto",
+  "seq": 588722,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26214",
+  "id": "22536354",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "kyoto",
+  "seq": 588723,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26214",
+  "id": "22392905",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "kyoto",
+  "seq": 588724,
+  "type": "new_house"
+ },
+ {
+  "area_code": "26101",
+  "id": "22428381",
+  "kind": "removed",
+  "payload": {
+   "price": 118000000
+  },
+  "pref": "kyoto",
+  "seq": 588725,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26102",
+  "id": "77239212",
+  "kind": "removed",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "kyoto",
+  "seq": 588726,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26103",
+  "id": "78158127",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29800000,
+   "price": 27800000
+  },
+  "pref": "kyoto",
+  "seq": 588727,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26104",
+  "id": "22388496",
+  "kind": "removed",
+  "payload": {
+   "price": 48980000
+  },
+  "pref": "kyoto",
+  "seq": 588728,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26206",
+  "id": "22047466",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "kyoto",
+  "seq": 588729,
+  "type": "used_house"
+ },
+ {
+  "area_code": "26104",
+  "id": "22150678",
+  "kind": "removed",
+  "payload": {
+   "price": 64800000
+  },
+  "pref": "kyoto",
+  "seq": 588730,
+  "type": "land"
+ },
+ {
+  "area_code": "26108",
+  "id": "21737497",
+  "kind": "removed",
+  "payload": {
+   "price": 124800000
+  },
+  "pref": "kyoto",
+  "seq": 588731,
+  "type": "land"
+ },
+ {
+  "area_code": "26210",
+  "id": "21864956",
+  "kind": "removed",
+  "payload": {
+   "price": 15800000
+  },
+  "pref": "kyoto",
+  "seq": 588732,
+  "type": "land"
+ },
+ {
+  "area_code": "41202",
+  "id": "21666355",
+  "kind": "removed",
+  "payload": {
+   "price": 7670000
+  },
+  "pref": "saga",
+  "seq": 588733,
+  "type": "new_house"
+ },
+ {
+  "area_code": "41340",
+  "id": "79157620",
+  "kind": "removed",
+  "payload": {
+   "price": 19970000
+  },
+  "pref": "saga",
+  "seq": 588734,
+  "type": "new_house"
+ },
+ {
+  "area_code": "41202",
+  "id": "21666355",
+  "kind": "removed",
+  "payload": {
+   "price": 7670000
+  },
+  "pref": "saga",
+  "seq": 588735,
+  "type": "land"
+ }
+]

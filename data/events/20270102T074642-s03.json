@@ -1,0 +1,311 @@
+[
+ {
+  "area_code": "04101",
+  "id": "22416588",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "miyagi",
+  "seq": 655325,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "04103",
+  "id": "21824725",
+  "kind": "removed",
+  "payload": {
+   "price": 3200000
+  },
+  "pref": "miyagi",
+  "seq": 655326,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "04215",
+  "id": "79235322",
+  "kind": "removed",
+  "payload": {
+   "price": 36000000
+  },
+  "pref": "miyagi",
+  "seq": 655327,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "04103",
+  "id": "21408364",
+  "kind": "new",
+  "payload": {
+   "price": 20500000
+  },
+  "pref": "miyagi",
+  "seq": 655328,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04104",
+  "id": "20138364",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22800000,
+   "price": 20270000
+  },
+  "pref": "miyagi",
+  "seq": 655329,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04104",
+  "id": "21905804",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "miyagi",
+  "seq": 655330,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04215",
+  "id": "21311798",
+  "kind": "removed",
+  "payload": {
+   "price": 34000000
+  },
+  "pref": "miyagi",
+  "seq": 655331,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04320",
+  "id": "20183528",
+  "kind": "removed",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "miyagi",
+  "seq": 655332,
+  "type": "new_house"
+ },
+ {
+  "area_code": "04105",
+  "id": "21045612",
+  "kind": "removed",
+  "payload": {
+   "price": 30000000
+  },
+  "pref": "miyagi",
+  "seq": 655333,
+  "type": "used_house"
+ },
+ {
+  "area_code": "04105",
+  "id": "22193735",
+  "kind": "removed",
+  "payload": {
+   "price": 9500000
+  },
+  "pref": "miyagi",
+  "seq": 655334,
+  "type": "used_house"
+ },
+ {
+  "area_code": "04209",
+  "id": "22334195",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "miyagi",
+  "seq": 655335,
+  "type": "used_house"
+ },
+ {
+  "area_code": "04103",
+  "id": "21408364",
+  "kind": "new",
+  "payload": {
+   "price": 20500000
+  },
+  "pref": "miyagi",
+  "seq": 655336,
+  "type": "land"
+ },
+ {
+  "area_code": "04104",
+  "id": "21905804",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "miyagi",
+  "seq": 655337,
+  "type": "land"
+ },
+ {
+  "area_code": "04104",
+  "id": "21905805",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "miyagi",
+  "seq": 655338,
+  "type": "land"
+ },
+ {
+  "area_code": "04104",
+  "id": "21223218",
+  "kind": "removed",
+  "payload": {
+   "price": 38800000
+  },
+  "pref": "miyagi",
+  "seq": 655339,
+  "type": "land"
+ },
+ {
+  "area_code": "04105",
+  "id": "21847665",
+  "kind": "removed",
+  "payload": {
+   "price": 9500000
+  },
+  "pref": "miyagi",
+  "seq": 655340,
+  "type": "land"
+ },
+ {
+  "area_code": "04202",
+  "id": "21031543",
+  "kind": "removed",
+  "payload": {
+   "price": 10800000
+  },
+  "pref": "miyagi",
+  "seq": 655341,
+  "type": "land"
+ },
+ {
+  "area_code": "04203",
+  "id": "22309969",
+  "kind": "removed",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "miyagi",
+  "seq": 655342,
+  "type": "land"
+ },
+ {
+  "area_code": "04203",
+  "id": "78465514",
+  "kind": "removed",
+  "payload": {
+   "price": 8000000
+  },
+  "pref": "miyagi",
+  "seq": 655343,
+  "type": "land"
+ },
+ {
+  "area_code": "04215",
+  "id": "21645767",
+  "kind": "removed",
+  "payload": {
+   "price": 5800000
+  },
+  "pref": "miyagi",
+  "seq": 655344,
+  "type": "land"
+ },
+ {
+  "area_code": "04320",
+  "id": "20183528",
+  "kind": "removed",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "miyagi",
+  "seq": 655345,
+  "type": "land"
+ },
+ {
+  "area_code": "06201",
+  "id": "22536459",
+  "kind": "new",
+  "payload": {
+   "price": 8300000
+  },
+  "pref": "yamagata",
+  "seq": 655346,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "06201",
+  "id": "21898728",
+  "kind": "removed",
+  "payload": {
+   "price": 31300000
+  },
+  "pref": "yamagata",
+  "seq": 655347,
+  "type": "new_house"
+ },
+ {
+  "area_code": "06201",
+  "id": "22448079",
+  "kind": "removed",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "yamagata",
+  "seq": 655348,
+  "type": "new_house"
+ },
+ {
+  "area_code": "06201",
+  "id": "22447407",
+  "kind": "removed",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "yamagata",
+  "seq": 655349,
+  "type": "new_house"
+ },
+ {
+  "area_code": "06201",
+  "id": "22452213",
+  "kind": "removed",
+  "payload": {
+   "price": 35980000
+  },
+  "pref": "yamagata",
+  "seq": 655350,
+  "type": "new_house"
+ },
+ {
+  "area_code": "06201",
+  "id": "21514898",
+  "kind": "removed",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "yamagata",
+  "seq": 655351,
+  "type": "land"
+ },
+ {
+  "area_code": "36201",
+  "id": "20359981",
+  "kind": "removed",
+  "payload": {
+   "price": 34500000
+  },
+  "pref": "tokushima",
+  "seq": 655352,
+  "type": "new_house"
+ }
+]

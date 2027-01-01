@@ -1,0 +1,279 @@
+[
+ {
+  "area_code": "28101",
+  "id": "22052778",
+  "kind": "removed",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hyogo",
+  "seq": 613180,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "28108",
+  "id": "73959456",
+  "kind": "new",
+  "payload": {
+   "price": 12800000
+  },
+  "pref": "hyogo",
+  "seq": 613181,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "28111",
+  "id": "21830495",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "hyogo",
+  "seq": 613182,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "28210",
+  "id": "22536204",
+  "kind": "new",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "hyogo",
+  "seq": 613183,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "28107",
+  "id": "21918715",
+  "kind": "removed",
+  "payload": {
+   "price": null
+  },
+  "pref": "hyogo",
+  "seq": 613184,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28108",
+  "id": "20276756",
+  "kind": "removed",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "hyogo",
+  "seq": 613185,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28109",
+  "id": "22453714",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hyogo",
+  "seq": 613186,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28201",
+  "id": "20511799",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "hyogo",
+  "seq": 613187,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28202",
+  "id": "79024236",
+  "kind": "relisted",
+  "payload": {
+   "price": 39700000
+  },
+  "pref": "hyogo",
+  "seq": 613188,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28202",
+  "id": "22342989",
+  "kind": "relisted",
+  "payload": {
+   "price": 69800000
+  },
+  "pref": "hyogo",
+  "seq": 613189,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28210",
+  "id": "22186556",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 26800000
+  },
+  "pref": "hyogo",
+  "seq": 613190,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28217",
+  "id": "20442832",
+  "kind": "removed",
+  "payload": {
+   "price": 25000000
+  },
+  "pref": "hyogo",
+  "seq": 613191,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28217",
+  "id": "22480792",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hyogo",
+  "seq": 613192,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28224",
+  "id": "22069541",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hyogo",
+  "seq": 613193,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28460",
+  "id": "70861765",
+  "kind": "removed",
+  "payload": {
+   "price": 9400000
+  },
+  "pref": "hyogo",
+  "seq": 613194,
+  "type": "new_house"
+ },
+ {
+  "area_code": "28108",
+  "id": "21564828",
+  "kind": "removed",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "hyogo",
+  "seq": 613195,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28202",
+  "id": "21732019",
+  "kind": "relisted",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "hyogo",
+  "seq": 613196,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28202",
+  "id": "21964092",
+  "kind": "relisted",
+  "payload": {
+   "price": 40800000
+  },
+  "pref": "hyogo",
+  "seq": 613197,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28202",
+  "id": "22536651",
+  "kind": "new",
+  "payload": {
+   "price": 46800000
+  },
+  "pref": "hyogo",
+  "seq": 613198,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28204",
+  "id": "21354871",
+  "kind": "removed",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hyogo",
+  "seq": 613199,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28214",
+  "id": "22070957",
+  "kind": "removed",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hyogo",
+  "seq": 613200,
+  "type": "used_house"
+ },
+ {
+  "area_code": "28107",
+  "id": "21918715",
+  "kind": "removed",
+  "payload": {
+   "price": null
+  },
+  "pref": "hyogo",
+  "seq": 613201,
+  "type": "land"
+ },
+ {
+  "area_code": "28210",
+  "id": "22372349",
+  "kind": "relisted",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "hyogo",
+  "seq": 613202,
+  "type": "land"
+ },
+ {
+  "area_code": "28217",
+  "id": "20442832",
+  "kind": "removed",
+  "payload": {
+   "price": 25000000
+  },
+  "pref": "hyogo",
+  "seq": 613203,
+  "type": "land"
+ },
+ {
+  "area_code": "28460",
+  "id": "70861765",
+  "kind": "removed",
+  "payload": {
+   "price": 9400000
+  },
+  "pref": "hyogo",
+  "seq": 613204,
+  "type": "land"
+ }
+]
