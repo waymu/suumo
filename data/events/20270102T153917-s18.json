@@ -1,0 +1,103 @@
+[
+ {
+  "area_code": "29203",
+  "id": "21375649",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "nara",
+  "seq": 515113,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29344",
+  "id": "22142573",
+  "kind": "relisted",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "nara",
+  "seq": 515114,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29344",
+  "id": "22142573",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 37800000,
+   "price": 36800000
+  },
+  "pref": "nara",
+  "seq": 515115,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "21356299",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31800000,
+   "price": 30800000
+  },
+  "pref": "kochi",
+  "seq": 515116,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47215",
+  "id": "22537259",
+  "kind": "new",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "okinawa",
+  "seq": 515117,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47320",
+  "id": "22537306",
+  "kind": "new",
+  "payload": {
+   "price": 39900000
+  },
+  "pref": "okinawa",
+  "seq": 515118,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47320",
+  "id": "22537333",
+  "kind": "new",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "okinawa",
+  "seq": 515119,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22083196",
+  "kind": "relisted",
+  "payload": {
+   "price": 77800000
+  },
+  "pref": "okinawa",
+  "seq": 515120,
+  "type": "land"
+ },
+ {
+  "area_code": "47211",
+  "id": "22398339",
+  "kind": "relisted",
+  "payload": {
+   "price": 195000000
+  },
+  "pref": "okinawa",
+  "seq": 515121,
+  "type": "land"
+ }
+]

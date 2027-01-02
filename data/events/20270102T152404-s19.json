@@ -1,0 +1,46 @@
+[
+ {
+  "area_code": "40205",
+  "id": "22377463",
+  "kind": "new",
+  "payload": {
+   "price": 31980000
+  },
+  "pref": "fukuoka",
+  "seq": 546706,
+  "type": "new_house"
+ },
+ {
+  "area_code": "40215",
+  "id": "22068481",
+  "kind": "relisted",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "fukuoka",
+  "seq": 546707,
+  "type": "used_house"
+ },
+ {
+  "area_code": "40109",
+  "id": "21262822",
+  "kind": "relisted",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "fukuoka",
+  "seq": 546708,
+  "type": "land"
+ },
+ {
+  "area_code": "40230",
+  "id": "75555969",
+  "kind": "relisted",
+  "payload": {
+   "price": 52780000
+  },
+  "pref": "fukuoka",
+  "seq": 546709,
+  "type": "land"
+ }
+]

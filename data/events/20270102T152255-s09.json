@@ -1,0 +1,124 @@
+[
+ {
+  "area_code": "12101",
+  "id": "22530351",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "chiba",
+  "seq": 729727,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12101",
+  "id": "22530352",
+  "kind": "new",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "chiba",
+  "seq": 729728,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12207",
+  "id": "21951799",
+  "kind": "relisted",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "chiba",
+  "seq": 729729,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12217",
+  "id": "21968916",
+  "kind": "relisted",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "chiba",
+  "seq": 729730,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12220",
+  "id": "22433029",
+  "kind": "relisted",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "chiba",
+  "seq": 729731,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "12217",
+  "id": "22511396",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "chiba",
+  "seq": 729732,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12217",
+  "id": "22055357",
+  "kind": "relisted",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "chiba",
+  "seq": 729733,
+  "type": "new_house"
+ },
+ {
+  "area_code": "12203",
+  "id": "22171334",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49800000,
+   "price": 45000000
+  },
+  "pref": "chiba",
+  "seq": 729734,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "22045572",
+  "kind": "relisted",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "chiba",
+  "seq": 729735,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12207",
+  "id": "21704361",
+  "kind": "new",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "chiba",
+  "seq": 729736,
+  "type": "used_house"
+ },
+ {
+  "area_code": "12213",
+  "id": "21291925",
+  "kind": "new",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "chiba",
+  "seq": 729737,
+  "type": "used_house"
+ }
+]
